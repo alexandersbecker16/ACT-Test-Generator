@@ -52,7 +52,8 @@ def _avg(dicts):
 
 def main(runs: int = 10, seed: int = 1) -> dict:
     from ..generator import generate
-    ref = json.loads(REF.read_text())
+    import pkgutil
+    ref = json.loads(pkgutil.get_data("actgen", "data/reference_profile.json"))
     profs = [profile(generate(seed + i)) for i in range(runs)]
     report = {}
     print(f"Comparison of {runs} generated forms with {ref['source']}\n")
