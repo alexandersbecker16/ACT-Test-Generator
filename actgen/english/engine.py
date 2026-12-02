@@ -292,7 +292,7 @@ def build_passage(genre: str, rng, n_items: int, mix: dict, positions: list[int]
     sents: list[Sent] = []
     for pi, p in enumerate(info["paragraphs"]):
         for si, raw in enumerate(p["sentences"]):
-            sents.append(Sent(raw, pi, si, rng))
+            sents.append(Sent(genres.alts(rng, raw), pi, si, rng))
 
     want = dict(mix)
     items = []

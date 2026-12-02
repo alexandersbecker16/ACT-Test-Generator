@@ -6,25 +6,25 @@
 
 ### PASSAGE I: The Case for Cooking Classes
 
-[1] Across the country, many young adults leave home without knowing how to prepare a simple meal, and the problem tends to be worst in the communities least able to address it. [A] The consequences are easy to overlook in any single **[1] year, they** add up over time, costing residents money, health, and opportunity. **[2] For this reason,** it is time for local leaders to take the idea of cooking classes seriously rather than treating it as a passing trend.
+Across the country, many young adults leave home without knowing how to prepare a simple meal, and few communities have found an easy answer. The consequences are easy to overlook in any single **[1] year, their** combined effect over a decade is considerable. **[2] For this reason,** it is time for local leaders to take the idea of cooking classes seriously rather than treating it as a passing trend.
 
-[2] A growing body of research **[3] being supported** this approach. For example, researchers have found that people who cook at home tend to eat more vegetables. [B] Consider Millwood, where the high school converted an unused classroom into a teaching kitchen in 2016. Afterward, students in the course reported eating fewer fast-food meals, a change that officials **[4] clocked** with some surprise.
+A growing body of research **[3] being supported** this approach. For example, researchers have found that people who cook at home tend to eat more vegetables. Consider Millwood, where the high school converted an unused classroom into a teaching kitchen in 2016. Afterward, students in the course reported eating fewer fast-food meals, a change that officials **[4] clocked** with some surprise.
 
-[3] Critics argue that schools already struggle to fit required subjects into the day, and their concerns deserve a serious answer. [C] **[5] Afterward,** any new program requires an investment of money and time, and some of that investment will not pay off immediately. Over time, however, cooking lessons can reinforce math and science skills such as measuring and **[6] estimating, the** costs, in other words, are significant but manageable. Communities that **[7] planned** carefully have generally found the transition smoother than they expected.
+Critics argue that schools already struggle to fit required subjects into the day, and that worry is not unreasonable. **[5] Afterward,** any new program requires an investment of money and time, and some of that investment will not pay off immediately. Over time, however, cooking lessons can reinforce math and science skills such as measuring and **[6] estimating, the** costs, in other words, are significant but manageable. Communities that **[7] planned** carefully report fewer difficulties than critics predicted.
 
-[4] Schools should teach students to cook, and the sooner they act, the sooner residents will benefit. [D] The cities and towns that **[8] has acted** now will be the first to enjoy healthier habits that last a lifetime. **[9] Researchers continue to study many questions**.
+Schools should teach students to cook, and the sooner they act, the sooner residents will benefit. The cities and towns that **[8] has acted** now will be the first to enjoy healthier habits that last a lifetime. **[9] Researchers continue to study many questions**.
 
 **1.** Which choice makes the sentence most grammatically acceptable?
 
 - A. No Change
-- B. year but, they
-- C. year they
-- D. year, but they
+- B. year but, their
+- C. year their
+- D. year, but their
 
 **2.** Which choice provides the most logical transition at this point in the essay?
 
 - F. No Change
-- G. Likewise,
+- G. Similarly,
 - H. Also,
 - J. Afterward,
 
@@ -47,7 +47,7 @@
 - A. No Change
 - B. Consequently,
 - C. For example,
-- D. Of course,
+- D. Admittedly,
 
 **6.** Which choice makes the sentence most grammatically acceptable?
 
@@ -79,360 +79,368 @@
 
 *Question 10 asks about the preceding passage as a whole.*
 
-**10.** The writer wants to add the following sentence to the essay:
+**10.** Suppose the writer's primary purpose had been to describe the history of cooking classes in other countries. Would this essay accomplish that purpose?
 
-> The effect was strongest among teenagers who cooked with their families.
-
-For the sake of logic and cohesion, the sentence should be placed at:
-
-- F. Point A in Paragraph 1.
-- G. Point B in Paragraph 2.
-- H. Point C in Paragraph 3.
-- J. Point D in Paragraph 4.
+- F. Yes, because it describes the subject's influence on later generations in detail.
+- G. Yes, because it presents statistics that support a broad argument.
+- H. No, because it presents only one side of a debate.
+- J. No, because it focuses instead on an argument in favor of cooking classes.
 
 ### PASSAGE II: The Remarkable Beaver
 
-The beaver, a rodent, lives in rivers, streams, and ponds across North America. At first glance, it may not seem **[11] unusual**, but its broad, flat tail gives few hints of what it can do, and many people pass it by without a second look.
+Across its range, the beaver**[11] , a rodent, lives** in rivers, streams, and ponds across North America. To a casual observer, it may not seem **[12] unusual**, but its broad, flat tail gives few hints of what it can do, and even experienced naturalists have overlooked it.
 
-Scientists have studied the beaver for decades because it builds dams of sticks, stones, and mud that turn streams into ponds. **[12] Therefore,** its front teeth are orange because they contain iron. Researchers believe the beaver **[13] achieves** this by cutting trees with teeth that never stop growing, although many details of the process remain unclear.
+Scientists have studied the beaver for many years because it builds dams of sticks, stones, and mud that turn streams into ponds. **[13] Even so,** its front teeth are orange because they contain iron. Researchers believe that the beaver **[14] achieving** this by cutting trees with teeth that never stop growing, but no one has yet worked out every step.
 
-A single beaver can live for about ten years in the **[14] wild over** that lifetime, it displays an ability to reshape entire landscapes. **[15] The beaver is found in many field guides**.
+A single beaver can live for about ten years in the wild; during those years, it displays an ability to reshape entire landscapes. **[15] Some people keep photographs of the beaver**.
 
-**11.** Which choice is clearest and most concise in context?
+**11.** Which choice makes the sentence most grammatically acceptable?
 
 - A. No Change
-- B. unusual and uncommon
-- C. unusual and out of the ordinary
-- D. rare and unusual
+- B. a rodent, lives
+- C. —a rodent, lives
+- D. ; a rodent, lives
 
-**12.** Which transition word or phrase is most logical in context?
+**12.** Which choice is least redundant in context?
 
 - F. No Change
-- G. Admittedly,
-- H. Also,
-- J. Later,
+- G. unusual and uncommon
+- H. unusual and out of the ordinary
+- J. rare and unusual
 
-**13.** Which choice makes the sentence most grammatically acceptable?
+**13.** Which choice provides the most logical transition at this point in the essay?
 
 - A. No Change
-- B. being achieved
-- C. have achieved
-- D. achieved
+- B. Additionally,
+- C. Admittedly,
+- D. For instance,
 
 **14.** Which choice makes the sentence most grammatically acceptable?
 
 - F. No Change
-- G. wild; over
-- H. wild, over
-- J. wild and, over
+- G. achieves
+- H. being achieved
+- J. achieve
 
-**15.** Which choice best concludes the paragraph by emphasizing what makes the beaver remarkable?
+**15.** The writer wants to conclude the paragraph by emphasizing what makes the beaver remarkable. Which choice best accomplishes this goal?
 
 - A. No Change
-- B. Few creatures of its size accomplish so much
-- C. Some people keep photographs of the beaver
+- B. The beaver is found in many field guides
+- C. Few creatures of its size accomplish so much
 - D. Scientists use many kinds of equipment
 
-### PASSAGE III: Saturday Mornings
+### PASSAGE III: Lessons at the Hill Behind the Barn
 
-The year I was eleven, my uncle and I spent Saturday mornings fishing at the pier at the end of the lake road, a routine that began almost by accident and lasted for the rest of my childhood. He packed the same gear each **[16] time, such as: two** rods, a tackle box, and a thermos of cocoa. I remember the smell of lake water and wet rope more clearly than anything we said, perhaps because we said very little at all.
+[1] The year I was ten, my older brother and I spent clear summer nights stargazing at the hill behind the barn, an arrangement neither of us ever planned but both of us kept. [A] He packed the same gear each **[16] time; a** folding chair, a star chart, and a pair of binoculars. [17] What stays with me is the chill of the grass and the hum of crickets, not our conversations, which were brief.
 
-At first, I was a terrible **[17] student I** wanted everything to happen immediately, and I complained whenever it did not. [18] My uncle **[19] was** patient with me, though, and explained each step as many times as I needed, never once raising his voice. Most of the time, we simply waited and watched the bobber floating perfectly still on the gray water, and slowly I **[20] first began** to notice things I had overlooked.
+[2] At first, I was a terrible **[18] student; I** wanted everything to happen immediately, and I complained whenever it did not. My older brother **[19] would be** patient with me, though, and explained each step as many times as I needed, never once raising his voice. [B] Most of the time, we simply waited and watched the faint band of the Milky Way stretching overhead, and slowly I **[20] first began** to notice things I had overlooked.
 
-I still remember the moment the line finally tightened, which happened on an ordinary morning that gave no warning of anything **[21] remarkable**. My uncle **[22] has said** nothing; he just smiled and nodded toward the next task. **[23] In fact,** that quiet approval meant more to me than any praise could have, and I carried it with me for weeks afterward.
+[3] I still remember the moment Saturn's rings came into focus, which happened on an ordinary morning that gave no warning of anything remarkable. My older brother said **[21] nothing he** just smiled and nodded toward the next task. [C] **[22] For example,** that small gesture told me more than a speech would have.
 
-I am sixteen now, and I still go fishing on Saturday mornings, though my uncle no longer comes along. Much of Oakvale has changed beyond recognition, but I returned to the pier at the end of the lake road just last spring and found it almost exactly as I remembered. **[24] The gear we used is now stored in my closet**.
+[4] I am seventeen now, and I still go stargazing on clear summer nights, though my older brother no longer comes along. Much of Northmont has changed beyond recognition, but I **[23] returned again back** to the hill behind the barn just last spring and found it almost exactly as I remembered. [D] **[24] Each time, I am reminded that the world is larger than it looks from my own street**.
 
 **16.** Which choice makes the sentence most grammatically acceptable?
 
 - F. No Change
-- G. time: two
-- H. time such as: two
-- J. time; two
+- G. time, such as: a
+- H. time such as: a
+- J. time: a
 
-**17.** Which choice makes the sentence most grammatically acceptable?
+**17.** At this point, the writer is considering adding the following accurate sentence:
 
-- A. No Change
-- B. student, I
-- C. student and, I
-- D. student; I
-
-**18.** At this point, the writer is considering adding the following accurate sentence:
-
-> Some lake fish can live for more than fifty years.
+> Light pollution makes it hard to see stars from most cities.
 
 Should the writer make this addition here?
 
-- F. Yes, because it shows how the essay's subject compares with other examples.
-- G. Yes, because it explains a term used earlier in the paragraph.
-- H. No, because it shifts the focus away from what the activity was like.
-- J. No, because it contradicts information given earlier in the paragraph.
+- A. Yes, because it introduces the main idea of the essay.
+- B. Yes, because it shows how the essay's subject compares with other examples.
+- C. No, because it shifts the focus away from the narrator's routine with an older brother.
+- D. No, because it repeats information already provided in the paragraph.
+
+**18.** Which choice makes the sentence most grammatically acceptable?
+
+- F. No Change
+- G. student and, I
+- H. student, I
+- J. student I
 
 **19.** Which choice makes the sentence most grammatically acceptable?
 
 - A. No Change
-- B. were
-- C. has been
-- D. are
+- B. was
+- C. have been
+- D. being
 
 **20.** Which choice is least redundant in context?
 
 - F. No Change
-- G. initially began at first
-- H. began to start
-- J. began
+- G. began
+- H. initially began at first
+- J. began to start
 
-**21.** The writer is considering revising the underlined portion to “noticeable.” Should the writer make this revision?
-
-- A. Yes, because the revision more precisely conveys the intended meaning.
-- B. Yes, because the revision makes the sentence more concise.
-- C. No, because the original word repeats an idea stated earlier.
-- D. No, because the original word more precisely conveys the intended meaning.
-
-**22.** Which choice makes the sentence most grammatically acceptable?
-
-- F. No Change
-- G. have said
-- H. said
-- J. says
-
-**23.** Which transition word or phrase is most logical in context?
+**21.** Which choice makes the sentence most grammatically acceptable?
 
 - A. No Change
-- B. For instance,
-- C. Therefore,
-- D. Of course,
+- B. nothing, he
+- C. nothing; he
+- D. nothing and, he
 
-**24.** Given that all the choices are accurate, which one best concludes the essay by reflecting on what the narrator learned?
+**22.** Which choice provides the most logical transition at this point in the essay?
 
 - F. No Change
-- G. Each time, I am reminded that waiting can be its own kind of work
-- H. Many people in Oakvale enjoy fishing
-- J. I have also tried several other hobbies
+- G. In contrast,
+- H. In fact,
+- J. Soon after,
+
+**23.** Which choice is least redundant in context?
+
+- A. No Change
+- B. came back and returned
+- C. returned back
+- D. returned
+
+**24.** The writer wants to conclude the essay by reflecting on what the narrator learned. Which choice best accomplishes this goal?
+
+- F. No Change
+- G. I have also tried several other hobbies
+- H. The gear we used is now stored in my closet
+- J. Many people in Northmont enjoy stargazing
 
 *Question 25 asks about the preceding passage as a whole.*
 
-**25.** Suppose the writer's primary purpose had been to explain the rules and techniques of fishing. Would this essay accomplish that purpose?
+**25.** The writer wants to add the following sentence to the essay:
 
-- A. Yes, because it presents statistics that support a broad argument.
-- B. Yes, because it describes the subject's influence on later generations in detail.
-- C. No, because it focuses instead on the narrator's memories of fishing with an uncle.
-- D. No, because it does not explain why fishing with an uncle is important.
+> He never once took the work out of my hands.
 
-### PASSAGE IV: Isaac Calloway: A Life in Architecture
+The sentence would most logically be placed at:
 
-[1] Long before Isaac Calloway became one of the most respected architects in the country, he **[26] have been** a nine-year-old in Silverhaven who spent weekends building forts from scraps of lumber behind the house. [A] His parents, who ran a small hardware store on the town's main street, encouraged the habit by saving broken tools and leftover materials for him. **[27] There gave** him a workbench in the garage and plenty of room to experiment, asking only that he clean up before dinner.
+- A. Point A in Paragraph 1.
+- B. Point B in Paragraph 2.
+- C. Point C in Paragraph 3.
+- D. Point D in Paragraph 4.
 
-[2] After high school, Isaac studied architecture at the University of Minnesota, where he met Arjun Quintero, a designer known throughout the region for elegant, inexpensive housing. [B] Quintero insisted that students learn by sketching every design by hand before touching a computer. Isaac later called that lesson the most important of his entire career. **[28] On the other hand,** he took a job at a small studio in Wilford, where he spent several years drafting floor plans for neighborhood schools and learning how real projects began. The work demanded long hours, careful calculations, and **[29] details, which needed attention**, but Isaac has said that he would not trade those years for anything.
+### PASSAGE IV: Mei Delacroix: A Life in Astronomy
 
-[3] Isaac's breakthrough came in 2005, when he was hired to design a public library made almost entirely from salvaged timber, **[30] the largest undertaking of his career**. Many experts doubted the plan from the start; city inspectors worried that the old beams would not meet modern safety codes. However, an independent engineering firm tested the beams and found them stronger than many new ones. [C] When the library was completed, visitors praised its warm, light-filled reading rooms, and requests for similar projects soon arrived from other cities.
+[1] Long before Mei Delacroix became one of the most respected astronomers in the country, she **[26] being** a twelve-year-old in Cedarwood who spent weekends tracking the phases of the moon from her bedroom window. Her parents, who ran a small hardware store on the town's main street, encouraged the habit by saving broken tools and leftover materials for her. [A] They gave her a workbench in the garage and plenty of room to experiment, asking only that she clean up before dinner.
 
-[4] Decades later, Isaac still follows Quintero's advice, even when deadlines are tight and clients are impatient. He believes that the habit forces him to slow down and notice details that a computer might hide, details that can determine whether a project succeeds or fails. Colleagues describe him as careful but **[31] generous; he** often stays late to help younger architects with their work, answering questions long after the office has emptied. He and his team have completed more than forty projects since 1995, and he has **[32] planned in advance beforehand** each one with the same patience.
+[2] After high school, Mei studied astronomy at the University of Michigan, where she met Elena Petrov, a physicist known throughout the region for meticulous records of variable stars. Petrov insisted that students learn by checking every measurement against an independent source. Mei later called that lesson the most important of her entire career. Soon after, she took a job at a small observatory in Wilwood, where she spent several years processing images from the night's observations and learning how real projects **[27] began to start**. The work demanded long hours, careful calculations, and **[28] details, which needed attention**, yet Mei remembers them fondly. [B]
 
-[5] In 2020, Isaac received one of the field's highest honors, an honor that he accepted on behalf of everyone who had worked beside him. He used the prize money to start a program that **[33] teaching** high school students the basics of architecture through hands-on projects. **[34] Many architects work long hours to meet deadlines**. [D]
+[3] Mei's breakthrough came in 1991, when she was hired to lead a survey of faint stars near the center of the galaxy, **[29] the largest undertaking of her career**. Many experts doubted the plan from the start; other researchers doubted that a modest telescope could detect such dim objects. **[30] Also,** her images revealed dozens of stars that larger observatories had missed. When the survey was completed, other astronomers praised its precise, carefully checked measurements, and requests for similar projects soon arrived from other cities. [C]
+
+[4] Decades later, Mei still follows Petrov's advice, even when deadlines are tight and clients are impatient. She believes that the habit forces her to slow down and notice details that a computer might hide, details that can determine whether a project succeeds or fails. [D] Colleagues describe her as careful but **[31] generous, she** often stays late to help younger astronomers with their work, answering questions long after the office has emptied. She and her team **[32] have completed** more than thirty projects since 1976, and she has planned each one with the same patience.
+
+[5] In 2003, Mei received a prestigious fellowship, which she insisted belonged to her whole team. She used the prize money to start a program that **[33] taught** amateur stargazers the basics of astronomy through hands-on projects. **[34] Many astronomers work long hours to meet deadlines**.
 
 **26.** Which choice makes the sentence most grammatically acceptable?
 
 - F. No Change
-- G. are
-- H. would be
-- J. was
+- G. was
+- H. are
+- J. have been
 
-**27.** Which choice makes the sentence most grammatically acceptable?
+**27.** Which choice is least redundant in context?
 
 - A. No Change
-- B. It gave
-- C. They gave
-- D. Them gave
+- B. initially began at first
+- C. began
+- D. first began
 
-**28.** Which transition word or phrase is most logical in context?
+**28.** Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?
 
 - F. No Change
-- G. Afterward,
-- H. In fact,
-- J. For example,
+- G. being attentive to details all the time
+- H. constant attention to detail
+- J. a person who pays attention to detail
 
-**29.** Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?
+**29.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the sentence would primarily lose:
 
-- A. No Change
-- B. a person who pays attention to detail
-- C. constant attention to detail
-- D. being attentive to details all the time
+- A. an example of one of Mei's projects
+- B. a comparison between Mei and her mentor
+- C. a detail that emphasizes how long Mei studied
+- D. a detail that emphasizes the scale of the project
 
-**30.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the essay would primarily lose:
+**30.** Which choice provides the most logical transition at this point in the essay?
 
-- F. an explanation of why Isaac left Silverhaven
-- G. a description of Isaac's family
-- H. a detail that emphasizes the scale of the project
-- J. a detail that emphasizes how long Isaac studied
+- F. No Change
+- G. Nevertheless,
+- H. Likewise,
+- J. For instance,
 
 **31.** Which choice makes the sentence most grammatically acceptable?
 
 - A. No Change
-- B. generous and, he
-- C. generous he
-- D. generous, he
+- B. generous she
+- C. generous; she
+- D. generous and, she
 
-**32.** Which choice is least redundant in context?
+**32.** Which choice makes the sentence most grammatically acceptable?
 
 - F. No Change
-- G. planned
-- H. planned ahead of time in advance
-- J. planned ahead
+- G. had completed
+- H. completes
+- J. has completed
 
 **33.** Which choice makes the sentence most grammatically acceptable?
 
 - A. No Change
-- B. teaches
-- C. have taught
-- D. being taught
+- B. being taught
+- C. teach
+- D. teaches
 
-**34.** Given that all the choices are accurate, which one best concludes the essay by connecting to an idea from its opening paragraph?
+**34.** Which choice best concludes the essay by connecting to an idea from its opening paragraph?
 
 - F. No Change
-- G. The University of Minnesota has also expanded its architecture department
+- G. For Mei, the program offers young people what she once had: a dark backyard and a borrowed pair of binoculars
 - H. The program meets on weekday afternoons in a rented classroom
-- J. For Isaac, the program offers young people what he once had: a pile of scrap lumber and permission to use it
+- J. The University of Michigan has also expanded its astronomy department
 
 *Question 35 asks about the preceding passage as a whole.*
 
 **35.** The writer wants to add the following sentence to the essay:
 
-> Several of the beams had come from a nineteenth-century textile mill.
+> They kept an entire shelf of spare parts set aside just for her.
 
 For the sake of logic and cohesion, the sentence should be placed at:
 
 - A. Point A in Paragraph 1.
 - B. Point B in Paragraph 2.
 - C. Point C in Paragraph 3.
-- D. Point D in Paragraph 5.
+- D. Point D in Paragraph 4.
 
-### PASSAGE V: The Second Life of Briarwater Opera House
+### PASSAGE V: The Second Life of Linden River Ferry
 
-In 1877, a group of merchants **[36] opening** the Briarwater Opera House to bring traveling musicians and actors to the town, a goal that seemed modest at the time but would shape the town for generations. For decades, the opera house, a three-story brick theater on Main Street, was one of the busiest places in town, crowded from early morning until well after dark. Residents valued it for its convenience, its low prices, and **[37] its lively atmosphere**, and they admired the sense of pride it gave the town.
+In 1903, two brothers who owned a lumber mill opened the Linden River Ferry to carry workers and timber across the river, a modest aim that nonetheless shaped the town for generations. For decades, the ferry, a flat wooden barge pulled along a steel cable, **[36] is** one of the busiest places in town, crowded from early morning until well after dark. Residents valued it for its convenience, its low prices, and its lively atmosphere, and they admired the way it made the town feel like a real community.
 
-That changed in the 1930s, when movie theaters drew away much of its **[38] audience. By** 1944, the opera house had closed, and its doors remained locked for years. **[39] For example,** many residents refused to let it disappear, and a small group began meeting to discuss what could be done. [40] In 1976, the town council bought the building and restored its stage, a project funded almost entirely by donations. Today, the opera house hosts concerts, plays, and school graduations, and the people who planned the revival can see their work paying off every week.
+That changed in the 1950s, when a highway bridge was built a few miles **[37] downstream and, by** 1969, the ferry had closed, and the building began, slowly, to fall apart. However, many residents refused to let it disappear, and a small group began meeting every week to look for a solution. In 2015, volunteers raised money to restore the barge and its landing, **[38] a project funded almost entirely by donations**. Today, the ferry carries several thousand passengers every summer, and the people who **[39] planned** the revival say the effort was worth every hour. [40]
 
 **36.** Which choice makes the sentence most grammatically acceptable?
 
 - F. No Change
-- G. have opened
-- H. opens
-- J. opened
+- G. has been
+- H. was
+- J. being
 
-**37.** Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?
-
-- A. No Change
-- B. an atmosphere, which was lively
-- C. the way it was lively
-- D. being lively and crowded
-
-**38.** Which choice makes the sentence most grammatically acceptable?
-
-- F. No Change
-- G. audience, by
-- H. audience and, by
-- J. audience by
-
-**39.** Which transition word or phrase is most logical in context?
+**37.** Which choice makes the sentence most grammatically acceptable?
 
 - A. No Change
-- B. Eventually,
-- C. However,
-- D. As a result,
+- B. downstream, by
+- C. downstream by
+- D. downstream. By
+
+**38.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the essay would primarily lose:
+
+- F. a detail about how the revival was paid for
+- G. an explanation of why the ferry closed
+- H. a comparison with similar places in other towns
+- J. a detail that emphasizes how popular the ferry was
+
+**39.** Which choice is clearest and most concise in context?
+
+- A. No Change
+- B. planned ahead of time in advance
+- C. planned ahead
+- D. planned in advance beforehand
 
 **40.** At this point, the writer is considering adding the following accurate sentence:
 
-> The word opera comes from an Italian word meaning work.
+> Steel cable is made by twisting many thin wires together.
 
 Should the writer make this addition here?
 
-- F. Yes, because it introduces the main idea of the essay.
-- G. Yes, because it shows how the essay's subject compares with other examples.
+- F. Yes, because it shows how the essay's subject compares with other examples.
+- G. Yes, because it explains a term used earlier in the paragraph.
 - H. No, because it repeats information already provided in the paragraph.
-- J. No, because it shifts the focus away from the decline and revival of the opera house.
+- J. No, because it shifts the focus away from the decline and revival of the ferry.
 
-### PASSAGE VI: The Patient Art of Blacksmithing
+### PASSAGE VI: The Patient Art of Stained Glass
 
-In a barn on the edge of town in Brighthaven, Arizona, Marisol Abernathy works at a coal forge and a two-hundred-pound anvil, surrounded by shelves of bars of steel and unfinished projects. She produces gates, railings, and kitchen **[41] tools and, every** piece is made entirely by hand, without the machines that most modern blacksmiths rely on. Blacksmithing is slow work, but Marisol insists that the slowness is the point, not a problem to be solved.
+[1] In a sunny studio above a hardware store in Kingshaven, New Mexico, Wendell Okonkwo works at a glass cutter and a soldering iron, beneath a window that lets in the morning light. [A] He produces windows for churches, libraries, and **[41] homes and, every** piece is made entirely by hand, without the machines that most modern glass artists rely on. [42] The work is slow, and Wendell **[43] insisted** that it should be.
 
-The process **[42] requiring** heating the metal until it glows orange and shaping it with a hammer, and each step must be completed in the proper order. A single project can take **[43] weeks and, a** mistake late in the process can mean starting over from the beginning. Nearly every town once had its own blacksmith. The work demands steady hands, sharp eyes, and endless patience.
+[2] The process **[44] requires** cutting each piece by hand and joining the pieces with strips of lead, and each step must be completed in the proper order. A single project can take weeks; a mistake late in the process can mean starting over from the beginning. [B] Some stained glass windows in Europe have survived for more than eight hundred years. The work demands steady hands, sharp eyes, and **[45] a person who has patience**.
 
-Customers **[44] admired** the faint hammer marks left on every finished piece, a feature that machine-made products rarely match. She has been practicing blacksmithing for thirty-five **[45] years; she** has never lost interest in it. Each new commission, she says, teaches her something **[46] newly new** about materials she thought she already understood.
+[3] Customers admired the way light changes the colors throughout the day, a feature that machine-made products rarely match. He has been practicing stained glass for thirty **[46] years and, he** has never lost interest in it. [C] He says that even now he learns something **[47] new** with every piece.
 
-Recently, Marisol began teaching small classes to beginners, **[47] groups of no more than fifteen people at a time**. **[48] Likewise,** a new generation of blacksmiths is learning the craft that Marisol has spent decades mastering. **[49] For Marisol, each new student is proof that blacksmithing still has a future**.
+[4] Recently, Wendell began teaching small classes to apprentices, **[48] groups of no more than twenty people at a time**. **[49] For this reason,** a new generation of glass artists is learning the craft that Wendell has spent decades mastering. [D] For Wendell, each new student is proof that stained glass still has a future.
 
 **41.** Which choice makes the sentence most grammatically acceptable?
 
 - A. No Change
-- B. tools, every
-- C. tools, and every
-- D. tools every
+- B. homes every
+- C. homes, every
+- D. homes, and every
 
-**42.** Which choice makes the sentence most grammatically acceptable?
+**42.** At this point, the writer is considering adding the following accurate sentence:
 
-- F. No Change
-- G. have required
-- H. require
-- J. requires
+> Glass is made mostly from sand.
+
+Should the writer make this addition here?
+
+- F. Yes, because it introduces the main idea of the essay.
+- G. Yes, because it explains a term used earlier in the paragraph.
+- H. No, because it contradicts information given earlier in the paragraph.
+- J. No, because it shifts the focus away from Wendell's work as a glass artist.
 
 **43.** Which choice makes the sentence most grammatically acceptable?
 
 - A. No Change
-- B. weeks a
-- C. weeks, a
-- D. weeks; a
+- B. insisting
+- C. insists
+- D. had insisted
 
-**44.** Which choice is most consistent with the style and tone of the essay?
+**44.** Which choice makes the sentence most grammatically acceptable?
 
 - F. No Change
-- G. totally dug
-- H. went nuts over
-- J. was super into
+- G. requiring
+- H. have required
+- J. require
 
-**45.** Which choice makes the sentence most grammatically acceptable?
+**45.** Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?
 
 - A. No Change
-- B. years, she
-- C. years and, she
-- D. years she
+- B. endless patience
+- C. being patient for a long time
+- D. patience, which is needed
 
-**46.** Which choice is least redundant in context?
-
-- F. No Change
-- G. new
-- H. brand-new and novel
-- J. new and never seen before
-
-**47.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the sentence would primarily lose:
-
-- A. an explanation of how Marisol learned the craft
-- B. a description of Marisol's workshop
-- C. a detail that indicates how small the classes are
-- D. a detail that emphasizes how long Marisol has worked
-
-**48.** Which choice provides the most logical transition at this point in the essay?
+**46.** Which choice makes the sentence most grammatically acceptable?
 
 - F. No Change
-- G. However,
-- H. Soon after,
-- J. Consequently,
+- G. years, he
+- H. years he
+- J. years; he
 
-**49.** Which choice best concludes the essay by connecting Marisol's teaching to the future of the craft?
+**47.** Which choice is least redundant in context?
 
 - A. No Change
-- B. Supplies for the classes can be expensive
-- C. Classes are held on weekends
-- D. Marisol also enjoys reading
+- B. newly new
+- C. new and never seen before
+- D. brand-new and novel
+
+**48.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:
+
+- F. a description of Wendell's workshop
+- G. a detail that emphasizes how long Wendell has worked
+- H. an explanation of how Wendell learned the craft
+- J. a detail that indicates how small the classes are
+
+**49.** Which choice provides the most logical transition at this point in the essay?
+
+- A. No Change
+- B. Similarly,
+- C. Additionally,
+- D. Granted,
 
 *Question 50 asks about the preceding passage as a whole.*
 
-**50.** Suppose the writer's primary purpose had been to profile a contemporary practitioner of a traditional craft. Would this essay accomplish that purpose?
+**50.** The writer wants to add the following sentence to the essay:
 
-- F. Yes, because it explains how Marisol Abernathy's work as a blacksmith compares with similar examples.
-- G. Yes, because it focuses on Marisol Abernathy's work as a blacksmith.
-- H. No, because it focuses mainly on a single dramatic event.
-- J. No, because it presents only one side of a debate.
+> Wendell keeps a box of failed pieces under his workbench as a reminder.
+
+The sentence would most logically be placed at:
+
+- F. Point A in Paragraph 1.
+- G. Point B in Paragraph 2.
+- H. Point C in Paragraph 3.
+- J. Point D in Paragraph 4.
 
 *End of Test 1.*
 
@@ -815,359 +823,363 @@ Recently, Marisol began teaching small classes to beginners, **[47] groups of no
 
 ### LITERARY NARRATIVE: Passage I
 
-*This story, "Wobble", was written for this practice test.*
+*This story, "The Tell," was written for this practice test.*
 
-[1] The old upright piano in the church basement had not been played in eleven years, and it sounded like it. Kofi, who was fourteen and had come along only because his mother insisted, stood just inside the door with his hands in his pockets; he had planned to spend the Saturday at the mall. Instead, he was here, watching his grandfather set down a canvas bag and study the piano the way a doctor studies a patient.
+[1] Mateo had not wanted to come. His grandmother had asked at breakfast, and his mother had given him the look that meant the question was already settled, so at fifteen he found himself sitting in the passenger seat on the way to the sewing room at the back of the farmhouse instead of heading off to a birthday party across town. He kept his answers to a single word the whole way there.
 
-[2] "Good," his grandfather said at last. "It still has something to tell us."
+[2] The sewing room smelled of cotton and pressed fabric, and beneath it was the peculiar smell of a place that had been left alone longer than it should have been. An unfinished quilt stretched across a wooden frame. To him it looked like a patient waiting to be seen, forgotten and faintly hopeful. A single window let in a band of pale light, and Mateo counted the minutes and tried not to think about what his friends were doing without him.
 
-[3] It was early March, and the room smelled of dust and of something older underneath the dust, the particular smell of a place that had been closed up and half forgotten. A single window let in a band of pale light that lay across the floor like a strip of paper; Kofi counted the minutes on his phone and tried not to think about what his friends were doing without him.
+[3] Mateo had known his grandmother for as long as he could remember, but mostly as the relative who arrived late to holidays with dust on her sleeves. She had learned quilting from an older neighbor and had made quilts for forty years, usually for little more than the pleasure of it. People in town said that she could fix almost anything, though Mateo had never been sure whether they meant it as a compliment.
 
-[4] Kofi did not see what was good about it. He had known his grandfather all his life, of course, but mostly as the relative who arrived late to holidays with sawdust or flour or grease on his sleeves. He had learned piano tuning from an older neighbor and had practiced it for thirty-five years, mostly for people who could not afford to pay much. People in town said that he could fix almost anything, though Kofi had never been sure whether they meant it as a compliment. Over the years, he had developed a keen ear for the smallest change.
+[4] Years before, when Mateo was small enough to be lifted onto a stool to watch, his grandmother had let him hold a thimble worn thin at the tip for a whole afternoon without using it, simply so that he could get used to the weight of it. Mateo had forgotten that afternoon entirely until now, and the memory returned with a startling completeness: the stool, the light, the smell of cotton and pressed fabric, and his grandmother humming something tuneless under her breath.
 
-[5] He opened the bag and took out a steel tuning fork worn smooth at the handle, handling it with the kind of care most people reserve for photographs or old letters. Kofi had expected something more modern, since every video he had ever seen about piano tuning involved an app on a phone, and he said so, a little more sharply than he meant to. His grandfather turned the tuning fork over in his hand for a long moment before answering.
+[5] She opened the bag and took out a thimble worn thin at the tip, handling it with the kind of care most people reserve for photographs or old letters. Mateo had expected something more modern, since every video he had ever seen about quilting involved a computerized sewing machine, and he said so, a little more sharply than he meant to. His grandmother turned the thimble over in her hand before answering. "A computerized sewing machine is fine," she said without looking up. "But this has never once needed charging."
 
-[6] "An app on a phone is fine," he said. "But this has never once needed charging."
+[6] For the next two hours, Mateo sat on an overturned crate and watched while his grandmother rocked the needle through the layers, taking several tiny stitches at once. Every so often she smoothed the fabric with a flat hand and tilted her head, watching for what she called "the tell": a faint pucker in the cloth behind the needle, which meant that the stitches were pulling too tight—or that it was not yet. To Mateo, nothing seemed to change at all. Mateo said nothing, but he began to estimate how much work remained, and the number was not encouraging.
 
-[7] For the next two hours, Kofi sat on an overturned crate and watched while his grandfather worked one string at a time. He turned each pin a fraction of a degree, waited, and adjusted again. Every so often he played two notes together and tilted his head, listening for what he called "the wobble"—a faint pulsing between two notes that meant the work was not yet finished. When it faded and finally disappeared, he nodded and moved on. To Kofi, nothing seemed to change at all. He said nothing, but he began to count the strings that remained: more than two hundred strings, at least.
+[7] Somewhere in the middle of the afternoon, Mateo stopped checking the time; Mateo could not have said exactly when it happened. The work was not exciting, not in any way that would have made sense to his friends, but there was something absorbing about the patience of it, about the way his grandmother seemed to be having a long and careful conversation with the unfinished quilt in a language Mateo did not yet speak.
 
-[8] Somewhere in the second hour, Kofi stopped checking his phone; he could not have said exactly when it happened. The work was not exciting, not in any way that would have made sense to his friends, but there was something absorbing about the patience of it, about the way his grandfather seemed to be having a long and careful conversation with the piano in a language Kofi did not yet speak.
+[8] It occurred to Mateo, not for the first time, that most of the adults he knew spent their days doing things they could not explain to anyone else. His grandmother was different. Whatever she did here, she could have shown it to a child, and the child would have understood at once whether it had been done well.
 
-[9] Around the middle of the afternoon, his grandfather stopped, held out the tuning fork, and told Kofi that it was his turn. Kofi protested that he would only ruin it, but his grandfather shook his head and said that most things were much harder to ruin than people imagined.
+[9] Then his grandmother straightened up, held out the thimble, and told him that it was his turn. Mateo protested that he would only ruin it, but his grandmother shook her head and said that most things were much harder to ruin than people imagined. She guided his hand where her own had been. "Small," she said. "Smaller than you think. Now pay attention."
 
-[10] He placed Kofi's hand where his own had been and covered it for a moment. "Small. Smaller than you think. Now pay attention."
+[10] At first Mateo noticed nothing at all, and he began to suspect that the whole thing was a kind of joke that adults played on children. Then, underneath everything else, he caught it: a faint pucker in the cloth behind the needle. Mateo adjusted, so slightly that he was not sure he had moved at all, and then again, until at last the pattern of stars lined up corner to corner. He realized that he had been holding his breath, and he let it out slowly, half afraid that even so small a movement would undo what he had done.
 
-[11] At first Kofi noticed nothing at all, and he began to suspect that the whole thing was a kind of joke that adults played on children. Then, underneath everything else, he caught it: a faint pulsing between two notes, like a heartbeat heard through a pillow. He moved so slightly that he was not sure he had moved at all, and the sound grew worse instead of better. "Other way," his grandfather murmured. He eased back, and back again, until there was only a single steady tone.
+[11] By the time they finished, it was dark outside. On the drive home, his grandmother asked whether Mateo had been bored. Mateo considered lying. "At first," he admitted. Then he looked down at his hands, which still smelled faintly of cotton and pressed fabric. "Not at the end."
 
-[12] He realized that he had been holding his breath, and he let it out slowly, half afraid that even so small a movement would undo what he had done. Nothing changed. The piano, which an hour earlier had seemed to him like nothing more than an old and broken thing, now seemed almost to be waiting, as if it too were curious about what would happen next.
-
-[13] When Kofi finally looked up, his grandfather was not looking at him but at the ceiling, the way people look when they are listening to something far away. "There," he said quietly. "Now it's right."
-
-[14] By the time they finished, it was dark outside. His grandfather played a hymn and then a slow, rolling piece, and the piano no longer sounded tired; it sounded surprised, like someone who had forgotten they could sing.
-
-[15] On the drive home, his grandfather asked whether Kofi had been bored. Kofi considered lying. "At first," he admitted. Then he held up his right hand, which still smelled faintly of steel and old felt. "Not at the end."
-
-[16] His grandfather laughed and turned up the radio, and for the rest of the drive Kofi found himself listening, without meaning to, for the wobble.
+[12] His grandmother laughed and turned up the radio, and for the rest of the drive Mateo found himself watching for a faint pucker in the cloth behind the needle in everything—in the hum of the engine, in the pattern of the road—without quite meaning to.
 
 **1.** The point of view from which the passage is told is best described as that of a:
 
-- A. third person narrator who relates the thoughts and feelings of primarily one character.
-- B. first person narrator, present in the action, who relates events as they happen.
-- C. third person narrator who relates the thoughts and feelings of several characters equally.
-- D. first person narrator, not present in the action, who relates events from the past.
+- A. third person narrator who relates the thoughts and feelings of many characters.
+- B. third person narrator who relates the thoughts and feelings of primarily one character.
+- C. first person narrator who recounts events that the narrator only heard about.
+- D. first person narrator who takes part in the events as they happen.
 
 **2.** The passage as a whole can best be described as an exploration of:
 
-- F. a young person's growing appreciation for a craft through an afternoon spent with a relative.
-- G. the history of piano tuning and the tools it requires.
-- H. the differences between traditional and modern approaches to piano tuning.
-- J. a conflict between Kofi and his mother over how to spend a weekend.
+- F. a young person's growing appreciation for a skill through time spent with an expert.
+- G. an adult's return to a familiar place on the eve of its sale and what the place has meant.
+- H. a discovery that changes how a young person understands an older relative.
+- J. an ordinary object that takes on special importance to the person who owns it.
 
-**3.** In the first paragraph, Kofi is characterized as being:
+**3.** Mateo's grandmother's comment about the thimble in paragraph 5 most strongly suggests that she values the tool's:
 
-- A. eager to learn the craft.
-- B. reluctant to be there.
-- C. openly angry at his grandfather.
-- D. nervous about breaking something.
+- A. connection to a famous quilter.
+- B. modern design.
+- C. monetary value.
+- D. reliability and simplicity.
 
-**4.** His grandfather's comment about the tuning fork in paragraph 6 most strongly suggests that he values the tool's:
+**4.** In paragraph 5, Mateo's grandmother's response to Mateo's remark about a computerized sewing machine can best be described as:
 
-- F. modern design.
-- G. connection to a famous craftsperson.
-- H. monetary value.
-- J. reliability and simplicity.
+- F. dry and unbothered.
+- G. boastful and exaggerated.
+- H. openly hostile.
+- J. long-winded and technical.
 
-**5.** According to the passage, his grandfather listens for "the wobble," which he describes as:
+**5.** In the opening paragraphs, Mateo is characterized as:
 
-- A. a hesitation between one tick and the next that meant the work was complete.
-- B. a change in the pitch of the hum that meant the work was not yet finished.
-- C. a faint pulsing between two notes that meant the work was not yet finished.
-- D. a faint buzz when a string was bowed that meant the work was not yet finished.
+- A. anxious to prove that the job can be trusted to a beginner.
+- B. reluctant to be there and eager for the day to end.
+- C. lonely and unsure of a place in a new town.
+- D. wistful about a place that is about to change hands.
 
-**6.** One main point of the seventh paragraph is that:
+**6.** According to the passage, Mateo's grandmother could tell that the stitches were pulling too tight by noticing:
 
-- F. his grandfather works quickly so that they can leave before dark.
-- G. Kofi is impatient to try the work himself.
-- H. Kofi immediately understands why his grandfather listens so carefully.
-- J. Kofi cannot yet hear the changes his grandfather makes and is daunted by how much work remains.
+- F. a faint pucker in the cloth behind the needle.
+- G. the hollow knock a finished loaf made when its bottom was tapped.
+- H. a slow wavering in the sound, like a ripple in water.
+- J. a faint flicker of the rim past the brake pad.
 
-**7.** As it is used in paragraph 4, the word *keen* most nearly means:
+**7.** One main point of the sixth paragraph is that:
 
-- A. eager.
-- B. sharp.
-- C. intense.
-- D. wail.
+- A. Mateo immediately understands why Mateo's grandmother works so carefully.
+- B. Mateo's grandmother works quickly so that they can leave early.
+- C. Mateo is impatient to try the work without help.
+- D. Mateo cannot yet notice what Mateo's grandmother notices and is discouraged by how much work remains.
 
-**8.** In the passage, a faint pulsing between two notes is directly compared to:
+**8.** In the passage, the unfinished quilt is directly compared to:
 
-- F. a heartbeat heard through a pillow.
-- G. a crowd going quiet before a speech.
-- H. a person catching their breath.
-- J. a fly trapped behind a window.
+- F. a thimble worn thin at the tip.
+- G. a patient waiting to be seen.
+- H. a doctor.
+- J. a band of pale light.
 
 **9.** The last paragraph most strongly suggests that:
 
-- A. his grandfather is disappointed in Kofi's work.
-- B. the afternoon has changed the way Kofi pays attention.
-- C. Kofi is annoyed by the music on the radio.
-- D. Kofi plans to stop helping his grandfather.
+- A. Mateo's grandmother is disappointed in Mateo's work.
+- B. Mateo is annoyed by the music on the radio.
+- C. The afternoon has changed the way Mateo pays attention.
+- D. Mateo plans to stop helping Mateo's grandmother.
 
 ### INFORMATIONAL: Passage II
 
-*This passage, "A Place for Every Book," was written for this practice test.*
+*This passage, "Six Dots," was written for this practice test. In the early nineteenth century, only a handful of books existed for blind readers.*
 
-[1] Before the 1870s, many libraries shelved books by size or by the order in which they had been acquired. The arrangement may strike modern readers as hopelessly impractical, but it reflected a world in which most people lived, worked, and traveled within a remarkably small area. As a consequence of the old practice, a book's location might change every time new books arrived. The flaws of the old arrangement, obvious as they seem in hindsight, were plain only to the few people whose work forced them to confront it every day.
+[1] In the early 1800s, the few books available to blind readers were printed in enormous raised versions of ordinary letters. A reader traced each letter with a fingertip, and because the letters had to be large enough to feel, a single book could fill several heavy volumes. The Royal Institute for Blind Youth in Paris, the first school of its kind, owned only a few dozen of these books, and its students read them slowly, often forgetting the beginning of a sentence before they reached its end.
 
-[2] For most of history, this patchwork of local customs caused surprisingly little trouble, largely because the pace of ordinary life gave people few occasions to notice it. In earlier times, small collections could be searched by memory, and few people saw much reason to replace a familiar custom with an unfamiliar system. A reader looking for a book on astronomy might find one volume beside a cookbook and another on a shelf across the room, depending on when each had arrived. People adapted to such inconveniences, as people usually do, and the customs of one generation were handed down, largely unquestioned, to the next.
+[2] The Royal Institute itself was a damp, crowded building near the Seine, and its students lived with the conviction, widely shared at the time, that blindness confined a person to a narrow range of occupations. The school taught music and handcrafts such as chair caning and basket weaving, and its founder, Valentin Haüy, had been among the first to insist that blind children could be educated at all. Even so, the lack of books meant that most instruction was oral; students memorized what they were told because they had almost no way of reading it for themselves.
 
-[3] Then, within the span of a single generation, growing collections changed the picture in ways that few people had anticipated. College and public libraries were adding thousands of books each year; what had worked for small collections broke down for large ones. Worse, readers and librarians alike could spend hours searching for a single volume. Problems that had once seemed merely annoying were now impossible to ignore, and the search for a better arrangement acquired a new urgency.
+[3] The deeper problem was that raised letters were designed for the eye, not the hand. The curves and serifs that make a printed letter easy to recognize at a glance are difficult to distinguish by touch, and no amount of practice made reading them fast. Writing was harder still; a blind student had no practical way to produce raised letters at all, which meant that reading, for those who managed it, remained a one-way street.
 
-[4] It is worth pausing to consider why the old practice had survived for so long. Customs that work tolerably well rarely attract reformers, and a system that everyone already understands has an enormous advantage over one that exists only on paper, however elegant the new one may be. Changing a shared habit requires persuading thousands of people, each of whom must give up something familiar in exchange for a benefit that may not be apparent for years. The reformers who eventually succeeded understood this, and they framed the change not as an abstract improvement but as a practical answer to problems people were already experiencing.
+[4] An unlikely solution came from the military. Charles Barbier, a former French army captain, had devised a system of raised dots and dashes that soldiers could read in the dark without lighting a lamp and revealing their position. The army found it too complicated, but in 1821 Barbier presented his "night writing" to the students in Paris. His code represented sounds rather than letters, used cells of up to twelve dots, and had no way to show punctuation or spelling, yet the students saw at once that dots were far easier to feel than lines.
 
-[5] The person who changed the situation was Melvil Dewey, a student working in the library of Amherst College who later helped found the American Library Association. In 1876, Dewey began assigning every subject a number, so that books on the same topic would stand together; that same year, Dewey published a scheme dividing all knowledge into ten main classes. The practical result was striking: decimal points allowed each class to be divided again and again.
+[5] Among those students was Louis Braille, who had lost his sight after an accident in his father's workshop at the age of three. Braille, then twelve, set about simplifying Barbier's code. By 1824 he had worked out the essentials of a system based on a cell of only six dots, arranged in two columns of three, small enough to be felt in its entirety by a single fingertip. He published a full description in 1829, including signs for punctuation and, later, for mathematics and music.
 
-[6] Not everyone welcomed the change, which struck some observers as an intrusion into matters that had always been settled locally. Critics noted that the categories reflected the assumptions of the 1870s, and debates about the new system filled newspaper columns, lecture halls, and meetings for years. Yet most people adopted it within a relatively short time, if only because so much of ordinary life had come to depend on it. Within a few decades, the scheme had been adopted by thousands of libraries in the United States and translated for use in dozens of other countries, where librarians adapted it to their own collections.
+[6] The genius of the six-dot cell lay in its economy. Two columns of three positions allow sixty-three possible patterns, enough for every letter of the alphabet, accented letters, numbers, and punctuation, yet each pattern is small enough to be read without moving the finger. Braille also recognized that a reading system must be a writing system, and his method could be produced by hand with a simple slate and a pointed stylus, pressing dots into paper from the back, so that students could take notes, write letters, and copy books for one another.
 
-[7] Official recognition, as so often happens, lagged well behind everyday practice; it was not until 1876 that the first edition appeared. By then, what had begun as a controversial experiment had long since hardened into a habit that few people thought to question.
+[7] Acceptance was slow. Some teachers preferred raised letters precisely because sighted people could read them too, and for a time the system was actually discouraged at the school where it had been invented. Students continued to use it among themselves, passing it from older pupils to younger ones.
 
-[8] I find it remarkable how quickly an innovation can disappear into ordinary life. We rarely stop to think about library classification; it simply seems to be the way things are, as natural and inevitable as the weather. Yet the system is still revised regularly and remains common in school and public libraries. Behind every system we take for granted is a set of choices made by particular people trying to solve particular problems, and those choices could easily have been made differently.
+[8] Braille himself did not live to see his system triumph. He spent most of his adult life as a teacher at the institute, where he was admired by his students, and he continued to refine his code, adding a method of writing that could be read by sighted correspondents. He suffered for years from tuberculosis and died in 1852 at the age of forty-three, still largely unknown outside the small world of the school.
+
+[9] The school officially adopted Braille's system in 1854, two years after his death, and from there it spread across Europe and eventually the world, though English-speaking countries argued for decades over competing versions before settling on a common code.
+
+[10] I first learned braille as an adult, haltingly, and what struck me most was not its cleverness but its modesty. Each cell is tiny; it asks the hand to do only what a hand can do well. There is something moving about an invention that succeeds not by impressing its users but by fitting them, and I suspect that is why a system devised by a twelve-year-old has outlasted nearly every attempt to replace it.
 
 **10.** The main purpose of the passage is to:
 
-- F. describe the life and career of Melvil Dewey in detail.
-- G. explain how and why library classification came to be widely adopted.
-- H. compare library classification with similar systems in other countries.
-- J. argue that library classification should be replaced with a newer system.
+- F. argue that raised letters were a better system than braille.
+- G. describe daily life at a nineteenth-century school for the blind.
+- H. explain how a reading system based on raised dots was developed and eventually accepted.
+- J. compare the military codes used by several European armies.
 
 **11.** The main point of the third paragraph is that:
 
-- A. growing collections made the old way of shelving books unworkable.
-- B. most people preferred the old practice to any new system.
-- C. officials quickly passed laws to address the situation.
-- D. the old practice had already been abandoned before the 1870s.
+- A. Raised letters were too expensive for most schools to buy.
+- B. Sighted teachers refused to learn raised letters.
+- C. Raised letters were difficult to read by touch and offered no practical way to write.
+- D. Blind readers preferred listening to books read aloud.
 
-**12.** It can reasonably be inferred from the passage that the old practice lasted as long as it did mainly because:
+**12.** It can reasonably be inferred from the passage that students continued to use Braille's system before 1854 mainly because:
 
-- F. government officials required it by law.
-- G. for a long time its drawbacks caused little practical harm.
-- H. it was more accurate than any later system.
-- J. no one had ever proposed an alternative.
+- F. their teachers required it.
+- G. it was the only system sighted people could read.
+- H. they found it far more practical than the alternatives.
+- J. the army had adopted it.
 
-**13.** The detail that a book's location might change every time new books arrived (paragraph 1) primarily functions to:
+**13.** The information in the fourth paragraph primarily functions to:
 
-- A. illustrate a specific consequence of the old practice.
-- B. explain why reform was unnecessary.
-- C. introduce the main criticism of the new system.
-- D. provide evidence that the old practice was the most efficient one.
+- A. describe the main objection to Braille's system.
+- B. provide evidence that raised letters were faster to read.
+- C. explain where the idea of reading by raised dots came from.
+- D. explain why the army adopted night writing.
 
-**14.** Paragraph 8 differs from the rest of the passage in that it:
+**14.** The tenth paragraph differs from the rest of the passage in that it:
 
-- F. describes opposition to the change.
-- G. presents the author's personal reflection on the change.
-- H. presents statistics about the change.
-- J. predicts how the system will change in the future.
+- F. predicts how the subject will change in the future.
+- G. provides statistics that support the author's argument.
+- H. presents the author's personal reflection on braille.
+- J. describes opposition to a change in detail.
 
-**15.** According to the passage, the first edition appeared in:
+**15.** According to the passage, Barbier's original code differed from Braille's system in that Barbier's code:
 
-- A. 1866.
-- B. 1876.
-- C. 1884.
-- D. 1906.
+- A. was officially adopted in 1854.
+- B. included signs for music.
+- C. was printed in large raised letters.
+- D. used cells of up to twelve dots.
 
-**16.** According to the passage, Melvil Dewey is best described as someone who:
+**16.** In the passage, the author compares reading with raised letters, for those who managed it, to:
 
-- F. preferred the old practice to any new system.
-- G. acted to put a practical system into use.
-- H. was mainly responsible for official recognition of the change.
-- J. opposed the change at first.
+- F. a one-way street.
+- G. a heavy volume.
+- H. a military code.
+- J. a lamp in the dark.
 
-**17.** The author most likely refers to "a set of choices made by particular people" in the last paragraph to suggest that:
+**17.** The author most likely mentions that soldiers could read night writing without lighting a lamp in order to:
 
-- A. familiar systems are the result of human decisions rather than natural facts.
-- B. the people involved have been forgotten unfairly.
-- C. the system will soon be replaced.
-- D. most innovations fail to solve their problems.
+- A. suggest that Barbier was himself blind.
+- B. explain the original purpose of Barbier's system.
+- C. show that the army preferred braille to raised letters.
+- D. emphasize how dangerous the school was at night.
 
-**18.** As it is used in paragraph 1, the word *plain* most nearly means:
+**18.** As it is used in paragraph 10, the word *modesty* most nearly means:
 
-- F. ordinary.
-- G. flat land.
-- H. undecorated.
-- J. obvious.
+- F. shyness.
+- G. simplicity.
+- H. decency.
+- J. humility.
 
 ### INFORMATIONAL: Passage III
 
-*Passage A, "The Return of the Farmers Market," and Passage B, a personal essay, were written for this practice test.*
+*Passage A, "Scoring the Poem," and Passage B, a personal essay, were written for this practice test.*
 
 **Passage A**
 
-[1] Farmers markets are hardly a new feature of American communities, although they are often described as if they were. For much of American history, town markets were the main place where farmers sold food directly to customers, and the number of farmers markets in the United States grew from fewer than 2,000 in the mid-1990s to more than 8,000 two decades later. Seen in this light, the current enthusiasm is less an invention than a revival of an old and recurring idea.
+[1] The poetry slam was invented in Chicago in the mid-1980s by Marc Smith, a construction worker and poet who had grown frustrated with readings at which poets mumbled into their manuscripts while audiences waited politely for the end. Smith's solution was to turn the reading into a competition. Poets performed their work, and judges chosen at random from the audience held up scores from zero to ten, often to loud approval or protest from everyone else in the room.
 
-[2] For a time, many of these efforts faded from public view, displaced by changing tastes and by the growth of suburbs. Since the 1990s, cities and towns have revived open-air markets in parking lots, parks, and closed-off streets. What began as a modest way to make use of neglected spaces soon became something larger: a means by which residents could reshape their surroundings without waiting for permission or funding from distant authorities.
+[2] The format spread quickly. Within a few years, slams were being held in cities across the United States, and in 1990 the first National Poetry Slam brought teams from several cities together. Today slams take place on every continent, and youth slam programs have introduced thousands of students to poetry as something to be spoken and heard rather than merely studied on the page.
 
-[3] Researchers in fields ranging from public health to urban planning have since documented benefits that extend well beyond the obvious. In particular, markets keep more of each dollar in the local economy and let shoppers talk directly with growers. Because such projects bring people of different ages, occupations, and backgrounds into regular contact, they can function as informal community centers, places where neighbors who might otherwise never meet discover shared concerns.
+[3] Supporters argue that the slam has restored a connection between poetry and its audience that had weakened over the twentieth century, when much poetry came to be written primarily for other poets. A slam poem must reach listeners in a single hearing, and the immediate response of the crowd rewards clarity, rhythm, and emotional honesty.
 
-[4] Yet these projects are often vulnerable in ways that their supporters are reluctant to acknowledge. Small markets can struggle when bad weather or high fees keep vendors away; the situation highlights a tension at the heart of the movement: the qualities that make markets appealing, such as small farms and seasonal food, also make them fragile. Any honest account of their success must reckon with that tension rather than celebrate their achievements alone.
+[4] Critics, including some poets, respond that the scoring rewards performance over substance, encouraging work that is loud and dramatic at the expense of subtlety. Smith himself has often said that the points are not the point, a phrase repeated at many slams as a reminder that the competition exists to draw people in, not to settle which poem is best.
 
-[5] None of this suggests that the movement is doomed, or that its supporters have been naive about the obstacles they face. On the contrary, the most durable projects have tended to be those whose organizers planned for these vulnerabilities from the beginning, securing agreements with property owners, cultivating relationships with local officials, and recruiting younger participants who could carry the work forward. Enthusiasm may launch a project, but only careful planning sustains one.
+[5] The rules of a slam are deliberately simple. Poems must usually be the performer's own work and must stay within a time limit, often three minutes; props, costumes, and musical accompaniment are generally forbidden, so that the words and the voice that delivers them must carry the performance on their own.
 
 **Passage B**
 
-[6] For as long as I could remember, the empty parking lot behind the old train depot had been nothing but cracked asphalt and a single flickering streetlight. Most people hurried through it on the way somewhere else. Nobody stayed long, and nobody seemed to expect that it would ever be anything else.
+[6] I was fifteen the first time I went to a slam, dragged by a friend who promised it would be over by nine, and I sat near the door so that I could leave. What I found instead changed my mind about a great many things.
 
-[7] The summer I turned seventeen, my aunt, who grew strawberries on five acres outside town decided that something should change. There were phone calls and letters and meetings I was not invited to, and then one morning there was a sign-up sheet taped to every door on the block asking for one Saturday of work from every household.
+[7] Like most kids, I had assumed that poetry slams were for other people, older people or people with some special talent or reason to care. Nobody in my family had ever suggested otherwise, and nothing in my experience had given me any reason to doubt it.
 
-[8] I gave one Saturday because my mother made me. I gave the next because I wanted to see what would happen. We painted stall numbers on the asphalt and borrowed folding tables from a church. A neighbor I had never heard say more than "good morning" turned out to know everything about judging ripeness and would not stop talking about it, and by the end of the summer I had learned more from him than from a year of school.
+[8] Then I noticed a poet who forgot her lines halfway through, stood silent for a long moment, and was cheered louder than anyone else when she found her place. I could not have explained why it affected me so much, and I am not sure I can explain it now. I only remember that I stopped moving and stood there for a long time, and that when I was finally pulled away, I asked when we could come back.
 
-[9] What surprised me most was not the finished market, though it was better than I had imagined; it was what happened around it: the market became the place where everyone in town learned the week's news. People who had lived side by side for years, nodding politely and nothing more, were finally talking to one another.
+[9] I went back many times after that, first with my family and then on my own. By the time I was seventeen, I was helping out at the back room of a coffee shop on Grand Avenue, which until then had been, for me, a space usually reserved for chess players and people studying for exams. We wrote, rewrote, and rehearsed in front of one another until we could say our poems without looking at the page, and a senior who had competed in the city finals and gave notes so blunt that they were almost funny made it a personal mission to teach me everything I did not know, which was nearly everything.
 
-[10] Not everything went smoothly. There were arguments about schedules and money, and one neighbor complained so often that we began to joke about it. But even the arguments felt different from before. People were disagreeing about something they shared, which, I eventually realized, is not the same thing as having nothing to say to one another at all.
+[10] What I came to love was less the thing itself than what happened around it: the audience snapped and shouted for poems by kids who barely spoke in class; I did not have a name for that feeling then. I am not sure I have one now.
 
-[11] I am in college now, studying agricultural economics, and I have read the research about what projects like ours do for a neighborhood. It all rings true, and I can cite the studies if anyone asks. But no study can capture what it felt like the first time I walked past that spot and saw it full of people I knew.
+[11] I am studying literature these days, and I sometimes try to explain to people why a poetry slam matters. I usually fail. The honest answer is that I was a kid who expected nothing, and I was given something, and I have spent a good part of my life since trying to pass it on.
 
-**19.** According to Passage A, one reason these community projects can be vulnerable is that:
+**19.** According to Passage A, Marc Smith created the poetry slam in part because he was frustrated with:
 
-- A. bad weather or high fees can keep vendors away.
-- B. they cannot be adapted to different neighborhoods.
-- C. they are opposed by most researchers.
-- D. they rarely attract volunteers after the first year.
+- A. the cost of publishing poetry.
+- B. judges who favored famous poets.
+- C. readings at which poets mumbled and audiences waited for the end.
+- D. the lack of poetry taught in schools.
 
-**20.** As it is used in paragraph 3, the word *informal* most nearly means:
+**20.** As it is used in paragraph 3, the word *immediate* most nearly means:
 
-- F. temporary.
-- G. unofficial.
-- H. secret.
-- J. impolite.
+- F. closely related.
+- G. instant.
+- H. nearest.
+- J. urgent.
 
-**21.** Based on Passage A, which statement best captures the tension the author identifies in the fourth paragraph?
+**21.** Based on Passage A, which statement best captures the relationship between scoring and the purpose of a slam?
 
-- A. Such projects succeed only when governments pay for them.
-- B. Such projects appeal mainly to older residents.
-- C. The qualities that make markets appealing, such as small farms and seasonal food, also make them fragile.
-- D. Such projects rarely last more than a single season.
+- A. The scores are the most important result of every slam.
+- B. The scores are chosen by professional poets.
+- C. The scores are meant mainly to draw people in rather than to decide which poem is best.
+- D. The scores are meant to discourage dramatic performance.
 
-**22.** Which of the following details does the narrator of Passage B highlight as the most surprising result of the project?
+**22.** Which of the following details does the author of Passage B highlight as the moment that changed the author's attitude?
 
-- F. The size of the finished market
-- G. The number of volunteers who signed up
-- H. The market became a place to share the week's news
-- J. The cost of building the market
+- F. The audience cheering for a poet who had forgotten her lines
+- G. A conversation with a stranger
+- H. The cost of admission
+- J. The size of the final slam of the year
 
-**23.** In the context of Passage B, the main point of the eighth paragraph is that the narrator:
+**23.** In the context of Passage B, the main point of the third paragraph is that the author:
 
-- A. regretted volunteering for the project.
-- B. was more interested in the work's difficulty than in its results.
-- C. moved from reluctance to curiosity as the work revealed unexpected things about the neighbors.
-- D. had trouble persuading neighbors to help.
+- A. was bored and eager to leave.
+- B. was more interested in the building than in the people.
+- C. was unexpectedly moved by a single sight.
+- D. was embarrassed by what other people were doing.
 
-**24.** Based on Passage B, it can reasonably be inferred that the narrator views the experience as:
+**24.** Based on Passage B, it can reasonably be inferred that the author views that first experience as:
 
-- F. a chore that the narrator still regrets.
-- G. important mainly for its practical results.
-- H. an influence on later interests and a lasting memory.
-- J. less meaningful than the research the narrator has read.
+- F. a disappointing experience.
+- G. a transformative experience.
+- H. significant in childhood but not in adulthood.
+- J. memorable but ultimately unimportant.
 
 **25.** Compared to Passage A, Passage B focuses more on:
 
-- A. research about farmers markets.
-- B. the history of farmers markets.
-- C. a firsthand experience of creating one market.
-- D. conflicts over who owns the land.
+- A. the author's personal experience with poetry slams.
+- B. the spread of slams to other countries.
+- C. the origins of the poetry slam.
+- D. debates about how poems are scored.
 
-**26.** Which of the following elements of Passage A is NOT included in Passage B?
+**26.** Which of the following elements of Passage B is NOT included in Passage A?
 
-- F. A mention of neighbors interacting with one another
-- G. A reference to research on such projects
-- H. A description of preparing a site for a market
-- J. A historical account of earlier projects of this kind
+- F. An account of the author's first experience of a poetry slam
+- G. A reference to poetry slams
+- H. A reference to young people performing poetry
+- J. A mention of audiences responding to poets
 
-**27.** The authors of both passages would most likely agree that farmers markets:
+**27.** The authors of both passages would most likely agree that poetry slams:
 
-- A. can strengthen connections among neighbors.
-- B. should be run by city governments.
-- C. are valuable mainly for economic reasons.
-- D. were more popular in the past than they are today.
+- A. should be judged by professional poets.
+- B. reward subtle poems over dramatic ones.
+- C. were more popular in the 1980s than they are today.
+- D. can make poetry more appealing to people who might otherwise ignore it.
 
 ### INFORMATIONAL: Passage IV
 
-*This passage, "Life Without Sunlight," was written for this practice test.*
+*This passage, "The Restless Floor of the Sea," was written for this practice test. The theory of plate tectonics holds that Earth's outer shell is divided into large plates that move slowly over time.*
 
-[1] For much of the twentieth century, scientists were confident that they understood life on Earth. The standard explanation held that all food webs ultimately depended on energy from sunlight. The reasoning seemed sound, even obvious: plants and algae, which use sunlight to make food, were believed to support every ecosystem. In practice, biologists expected the deep sea floor to be nearly lifeless. There was, however, one nagging difficulty that the explanation never fully resolved: almost no one had seen the deep sea floor directly.
+[1] For centuries, geologists assumed that the continents had always occupied the same positions, since no one could imagine a force strong enough to move them. To explain why similar fossils appeared on continents separated by oceans, they proposed long-vanished land bridges that had supposedly sunk beneath the sea, though no trace of such bridges had ever been found on the ocean floor.
 
-[2] In 1977, the crew of the research submersible Alvin, a team of geologists studying the Galápagos Rift, noticed something that did not fit: dense communities of giant tube worms, clams, and crabs clustered around hot springs on the sea floor. Most colleagues, who had little reason to doubt an explanation that had served them well for decades, were unimpressed; they assumed that the animals must be living on food that drifted down from the surface. Observations that contradict a well-established theory are easy to explain away, particularly when the theory has served its users well for decades, and for a time this one was explained away too.
+[2] The same assumption shaped explanations of mountains. Many geologists believed that the planet had been slowly cooling and contracting since its formation, wrinkling its crust the way the skin of a drying apple wrinkles, and that mountain ranges were the folds produced by this shrinking.
 
-[3] Progress, when it finally came, depended on new collaborators and, eventually, on new tools and techniques that had not existed when the first observation was made. biologists who later joined the expeditions, scientists who had not expected to be needed, took up the problem, but the work was slow and frustrating, because the team had brought no equipment for collecting animals. Then, in 1979, came a breakthrough: researchers found that the animals depended on bacteria that make food from chemicals in the vent water.
+[3] In 1912, Alfred Wegener, a German scientist who studied weather and climate, proposed instead that the continents had once been joined and had slowly drifted apart. He pointed to the way the coastlines of South America and Africa fit together and to identical fossil reptiles found on both. Most geologists rejected the idea, chiefly because Wegener could not explain what force could push continents through solid rock.
 
-[4] Even so, a single observation, however intriguing, could not overturn decades of scientific agreement. Skeptics reasonably demanded stronger evidence, and they were right to do so. That evidence arrived in 1981, when studies of tube worms showed that they had no mouth or gut and instead housed bacteria inside their bodies. Moreover, the bacteria use hydrogen sulfide from the vents rather than sunlight as their source of energy.
+[4] Wegener was not a geologist by training, and many specialists resented an outsider's attempt to overturn the foundations of their field. He died in 1930 on an expedition across the Greenland ice sheet, decades before his central idea was vindicated, though in a form that differed considerably from the one he had proposed.
 
-[5] The episode illustrates a recurring pattern in the history of oceanography. An unexpected observation is rarely enough, by itself, to change established opinion; scientists are trained to be cautious, and most surprising results do turn out to be errors. What eventually persuades a skeptical community is an accumulation of independent lines of evidence, each of which would be difficult to dismiss on its own and which together become impossible to ignore.
+[5] The decisive evidence came from the ocean floor, which was almost entirely unmapped in Wegener's lifetime. In the early 1950s, Marie Tharp, a geologist who turned depth soundings into maps, noticed a deep valley running along the crest of the Mid-Atlantic Ridge, a feature suggesting that the sea floor was being pulled apart there. Her colleagues were skeptical at first, but further soundings confirmed the valley's existence along the length of the ridge.
 
-[6] Acceptance came gradually rather than all at once, as is typical when an established idea gives way. Within a decade, scientists recognized vent communities as ecosystems powered by chemical energy; the shift was later marked by the term chemosynthesis in textbooks, a sign of how thoroughly the once-dismissed observation had been absorbed into the mainstream of oceanography.
+[6] Tharp worked largely from data collected by others, since women were at that time not permitted aboard many research vessels. Her painstaking method involved plotting thousands of depth readings by hand and drawing the shape of the ocean floor between them, producing maps that revealed mountain ranges and valleys no human eye had ever seen.
 
-[7] Today, hundreds of vent fields have been found along the world's mid-ocean ridges. That finding has, in turn, raised new questions, including whether similar ecosystems could exist on other worlds. The story is a reminder that science advances not only by answering questions but by discovering which questions are worth asking. Overturning one theory, it turns out, often opens the door to many more questions.
+[7] In 1963, researchers studying the magnetism of the sea floor reported that the rock on either side of the ridge was arranged in matching stripes. As molten rock rose at the ridge and cooled, it recorded the direction of Earth's magnetic field, which reverses periodically; as the new floor spread outward, it carried that record with it, producing mirror-image bands on both sides of the ridge.
 
-**28.** In the context of the passage, how does the observation made in 1977 relate to the standard explanation described in paragraph 1?
+[8] The magnetic evidence fit a hypothesis advanced a few years earlier by the geologist Harry Hess, who had proposed that hot material rises beneath the ridges, creates new crust, and spreads away from them, while old crust sinks back into the interior along deep ocean trenches.
 
-- F. The observation confirmed the standard explanation.
-- G. The observation challenged the standard explanation.
-- H. The observation had no bearing on the standard explanation.
-- J. The observation supported the standard explanation in some ways but not in others.
+[9] By the end of the 1960s, most geologists had accepted a new theory, plate tectonics, in which Earth's surface is broken into rigid plates that move over a hotter, more pliable layer beneath.
 
-**29.** Which of the following statements best summarizes the events described in paragraph 3?
+[10] The theory explained a great deal at once: why most earthquakes and volcanoes occur along narrow belts, why great mountain ranges such as the Himalayas rise where continents collide, and why the oldest rocks of the ocean floor are far younger than the oldest rocks on land.
 
-- A. Funding for the research was withdrawn.
-- B. The researchers abandoned the problem for several years.
-- C. New work led to a breakthrough when researchers found that the animals depended on bacteria that make food from chemicals in the vent water.
-- D. biologists who later joined the expeditions disproved the earlier observation.
+[11] Today satellite measurements show plates moving a few centimeters each year, about as fast as fingernails grow, and geologists continue to debate exactly which forces drive them, a reminder that the evidence that redrew the map also raised new questions.
 
-**30.** The main purpose of the fourth paragraph is to:
+**28.** In the context of the passage, how does the discovery of matching magnetic stripes relate to the idea that the continents have always stayed in place?
 
-- F. argue that the skeptics were careless.
-- G. describe the life of the scientist who made the first observation.
-- H. explain why further evidence was needed and describe the evidence that followed.
-- J. explain how the discovery is used today.
+- F. The discovery of matching magnetic stripes confirms the idea that the continents have always stayed in place.
+- G. The discovery of matching magnetic stripes suggests that the idea that the continents have always stayed in place is accurate.
+- H. The discovery of matching magnetic stripes supports the idea that the continents have always stayed in place in some ways and does not support it in others.
+- J. The discovery of matching magnetic stripes does not support the idea that the continents have always stayed in place.
 
-**31.** According to the passage, before 1977 most scientists believed that:
+**29.** Which of the following statements best summarizes Tharp's work as it is presented in the fifth paragraph?
 
-- A. coelacanths had died out at roughly the same time as the dinosaurs.
-- B. the continents had always stayed in the same places.
-- C. stress, spicy food, and excess stomach acid wore away the lining of the stomach.
-- D. all food webs ultimately depended on energy from sunlight.
+- A. Tharp proved that land bridges had once connected the continents.
+- B. Tharp's maps revealed a valley that suggested the sea floor was being pulled apart.
+- C. Tharp discovered fossils on the ocean floor.
+- D. Tharp showed that the Mid-Atlantic Ridge was not a real feature.
 
-**32.** In the context of the passage, the statement in paragraph 2 that colleagues "assumed that the animals must be living on food that drifted down from the surface" mainly serves to:
+**30.** The main purpose of the seventh paragraph is to:
 
-- F. prove that the observation was mistaken.
-- G. suggest that the observer was careless.
-- H. show how others explained away the observation.
-- J. describe the procedure used to make the observation.
+- F. describe the methods Tharp used to make her maps.
+- G. argue that Wegener's evidence was mistaken.
+- H. explain why Earth's magnetic field reverses.
+- J. explain how magnetic stripes on the sea floor provided evidence of spreading.
 
-**33.** According to the passage, the crew of the research submersible Alvin was:
+**31.** According to the passage, most geologists rejected Wegener's proposal chiefly because:
 
-- A. a museum curator in East London, South Africa.
-- B. a team of geologists studying the Galápagos Rift.
-- C. a pathologist at Royal Perth Hospital in Australia.
+- A. no fossils had been found on both continents.
+- B. he had studied weather rather than rocks.
+- C. the coastlines of South America and Africa do not fit together.
+- D. he could not explain what force could move the continents.
+
+**32.** In the context of the passage, the statement in the first paragraph that they proposed long-vanished land bridges mainly serves to:
+
+- F. describe the evidence Tharp found on the sea floor.
+- G. suggest that land bridges still exist.
+- H. prove that the continents were once joined.
+- J. show how geologists explained the fossil evidence without moving the continents.
+
+**33.** According to the passage, Marie Tharp was:
+
+- A. a physicist who studied Earth's magnetic field.
+- B. a satellite engineer.
+- C. a geologist who turned depth soundings into maps.
 - D. a German scientist who studied weather and climate.
 
-**34.** In the context of the passage, the detail that the bacteria use hydrogen sulfide from the vents rather than sunlight as their source of energy provides support for the claim that:
+**34.** In the context of the passage, the detail that rock on either side of the ridge was arranged in matching stripes provides support for the claim that:
 
-- F. the original observation had been contaminated.
-- G. the standard explanation was still largely accurate.
-- H. the new explanation of life on Earth was correct.
-- J. further research on the subject was unnecessary.
+- F. land bridges once connected South America and Africa.
+- G. Earth's magnetic field has always pointed in the same direction.
+- H. new sea floor forms at the ridge and spreads outward.
+- J. the continents have never moved.
 
-**35.** According to the passage, the evidence described in paragraph 4 came in:
+**35.** According to the passage, the report of matching magnetic stripes was made in:
 
-- A. 1966.
-- B. 1977.
-- C. 1979.
-- D. 1981.
+- A. 1912.
+- B. 1952.
+- C. 1963.
+- D. 1969.
 
-**36.** Based on the passage, the phrase "opens the door" (last paragraph) is most likely meant to be read:
+**36.** Based on the passage, the phrase "redrew the map" (last paragraph) is most likely meant to be read:
 
-- F. literally; more scientists were hired.
-- G. literally; laboratories expanded after the discovery.
-- H. figuratively; answering one question leads researchers to new ones.
-- J. figuratively; the new explanation was later disproved.
+- F. literally; the continents moved during the 1960s.
+- G. figuratively; the evidence changed scientists' understanding of Earth's surface.
+- H. figuratively; the evidence was later shown to be false.
+- J. literally; mapmakers redrew the borders between countries.
 
 *End of Test 3.*
 

@@ -13,44 +13,44 @@
 | 7 | A | KLA |
 | 8 | G | CSE |
 | 9 | C | POW |
-| 10 | G | POW |
-| 11 | A | KLA |
-| 12 | H | POW |
-| 13 | A | CSE |
+| 10 | J | POW |
+| 11 | A | CSE |
+| 12 | F | KLA |
+| 13 | B | POW |
 | 14 | G | CSE |
-| 15 | B | POW |
-| 16 | G | CSE |
-| 17 | D | CSE |
-| 18 | H | POW |
-| 19 | A | CSE |
-| 20 | J | KLA |
-| 21 | D | KLA |
-| 22 | H | CSE |
-| 23 | A | POW |
-| 24 | G | POW |
-| 25 | C | POW |
-| 26 | J | CSE |
-| 27 | C | CSE |
-| 28 | G | POW |
-| 29 | C | KLA |
-| 30 | H | POW |
-| 31 | A | CSE |
-| 32 | G | KLA |
-| 33 | B | CSE |
-| 34 | J | POW |
-| 35 | C | POW |
-| 36 | J | CSE |
-| 37 | A | KLA |
-| 38 | F | CSE |
-| 39 | C | POW |
+| 15 | C | POW |
+| 16 | J | CSE |
+| 17 | C | POW |
+| 18 | F | CSE |
+| 19 | B | CSE |
+| 20 | G | KLA |
+| 21 | C | CSE |
+| 22 | H | POW |
+| 23 | D | KLA |
+| 24 | F | POW |
+| 25 | B | POW |
+| 26 | G | CSE |
+| 27 | C | KLA |
+| 28 | H | KLA |
+| 29 | D | POW |
+| 30 | G | POW |
+| 31 | C | CSE |
+| 32 | F | CSE |
+| 33 | D | CSE |
+| 34 | G | POW |
+| 35 | A | POW |
+| 36 | H | CSE |
+| 37 | D | CSE |
+| 38 | F | POW |
+| 39 | A | KLA |
 | 40 | J | POW |
-| 41 | C | Not scored |
+| 41 | D | Not scored |
 | 42 | J | Not scored |
-| 43 | D | Not scored |
+| 43 | C | Not scored |
 | 44 | F | Not scored |
-| 45 | A | Not scored |
-| 46 | G | Not scored |
-| 47 | C | Not scored |
+| 45 | B | Not scored |
+| 46 | J | Not scored |
+| 47 | A | Not scored |
 | 48 | J | Not scored |
 | 49 | A | Not scored |
 | 50 | G | Not scored |
@@ -109,42 +109,42 @@
 
 | # | Answer | Category |
 | --- | --- | --- |
-| 1 | A | Not scored |
+| 1 | B | Not scored |
 | 2 | F | Not scored |
-| 3 | B | Not scored |
-| 4 | J | Not scored |
-| 5 | C | Not scored |
-| 6 | J | Not scored |
-| 7 | B | Not scored |
-| 8 | F | Not scored |
-| 9 | B | Not scored |
-| 10 | G | CS |
-| 11 | A | KID |
-| 12 | G | KID |
-| 13 | A | CS |
-| 14 | G | CS |
-| 15 | B | KID |
-| 16 | G | KID |
-| 17 | A | CS |
-| 18 | J | CS |
-| 19 | A | KID |
+| 3 | D | Not scored |
+| 4 | F | Not scored |
+| 5 | B | Not scored |
+| 6 | F | Not scored |
+| 7 | D | Not scored |
+| 8 | G | Not scored |
+| 9 | C | Not scored |
+| 10 | H | CS |
+| 11 | C | KID |
+| 12 | H | KID |
+| 13 | C | CS |
+| 14 | H | CS |
+| 15 | D | KID |
+| 16 | F | KID |
+| 17 | B | CS |
+| 18 | G | CS |
+| 19 | C | KID |
 | 20 | G | CS |
 | 21 | C | KID |
-| 22 | H | KID |
+| 22 | F | KID |
 | 23 | C | KID |
-| 24 | H | KID |
-| 25 | C | IKI |
-| 26 | J | IKI |
-| 27 | A | IKI |
-| 28 | G | IKI |
-| 29 | C | KID |
-| 30 | H | CS |
+| 24 | G | KID |
+| 25 | A | IKI |
+| 26 | F | IKI |
+| 27 | D | IKI |
+| 28 | J | IKI |
+| 29 | B | KID |
+| 30 | J | CS |
 | 31 | D | KID |
-| 32 | H | CS |
-| 33 | B | KID |
+| 32 | J | CS |
+| 33 | C | KID |
 | 34 | H | IKI |
-| 35 | D | KID |
-| 36 | H | CS |
+| 35 | C | KID |
+| 36 | G | CS |
 
 ## Science
 

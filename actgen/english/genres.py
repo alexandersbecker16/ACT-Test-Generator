@@ -20,6 +20,12 @@ class SafeDict(dict):
         return "{" + key + "}"
 
 
+def alts(rng, text: str) -> str:
+    """Expand «a|b|c» phrasing alternatives (kept apart from the [[...]] slot markup)."""
+    import re
+    return re.sub(r"«([^«»]*)»", lambda m: rng.choice(m.group(1).split("|")), text)
+
+
 def fill(template: str, V: dict) -> str:
     # two passes so that facts containing {his} etc. are resolved too
     out = string.Formatter().vformat(template, (), SafeDict(V))
@@ -78,7 +84,7 @@ def profile(rng, short: bool = False) -> dict:
 
     p1 = rng.choice([
         para("{first}'s early interest in {discipline}",
-             "Growing up in {town}, {state}, a small river town where most families worked at the paper mill, {full} [[v spend past s]] most afternoons {early}, often staying outside until it was too dark to see.",
+             "Growing up in {town}, {state}, «a small river town where most families worked at the paper mill|a farming town of a few thousand people|a quiet town at the edge of the county», {full} [[v spend past s]] most afternoons {early}, often staying outside until it was too dark to see.",
              "{He} rarely [[v follow past s]] the instructions that came with a kit or a recipe[[j semi]]{he} preferred to work out problems on {his} own, even when that meant failing several times first. >> Teachers soon learned to let {him} finish a project before asking any questions about it.",
              "That stubborn curiosity, which some of {his} relatives found exhausting, would eventually lead {him} to {discipline}[[nrdel a definition of the field that {first} would eventually enter|{gloss}]]."),
         para("{first}'s childhood fascination with {discipline}",
@@ -91,7 +97,7 @@ def profile(rng, short: bool = False) -> dict:
              "After high school, {first} studied {discipline} at {college}, where {he} met {mentor}, {a_mentor_role} known throughout the region for {mentor_trait}.",
              "{mentor_last} [[v insist past s]] that students learn by {method}[[j period]]{first} later called that lesson the most important of {his} entire career.",
              "[[tr sequence]]{he} [[v take past s]] a job at a small {workplace} in {city2}, where {he} spent several years {apprentice_task} and learning how real projects [[red began]].",
-             "The work demanded long hours, careful calculations, and [[pat constant attention to detail|a person who pays attention to detail|being attentive to details all the time|details, which needed attention]], but {first} has said that {he} would not trade those years for anything."),
+             "The work demanded long hours, careful calculations, and [[pat constant attention to detail|a person who pays attention to detail|being attentive to details all the time|details, which needed attention]], «but {first} has said that {he} would not trade those years for anything|and {first} still describes them as the best education {he} ever received|yet {first} remembers them fondly»."),
         para("{first}'s years as an apprentice",
              "{first} [[v earn past s]] a degree in {discipline} from {college} in {grad}, graduating near the top of {his} class.",
              "Rather than join a large firm, {he} chose to work for {mentor}, {a_mentor_role} whose small {workplace} [[v be past s]] famous for {mentor_trait}.",
@@ -110,7 +116,7 @@ def profile(rng, short: bool = False) -> dict:
               "Colleagues describe {him} as [[w careful]] but generous[[j semi]]{he} often stays late to help younger {roles} with their work, answering questions long after the office has emptied.",
               "[[cs {g} team]] [[v complete presperf p]] more than {n_projects} projects since {grad}, and {he} has [[red planned]] each one with the same patience.")
     p5 = para("{first}'s legacy",
-              "In {honor_year}, {first} received {honor}, an honor that {he} accepted on behalf of everyone who had worked beside {him}.",
+              "In {honor_year}, {first} received {honor}, «an honor that {he} accepted on behalf of everyone who had worked beside {him}|which {he} insisted belonged to {his} whole team|an award {he} accepted with characteristic modesty».",
               "{He} used the prize money to start a program that [[v teach present s]] {program_audience} the basics of {discipline} through hands-on projects.",
               "[[goal conclude the essay by connecting to an idea from its opening paragraph|For {first}, the program offers young people what {he} once had: {early_short}|The program meets on weekday afternoons in a rented classroom|Many {roles} work long hours to meet deadlines|{college} has also expanded its {discipline} department]].")
     paras = [p1, p2, p3, p4, p5] if not short else [p1, p3, p5]
@@ -139,20 +145,20 @@ def institution(rng, short: bool = True) -> dict:
     V.update(founded=founded, declined=founded + rng.randint(55, 75), revived=founded + rng.randint(95, 115))
     paras = [
         para("the founding of {short}",
-             "In {founded}, {founders} [[v open past p]] {thing} to {purpose}, a goal that seemed modest at the time but would shape the town for generations.",
-             "For decades, {short}[[nr {building}]] [[v be past s]] one of the busiest places in town, crowded from early morning until well after dark. >> On some days, the line of {people} stretched around the block.",
-             "Residents valued it for its convenience, its low prices, and [[pat its lively atmosphere|the way it was lively|being lively and crowded|an atmosphere, which was lively]], and they [[w admired]] the sense of pride it gave the town."),
+             "In {founded}, {founders} [[v open past p]] {thing} to {purpose}, «a goal that seemed modest at the time but would shape the town for generations|a modest aim that nonetheless shaped the town for generations|an ambition few people expected to last».",
+             "For decades, {short}[[nr {building}]] [[v be past s]] one of the busiest places in town, «crowded from early morning until well after dark|rarely empty from opening until closing|the place where half the town seemed to pass each day». >> On some days, the line of {people} stretched around the block.",
+             "Residents valued it for its convenience, its low prices, and [[pat its lively atmosphere|the way it was lively|being lively and crowded|an atmosphere, which was lively]], and they [[w admired]] «the sense of pride it gave the town|the way it made the town feel like a real community|what it said about the town to visitors»."),
         para("the decline and revival of {short}",
-             "That changed in the {decade}s, when {decline}[[j period]]by {declined}, {short} had closed, and its doors remained locked for years.",
-             "[[tr counter]]many residents refused to let it disappear, and a small group [[v begin past p]] meeting to discuss what could be done.",
+             "That changed in the {decade}s, when {decline}[[j period]]by {declined}, {short} had closed, and «its doors remained locked for years|it sat empty for more than a decade|the building began, slowly, to fall apart».",
+             "[[tr counter]]«many residents refused to let it disappear|not everyone was willing to give up on it|a few longtime residents could not bear to see it go», and a small group [[v begin past p]] meeting «to discuss what could be done|in a church basement to make plans|every week to look for a solution».",
              "In {revived}, {revival}[[nrdel a detail about how the revival was paid for|a project funded almost entirely by donations]].",
-             "Today, {today}, and the people who [[red planned]] the revival can see their work paying off every week."),
+             "Today, {today}, and the people who [[red planned]] the revival «can see their work paying off every week|say the effort was worth every hour|are already thinking about what comes next»."),
     ]
     V["decade"] = (V["declined"] - 10) // 10 * 10
     if not short:
         paras.insert(1, para("the role {short} played in town life",
-                             "{Short} was more than a place for {activity}[[j semi]]it was where neighbors met to share news.",
-                             "Every summer, the town [[v hold past s]] a festival there that drew visitors from three counties."))
+                             "{Short} was more than a place for {activity}[[j semi]]«it was where neighbors met to share news|it was the place where the town gathered|it served as an unofficial town square».",
+                             "Every summer, the town [[v hold past s]] «a festival there that drew visitors from three counties|a fair there that people planned their summers around|a celebration there that filled every street nearby»."))
     return finish(V, paras, title=fill("The Second Life of {Thing}", {**V, "Thing": V["thing"].replace("the ", "", 1)}),
                   tangents=[I["tangent"]],
                   purpose_true="trace the history of a single local landmark",
@@ -177,17 +183,17 @@ def narrative(rng, short: bool = False) -> dict:
          "a_rel": morph.a(rel), "later_age": morph.number_word(rng.choice([16, 17, 19, 20])), "town": town(rng)}
     paras = [
         para("the narrator's routine with {a_rel}",
-             "The year I was {age}, my {rel} and I spent {time} {verb_ing} at {place}, a routine that began almost by accident and lasted for the rest of my childhood.",
+             "The year I was {age}, my {rel} and I spent {time} {verb_ing} at {place}, «a routine that began almost by accident and lasted for the rest of my childhood|a habit that started as a favor and became a tradition|an arrangement neither of us ever planned but both of us kept».",
              "{rHe} [[v pack past s]] the same gear each time[[colon]]{gear}.",
-             "I remember {sense} more clearly than anything we said, perhaps because we said very little at all."),
+             "«I remember {sense} more clearly than anything we said, perhaps because we said very little at all|What stays with me is {sense}, not our conversations, which were brief|Even now I can recall {sense}, though I could not repeat a single thing we talked about»."),
         para("what the activity was like",
-             "At first, I was a terrible student[[j semi]]I wanted everything to happen immediately, and I complained whenever it did not.",
+             "At first, I was a terrible student[[j semi]]«I wanted everything to happen immediately, and I complained whenever it did not|I was impatient, restless, and quick to give up|I expected to be good at it right away and sulked when I was not».",
              "My {rel} [[v be past s]] patient with me, though, and [[w explained]] each step as many times as I needed, never once raising {rhis} voice. >> {rHe} never once took the work out of my hands.",
-             "Most of the time, we simply waited and watched {detail}, and slowly I [[red began]] to notice things I had overlooked."),
+             "Most of the time, we simply waited and watched {detail}, and «slowly|gradually|little by little» I [[red began]] to notice things I had overlooked."),
         para("a turning point for the narrator",
              "I still remember {key}, which happened on an ordinary morning that gave no warning of anything [[w remarkable]].",
              "My {rel} [[v say past s]] nothing[[j semi]]{rhe} just smiled and nodded toward the next task.",
-             "[[tr emphasis]]that quiet approval meant more to me than any praise could have, and I carried it with me for weeks afterward."),
+             "[[tr emphasis]]«that quiet approval meant more to me than any praise could have, and I carried it with me for weeks afterward|that small gesture told me more than a speech would have|I understood from that nod that I had finally done something right»."),
         para("what the narrator learned",
              "I am {later_age} now, and I still {still_do} on {time}, though my {rel} no longer comes along.",
              "Much of {town} has changed beyond recognition, but I [[red returned]] to {place} just last spring and found it almost exactly as I remembered.",
@@ -220,18 +226,18 @@ def argument(rng, short: bool = False) -> dict:
     V["year"] = rng.randint(2008, 2018)
     paras = [
         para("the problem the writer wants to solve",
-             "Across the country, {problem}, and the problem tends to be worst in the communities least able to address it.",
-             "The consequences [[v be present p]] easy to overlook in any single year[[j but]]they add up over time, costing residents money, health, and opportunity.",
+             "Across the country, {problem}, «and the problem tends to be worst in the communities least able to address it|a trend that falls hardest on those with the fewest resources|and few communities have found an easy answer».",
+             "The consequences [[v be present p]] easy to overlook in any single year[[j but]]«they add up over time, costing residents money, health, and opportunity|their combined effect over a decade is considerable|they accumulate quietly until they are impossible to ignore».",
              "[[tr cause]]it is time for local leaders to take the idea of {topic} seriously rather than treating it as a passing trend."),
         para("evidence that {topic} work",
              "A growing body of research [[v support present s]] this approach.",
              "For example, {evidence}. >> {follow}",
              "Consider {example_city}, where {example} in {year}[[j period]]afterward, {result}, a change that officials [[w observed]] with some surprise."),
         para("an objection to {topic} and the writer's response",
-             "Critics argue that {objection}, and their concerns deserve a serious answer.",
+             "Critics argue that {objection}, and «their concerns deserve a serious answer|the point is worth taking seriously|that worry is not unreasonable».",
              "[[tr concession]]any new program requires an investment of money and time, and some of that investment will not pay off immediately.",
              "Over time, however, {rebuttal}[[j semi]]the costs, in other words, are [[w significant]] but manageable.",
-             "Communities that [[red planned]] carefully have generally found the transition smoother than they expected."),
+             "Communities that [[red planned]] carefully «have generally found the transition smoother than they expected|have usually avoided the worst problems|report fewer difficulties than critics predicted»."),
         para("the writer's conclusion",
              "{Claim}, and the sooner they act, the sooner residents will benefit.",
              "The cities and towns that [[v act present p]] now will be the first to enjoy {benefit}.",
@@ -258,14 +264,14 @@ def nature(rng, short: bool = True) -> dict:
     V = {**O, "Name": morph.cap(O["name"]), "Plural": morph.cap(O["plural"]), "a_name": morph.a(O["name"])}
     paras = [
         para("where the {name} lives",
-             "The {name}[[nr {a_group}]] {habitat}.",
-             "At first glance, it may not seem [[red unusual]][[j but]]its {detail} gives few hints of what it can do, and many people pass it by without a second look."),
+             "«|In the wild, |Across its range, »the {name}[[nr {a_group}]] {habitat}.",
+             "«At first glance|To a casual observer|Seen from a few feet away», it may not seem [[red unusual]][[j but]]its {detail} gives few hints of what it can do, and «many people pass it by without a second look|most hikers would walk past it without noticing|even experienced naturalists have overlooked it»."),
         para("the {name}'s remarkable abilities",
-             "Scientists have [[w studied]] the {name} for decades because {fact1}.",
+             "«Scientists|Biologists|Researchers in several countries» have [[w studied]] the {name} for «decades|many years|more than a generation» because {fact1}.",
              "[[tr addition]]{fact2}. >> {fact3_cap}.",
-             "Researchers believe the {name} [[v achieve present s]] this by {mechanism}, although many details of the process remain unclear."),
+             "«Researchers believe|Most experts now think|The leading explanation is» that the {name} [[v achieve present s]] this by {mechanism}, «although many details of the process remain unclear|though the details are still debated|but no one has yet worked out every step»."),
         para("why the {name} fascinates scientists",
-             "A single {name} {lifespan}[[j semi]]over that lifetime, it displays {wonder}.",
+             "«A single|An individual|One» {name} {lifespan}[[j semi]]«over that lifetime|in that time|during those years», it displays {wonder}.",
              "[[goal conclude the paragraph by emphasizing what makes the {name} remarkable|Few creatures of its size accomplish so much|The {name} is found in many field guides|Some people keep photographs of the {name}|Scientists use many kinds of equipment]]."),
     ]
     V["a_group"] = morph.a(O["group"])
@@ -289,9 +295,9 @@ def craft(rng, short: bool = False) -> dict:
          "years": morph.number_word(rng.choice([20, 25, 30, 35, 40])), "n_students": morph.number_word(rng.choice([12, 15, 20]))}
     paras = [
         para("{first}'s work as a {maker}",
-             "In {place} in {town}, {state}, {full} [[v work present s]] at {tool}, surrounded by shelves of {material} and unfinished projects.",
+             "In {place} in {town}, {state}, {full} [[v work present s]] at {tool}, «surrounded by shelves of {material} and unfinished projects|in a room crowded with {material}|beneath a window that lets in the morning light».",
              "{He} [[v produce present s]] {product}[[j and]]every piece is made entirely by hand, without the machines that most modern {makers} rely on.",
-             "{First_cap_craft} is slow work, but {first} [[v insist present s]] that the slowness is the point, not a problem to be solved."),
+             "«{First_cap_craft} is slow work, but {first} [[v insist present s]] that the slowness is the point, not a problem to be solved|The work is slow, and {first} [[v insist present s]] that it should be|Nothing about {craft} can be rushed, as {first} [[v insist present s]] to every visitor»."),
         para("how {first} practices {craft}",
              "The process [[v require present s]] {process}, and each step must be completed in the proper order.",
              "A single project can take weeks[[j semi]]a mistake late in the process can mean starting over from the beginning. >> {first} keeps a box of failed pieces under {his} workbench as a reminder.",
@@ -299,7 +305,7 @@ def craft(rng, short: bool = False) -> dict:
         para("why {first}'s work is admired",
              "Customers [[w admired]] {quality}, a feature that machine-made products rarely match.",
              "[[pro subj s {g}]] has been practicing {craft} for {years} years[[j semi]]{he} has never lost interest in it.",
-             "Each new commission, {he} says, teaches {him} something [[red new]] about materials {he} thought {he} already understood."),
+             "«Each new commission, {he} says, teaches {him} something [[red new]] about materials {he} thought {he} already understood|Every project, {he} says, shows {him} something [[red new]] about the work|{He} says that even now {he} learns something [[red new]] with every piece»."),
         para("{first}'s efforts to pass on the craft",
              "Recently, {first} began teaching small classes to {student}[[nrdel a detail that indicates how small the classes are|groups of no more than {n_students} people at a time]].",
              "[[tr cause]]a new generation of {makers} is learning the craft that {first} has spent decades mastering.",

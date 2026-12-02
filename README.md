@@ -24,7 +24,7 @@ style and difficulty were matched against an official practice form.
 |---|---|---|
 | **English** | 6 essays (profile, local history, personal narrative, argument, nature, craft) with underlined items | A random "world" (person, field, town, dates, obstacle, outcome) is realized through sentence templates that mark testable *slots*. Each slot knows its correct form and **derives errors by rule**: verb agreement and tense from a conjugation engine, comma splices and fused sentences at clause joins, broken nonessential-clause punctuation, pronoun case, apostrophes, informal or imprecise word choices, redundant phrasing, illogical transitions. Passage-level items (add a sentence, delete a phrase, sentence placement with Points A–D, writer's purpose) come from paragraph metadata. |
 | **Math** | 45 problems on the reference form's topic ramp | 50 parameterized generators draw new numbers, compute the answer exactly (with `fractions`), and build distractors from the specific mistakes students make (sign errors, inverted ratios, missing a step, unsimplified radicals). The key's position is randomized. |
-| **Reading** | Literary narrative, informational (history), paired passages, informational (natural science) | Each passage is written from a fact model, and its 9 questions are derived from the same model (point of view, main idea, paragraph function, detail, inference, vocabulary in context, comparison of passages), so every answer is traceable to a paragraph. Nonfiction uses curated, well-documented facts so generated passages stay accurate. |
+| **Reading** | Literary narrative, informational (humanities), paired passages, informational (natural science) | The literary narrative is composed from a plot archetype (apprenticeship, last day before a sale, a lucky object, a costly mistake, a competition, a discovered secret, a newcomer), one of 16 settings, a first- or third-person narrator and a cast, so the story itself changes from form to form, not just the names. Informational passages are built from curated, well-documented topic banks, each topic with its own paragraphs, varied openings, optional paragraphs and phrasing. Each passage's 9 questions follow the reference form's question mix for that passage (point of view, main idea, paragraph function, detail, inference, vocabulary in context, comparison, figurative language) and are tied to specific paragraphs. |
 | **Science** | 2 data-representation, 1 conflicting-viewpoints, 4 research-summary passages | Experiments are run on small models of real phenomena (enzyme activity, pendulums, seedling growth, brine-shrimp hatching, ...) with realistic noise to produce tables and SVG graphs. Questions are computed from the data (trends, interpolation, ratios, averages, controlled and dependent variables, predictions). Viewpoint questions are computed from a claim matrix. |
 
 ## Usage
@@ -65,7 +65,7 @@ actgen/
   lang/                 morphology (conjugation, pronouns, articles) and word banks
   english/              slot grammar, genre templates, fact models, item engine
   math/                 parameterized item generators and the 45-slot plan
-  reading/              fact models and passage/question builders
+  reading/              story engine, topic banks, passage/question builders
   science/              experiment models, datasets, viewpoint claim matrices
   render/               HTML (with SVG charts) and Markdown renderers
   analysis/             readability, question-style classifier, reference comparison
