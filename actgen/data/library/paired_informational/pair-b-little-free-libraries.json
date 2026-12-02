@@ -19,10 +19,10 @@
     {
       "stem": "According to Passage A, Todd Bol designed his first box to resemble a schoolhouse as a way of:",
       "choices": [
-        "honoring his mother, a former teacher who loved books.",
-        "advertising the nonprofit organization he had founded with Rick Brooks.",
-        "reminding neighbors that the books had to be returned.",
-        "imitating the converted telephone kiosks he had seen in Britain."
+        "honoring his mother, a book-loving former teacher.",
+        "advertising the nonprofit he founded with Rick Brooks.",
+        "reminding neighbors to return the books.",
+        "imitating the converted phone kiosks of Britain."
       ]
     },
     {
@@ -37,64 +37,64 @@
     {
       "stem": "Based on Passage A, which statement best captures the main concern raised by the 2017 study of book boxes in Toronto and Calgary?",
       "choices": [
-        "The boxes tended to appear where books were already easy to get, and they might draw attention away from public libraries.",
-        "The boxes were too small to hold enough books to be useful to readers of any age.",
-        "The boxes were frequently emptied by people who resold the books for profit.",
-        "The boxes were being built without registration in violation of the organization’s rules."
+        "The boxes favored book-rich areas and might distract from public libraries.",
+        "The boxes were too small to hold enough books.",
+        "The boxes were often emptied by resellers.",
+        "The boxes were built without required registration."
       ]
     },
     {
       "stem": "Which of the following details does the author of Passage B highlight as the most interesting thing she observed at the box?",
       "choices": [
-        "An exchange of handwritten notes left inside two horse novels",
-        "A man in a gray cap who removes the hardcovers every morning",
-        "A travel guide that has been taken and returned several times",
-        "Paperback thrillers that arrive on Sunday evenings"
+        "Handwritten notes exchanged in two horse novels",
+        "A gray-capped man who removes hardcovers each morning",
+        "A travel guide taken and returned several times",
+        "Paperback thrillers arriving on Sunday evenings"
       ]
     },
     {
       "stem": "In the context of Passage B, the main point of the second paragraph of Passage B is that:",
       "choices": [
-        "the box’s contents come and go in ways that the author has learned to recognize over time.",
-        "the author has caught a neighbor stealing books from the box.",
-        "most of the books left in the box are travel guides.",
-        "the author prefers thrillers to any other kind of book."
+        "the author recognizes patterns in how the box’s contents change.",
+        "the author caught a neighbor stealing books.",
+        "most books left in the box are travel guides.",
+        "the author prefers thrillers to other books."
       ]
     },
     {
       "stem": "Based on Passage B, it can reasonably be inferred that the author began keeping her notebook because:",
       "choices": [
-        "the box happened to be in constant view from where she worked.",
-        "a local newspaper had asked her to study the box.",
-        "she wanted evidence to present to the city’s library board.",
-        "she was trying to identify the man in the gray cap."
+        "the box was always in view from where she worked.",
+        "a local newspaper asked her to study the box.",
+        "she wanted evidence for the city’s library board.",
+        "she was trying to identify the gray-capped man."
       ]
     },
     {
       "stem": "Compared to Passage A, Passage B focuses more on:",
       "choices": [
-        "what one particular book box reveals about the people who use it.",
-        "the founding and growth of an international nonprofit organization.",
-        "research on where book boxes tend to be located.",
-        "the conversion of telephone kiosks into book exchanges."
+        "what one book box reveals about its users.",
+        "the founding and growth of an international nonprofit.",
+        "research on where book boxes are located.",
+        "converting telephone kiosks into book exchanges."
       ]
     },
     {
       "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
       "choices": [
-        "A child’s note addressed to whoever takes the next book",
+        "A child’s note for the next reader",
         "Criticism that book boxes favor comfortable neighborhoods",
-        "The idea that book boxes encourage contact among neighbors",
+        "The idea that book boxes foster neighborly contact",
         "People taking books from a box"
       ]
     },
     {
       "stem": "The authors of both passages would most likely agree that:",
       "choices": [
-        "the value of a book box is not fully measured by how many books it circulates.",
-        "book boxes should replace public library branches in wealthy areas.",
-        "critics of book boxes have exaggerated where the boxes are located.",
-        "book boxes work only when their users keep careful records."
+        "a book box’s value is not measured by circulation alone.",
+        "book boxes should replace library branches in wealthy areas.",
+        "critics have misrepresented where book boxes are located.",
+        "book boxes work only when users keep careful records."
       ]
     }
   ]

@@ -17,7 +17,7 @@
     {
       "stem": "According to Passage A, the safety bicycle differed from the high-wheeler in that it:",
       "choices": [
-        "had two wheels of similar size and a chain that drove the rear wheel.",
+        "had equal wheels and a chain driving the rear one.",
         "was the first bicycle to use pneumatic tires.",
         "was designed mainly for athletic young men.",
         "was first manufactured in Dayton, Ohio."
@@ -35,10 +35,10 @@
     {
       "stem": "Based on Passage A, which statement best captures the bicycle’s effect on women in the 1890s?",
       "choices": [
-        "It gave them new independence of movement and encouraged more practical clothing.",
-        "It led directly to women winning the right to vote.",
+        "It gave them freedom of movement and more practical clothing.",
+        "It led directly to women winning the vote.",
         "It discouraged them from joining cycling clubs.",
-        "It mattered less to them than to the makers of automobiles."
+        "It mattered more to automakers than to them."
       ]
     },
     {
@@ -53,10 +53,10 @@
     {
       "stem": "In the context of Passage B, the main point of the first paragraph of Passage B is that:",
       "choices": [
-        "the protected part of the narrator’s route is busy with many kinds of riders.",
-        "the narrator dislikes riding so early in the morning.",
-        "cars frequently drive into the separated lane.",
-        "the narrator’s commute is too long to complete by bicycle."
+        "the protected part of the route is busy with varied riders.",
+        "the narrator dislikes riding so early.",
+        "cars often drive into the separated lane.",
+        "the narrator’s commute is too long to bike."
       ]
     },
     {
@@ -71,7 +71,7 @@
     {
       "stem": "Compared to Passage A, Passage B focuses more on:",
       "choices": [
-        "the present-day experience of riding in city traffic.",
+        "the present-day experience of city cycling.",
         "the inventions that made bicycles practical.",
         "the political campaigns organized by early cyclists.",
         "the economic causes of the 1890s bicycle boom."
@@ -80,19 +80,19 @@
     {
       "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
       "choices": [
-        "A description of an injury caused by a car door",
-        "A reference to lanes separated from car traffic",
+        "A description of a car-door injury",
+        "A reference to lanes separated from traffic",
         "A reference to cycling in the 1890s",
-        "A mention of the independence that cycling can provide"
+        "A mention of the independence cycling provides"
       ]
     },
     {
       "stem": "The authors of both passages would most likely agree that bicycles:",
       "choices": [
-        "can give riders a valuable sense of freedom in moving around a city.",
+        "can give city riders a valuable sense of freedom.",
         "are no longer practical in modern cities.",
         "became popular mainly because they were inexpensive.",
-        "are safest when ridden in lanes marked only with paint."
+        "are safest in lanes marked only with paint."
       ]
     }
   ]

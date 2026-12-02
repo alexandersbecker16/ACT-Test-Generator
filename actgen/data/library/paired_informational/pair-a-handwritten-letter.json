@@ -17,8 +17,8 @@
     {
       "stem": "According to Passage A, before the Penny Post was introduced, postage in Britain was generally:",
       "choices": [
-        "charged by distance and collected from the person receiving the letter.",
-        "a single penny paid in advance by the sender.",
+        "charged by distance and paid by the recipient.",
+        "a single penny prepaid by the sender.",
         "free for letters sent within the same city.",
         "paid with adhesive stamps bought at local shops."
       ]
@@ -35,28 +35,28 @@
     {
       "stem": "Based on Passage A, which statement best captures the concern that archivists have about digital messages?",
       "choices": [
-        "They may be lost or become unreadable, leaving gaps in the historical record.",
-        "They are too informal to interest future historians.",
-        "They are more expensive to store than paper letters.",
-        "They have caused the volume of first-class mail to rise."
+        "They may be lost or unreadable, leaving gaps in the record.",
+        "They are too informal to interest historians.",
+        "They cost more to store than paper letters.",
+        "They have increased first-class mail volume."
       ]
     },
     {
       "stem": "Which of the following details does the author of Passage B highlight as evidence of the care her grandmother took in writing?",
       "choices": [
-        "She sometimes paused with her pen lifted for a full minute before continuing.",
-        "She wrote on a pad of pale blue airmail paper.",
-        "She used an address book mended with masking tape.",
-        "She spread a dish towel over the kitchen table."
+        "She sometimes paused, pen lifted, for a full minute.",
+        "She wrote on pale blue airmail paper.",
+        "She used an address book mended with tape.",
+        "She spread a dish towel over the table."
       ]
     },
     {
       "stem": "In the context of Passage B, the main point of the last paragraph is that:",
       "choices": [
-        "the narrator has come to understand her grandmother’s distinction between letters and calls.",
-        "the narrator regrets that she texts her sister so often.",
-        "the narrator’s aunt disapproved of reading private letters aloud.",
-        "the great-aunt’s letters were mainly about politics in Manila."
+        "the narrator now understands her grandmother’s view of letters versus calls.",
+        "the narrator regrets texting her sister so often.",
+        "the aunt disapproved of reading private letters aloud.",
+        "the great-aunt’s letters were mainly about Manila politics."
       ]
     },
     {
@@ -72,7 +72,7 @@
       "stem": "Compared to Passage A, Passage B focuses more on:",
       "choices": [
         "one family’s experience of writing and keeping letters.",
-        "the effect of postal reform on the cost of mail.",
+        "postal reform’s effect on mail costs.",
         "the debate over teaching cursive in schools.",
         "the statistical decline in first-class mail."
       ]
@@ -81,15 +81,15 @@
       "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
       "choices": [
         "A comparison between letters and telephone calls",
-        "A mention of text messages as a replacement for letters",
-        "A reference to letters as records that can be read again later",
-        "A reference to the time and effort a letter requires"
+        "A mention of texts replacing letters",
+        "A reference to letters as records to reread later",
+        "A reference to the effort a letter requires"
       ]
     },
     {
       "stem": "The authors of both passages would most likely agree that handwritten letters:",
       "choices": [
-        "can preserve personal voices in a way that later readers value.",
+        "can preserve personal voices that later readers value.",
         "should be taught in every school curriculum.",
         "were too costly for most families to send.",
         "are less meaningful than spoken conversations."

@@ -18,24 +18,24 @@
   "questions": [
     {"stem": "The point of view from which the passage is told is best described as that of a:",
      "choices": [
-       "first-person narrator recalling, as an adult, events from his own childhood.",
-       "third-person narrator describing a camper and the director of a waterfront.",
-       "first-person narrator who reports events only as he experiences them at age eleven, with no adult perspective.",
-       "first-person narrator who is the waterfront director, remembering one of his campers."
+       "first-person narrator recalling, as an adult, his childhood.",
+       "third-person narrator describing a camper and a waterfront director.",
+       "first-person narrator limited to his eleven-year-old perspective.",
+       "first-person narrator who is the waterfront director."
      ]},
     {"stem": "The passage as a whole can best be described as an exploration of:",
      "choices": [
-       "how a boy’s lie about his swimming ability is quietly undone by an adult who helps rather than exposes him.",
-       "the rivalry between a boy and the cousin whose stories he envies.",
-       "the strict safety rules that governed swimming at summer camps.",
-       "a shy boy’s struggle to make friends during his first summer away from home."
+       "a boy’s lie quietly undone by a helpful adult.",
+       "a boy’s rivalry with the cousin he envies.",
+       "the strict safety rules of summer camps.",
+       "a shy boy’s struggle to make friends."
      ]},
     {"stem": "It can reasonably be inferred that Gus’s invitation to the early swim in paragraph 6 indicates that he:",
      "choices": [
-       "has realized the narrator cannot swim and wants to help him without embarrassing him.",
-       "believes the narrator is a strong swimmer who needs a greater challenge.",
-       "needs someone to help him prepare the waterfront each morning.",
-       "intends to report the narrator’s dishonesty to the narrator’s mother."
+       "knows the narrator cannot swim and wants to help discreetly.",
+       "thinks the narrator is a strong swimmer needing a challenge.",
+       "needs help preparing the waterfront each morning.",
+       "plans to report the narrator’s lie to his mother."
      ]},
     {"stem": "In paragraph 4, the narrator’s response to the scheduled swim test can best be described as:",
      "choices": [
@@ -48,35 +48,35 @@
      "choices": [
        "observant, patient, and discreet.",
        "talkative and easily fooled by campers.",
-       "strict and quick to punish anyone who breaks a rule.",
-       "distracted and largely uninterested in the campers."
+       "strict and quick to punish rule breakers.",
+       "distracted and uninterested in the campers."
      ]},
     {"stem": "According to the passage, the narrator checked the Advanced box on the registration form because:",
      "choices": [
-       "his cousin Teddy had checked it the year before and returned with a story about the raft.",
-       "his mother told him that the advanced group would be more fun.",
-       "a lifeguard at his local pool had recommended it.",
-       "he had already passed a swimming test at school."
+       "his cousin Teddy had checked it the year before.",
+       "his mother said the advanced group was more fun.",
+       "a lifeguard at his pool had recommended it.",
+       "he had passed a swimming test at school."
      ]},
     {"stem": "One main point of the third paragraph is that:",
      "choices": [
-       "the camp’s colored tags determined where in the lake each camper was allowed to swim.",
-       "campers with red tags were not permitted to enter the lake at all.",
-       "the lifeguards assigned tags based on each camper’s age.",
+       "each tag color determined where a camper could swim.",
+       "red-tag campers could not enter the lake at all.",
+       "lifeguards assigned tags by each camper’s age.",
        "the narrator traded his blue tag for a white one."
      ]},
     {"stem": "In the passage, the sensation of floating on his back is directly compared to:",
      "choices": [
-       "lying on a mattress that might change its mind.",
-       "standing on a floating raft in deep water.",
+       "a mattress that might change its mind.",
+       "a floating raft in deep water.",
        "an old baseball glove.",
        "looking through a window."
      ]},
     {"stem": "The last paragraph suggests that, by hanging the blue tag back up, Gus is indicating that:",
      "choices": [
-       "the narrator has finally earned the tag he has worn all summer.",
-       "he plans to tell the camp director about the narrator’s lie.",
-       "the narrator will need to take the official swim test next summer.",
+       "the narrator has finally earned his blue tag.",
+       "he will tell the camp director about the lie.",
+       "the narrator must take the swim test next summer.",
        "he did not see the narrator reach the raft."
      ]}
   ]

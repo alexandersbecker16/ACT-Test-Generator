@@ -18,10 +18,10 @@
     {
       "stem": "According to Passage A, newly hatched sea turtles can be harmed by artificial light because they:",
       "choices": [
-        "instinctively move toward the brighter horizon, which lighting can shift inland.",
-        "lose the ability to produce the hormone melatonin.",
+        "crawl toward the brighter horizon, which lighting can pull inland.",
+        "lose the ability to produce melatonin.",
         "collide with the windows of illuminated buildings.",
-        "depend on the Milky Way to find their way to the sea."
+        "depend on the Milky Way to find the sea."
       ]
     },
     {
@@ -36,35 +36,35 @@
     {
       "stem": "Based on Passage A, which statement best captures the solution that dark-sky advocates propose?",
       "choices": [
-        "Communities should use outdoor light more carefully rather than eliminate it.",
+        "Communities should use outdoor light carefully, not eliminate it.",
         "Cities should turn off all streetlights after midnight.",
-        "Observatories should be moved far from populated areas.",
-        "LED streetlights should be replaced with older types of lamps."
+        "Observatories should move far from populated areas.",
+        "LED streetlights should give way to older lamps."
       ]
     },
     {
       "stem": "Which of the following details does the author of Passage B highlight as the reason the ranger asked visitors to wait?",
       "choices": [
-        "Their eyes needed about twenty minutes to adjust to the dark.",
-        "The glow from a distant town had to fade first.",
+        "Their eyes needed about twenty minutes to adjust.",
+        "A distant town’s glow had to fade.",
         "A high cloud was blocking part of the sky.",
-        "The ranger needed time to check the parking lot with her flashlight."
+        "The ranger had to check the parking lot."
       ]
     },
     {
       "stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that:",
       "choices": [
-        "the daughter’s question makes the narrator recognize that light had hidden the stars at home.",
-        "the daughter was bored and wanted to return to the car.",
-        "the narrator explains to the daughter how the constellations were named.",
-        "the stars visible at the park cannot be seen from anywhere else."
+        "the narrator realizes that light had hidden the stars at home.",
+        "the daughter was bored and wanted to leave.",
+        "the narrator explains how constellations were named.",
+        "the park’s stars cannot be seen anywhere else."
       ]
     },
     {
       "stem": "Based on Passage B, it can reasonably be inferred that the narrator regards replacing the floodlight as:",
       "choices": [
         "a modest but worthwhile step.",
-        "a change that will soon make the Milky Way visible from the suburb.",
+        "a change that will soon reveal the Milky Way.",
         "an embarrassing decision the narrator now regrets.",
         "a requirement imposed by a local ordinance."
       ]
@@ -72,7 +72,7 @@
     {
       "stem": "Compared to Passage A, Passage B focuses more on:",
       "choices": [
-        "a personal experience of seeing a truly dark sky.",
+        "a personal experience of a truly dark sky.",
         "the effects of light pollution on wildlife.",
         "the history of organized efforts to limit light pollution.",
         "scientific measurements of sky brightness."
@@ -81,18 +81,18 @@
     {
       "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
       "choices": [
-        "A description of how human eyes adjust to darkness over time",
+        "An account of eyes adjusting to darkness over time",
         "A reference to shielded light fixtures",
-        "A mention of motion sensors on outdoor lights",
-        "A statement that the Milky Way is hidden from many people"
+        "A mention of motion-sensor lights",
+        "A claim that many cannot see the Milky Way"
       ]
     },
     {
       "stem": "The authors of both passages would most likely agree that:",
       "choices": [
-        "changes to individual outdoor lights can help reduce light pollution.",
-        "the Milky Way is visible from most suburbs on clear nights.",
-        "artificial light has little effect beyond spoiling the view.",
+        "changing individual outdoor lights can reduce light pollution.",
+        "the Milky Way is visible from most suburbs.",
+        "artificial light does little beyond spoiling the view.",
         "only astronomers are seriously affected by light pollution."
       ]
     }

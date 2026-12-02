@@ -20,7 +20,7 @@
       "stem": "According to Passage A, one early cause of newspapers’ financial decline was that:",
       "choices": [
         "classified advertising moved to free websites.",
-        "readers stopped trusting reporters’ coverage of local government.",
+        "readers stopped trusting local government coverage.",
         "public radio stations began competing for subscribers.",
         "county governments stopped publishing legal notices."
       ]
@@ -28,7 +28,7 @@
     {
       "stem": "As it is used in paragraph 4, the word *bonds* most nearly means:",
       "choices": [
-        "certificates of debt sold to raise money.",
+        "debt certificates sold to raise money.",
         "emotional attachments.",
         "chains or restraints.",
         "promises of good behavior."
@@ -37,16 +37,16 @@
     {
       "stem": "Based on Passage A, which statement best captures the findings of researchers who have studied newspaper closures?",
       "choices": [
-        "Communities that lose a paper face measurable civic and financial costs.",
-        "Communities that lose a paper soon replace it with a nonprofit newsroom.",
-        "Newspaper closures affect only rural and poor communities.",
-        "Newspaper closures have little effect on how local governments operate."
+        "Communities that lose a paper face civic and financial costs.",
+        "Communities that lose a paper soon get a nonprofit newsroom.",
+        "Closures affect only rural and poor communities.",
+        "Closures barely affect how local governments operate."
       ]
     },
     {
       "stem": "Which of the following details does the author of Passage B highlight as the kind of clipping that most surprised her?",
       "choices": [
-        "Brief reports of minor events, such as a bake sale and a county fair ribbon",
+        "Brief reports of minor events, like a bake sale",
         "Her grandfather’s obituary",
         "Announcements of family weddings",
         "Coverage of the newspaper’s final issue"
@@ -55,35 +55,35 @@
     {
       "stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that:",
       "choices": [
-        "the author came to see the newspaper’s attention to ordinary lives as something valuable that has not been replaced.",
-        "the author grew bored with the clippings after reading two boxes.",
-        "the author believes websites cover local events more thoroughly than newspapers did.",
-        "the author was embarrassed to find her own name in the paper."
+        "the author now values the paper’s unreplaced coverage of ordinary lives.",
+        "the author tired of the clippings after two boxes.",
+        "the author thinks websites cover local events better.",
+        "the author was embarrassed to appear in the paper."
       ]
     },
     {
       "stem": "Based on Passage B, it can reasonably be inferred that the author’s grandmother:",
       "choices": [
-        "valued the newspaper’s record of small community events enough to preserve it for decades.",
+        "valued the paper’s coverage of small community events.",
         "worked as a reporter for the Ridgeway Courier.",
-        "intended for the clippings to be recycled after her death.",
-        "saved only clippings that mentioned members of her own family."
+        "wanted the clippings recycled after her death.",
+        "saved only clippings about her own family."
       ]
     },
     {
       "stem": "Compared to Passage A, Passage B focuses more on:",
       "choices": [
-        "one family’s personal connection to a vanished local paper.",
-        "the economic forces that caused newspapers to close.",
-        "research on how closures affect elections and borrowing.",
-        "new kinds of organizations that have tried to replace newspapers."
+        "one family’s tie to a vanished local paper.",
+        "the economic forces behind newspaper closures.",
+        "research on closures’ effects on elections and borrowing.",
+        "new organizations trying to replace newspapers."
       ]
     },
     {
       "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
       "choices": [
         "Clippings saved by a reader over many years",
-        "The coverage of births and deaths by small-town papers",
+        "Small-town papers’ coverage of births and deaths",
         "A newspaper that has stopped publishing",
         "A reference to online sources of information"
       ]
@@ -91,10 +91,10 @@
     {
       "stem": "The authors of both passages would most likely agree that:",
       "choices": [
-        "the loss of a local newspaper leaves gaps that are not easily filled.",
+        "losing a local newspaper leaves gaps not easily filled.",
         "local newspapers should be funded entirely by philanthropy.",
         "most local newspapers closed because of poor reporting.",
-        "online sources have fully replaced the coverage of small-town weeklies."
+        "online sources have fully replaced small-town weeklies’ coverage."
       ]
     }
   ]
