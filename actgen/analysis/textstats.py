@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 
 _WORD = re.compile(r"[A-Za-z][A-Za-z'’-]*")
+_ABBREV = re.compile(r"\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|Mt)\.$")
 _SENT_END = re.compile(r"(?<=[.!?])[\"”’)]*\s+(?=[\"“‘(]*[A-Z0-9])")
 
 
@@ -17,7 +18,13 @@ def sentences(text: str) -> list[str]:
     if not text:
         return []
     parts = _SENT_END.split(text)
-    return [p for p in parts if words(p)]
+    merged = []
+    for p in parts:
+        if merged and _ABBREV.search(merged[-1]):
+            merged[-1] += " " + p          # "Mr. Lee" is not a sentence break
+        else:
+            merged.append(p)
+    return [p for p in merged if words(p)]
 
 
 def syllables(word: str) -> int:
