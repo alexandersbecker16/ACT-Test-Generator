@@ -1,0 +1,102 @@
+{
+  "id": "sci-a-ozone-hole",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, “Chlorine in the Cold,” was written for this practice test.",
+  "paragraphs": [
+    "Ozone is an unstable, faintly blue form of oxygen in which three atoms cling together instead of the usual two, and near the ground it is a pollutant that irritates the lungs. High in the stratosphere, however, a thin scattering of ozone performs an indispensable service. It absorbs much of the Sun’s ultraviolet radiation, which would otherwise damage DNA, harm crops, and cause skin cancer. The layer is astonishingly insubstantial: if all of it were brought down to the pressure at sea level, it would form a shell only about three millimeters thick, roughly the height of two stacked pennies.",
+    "Chlorofluorocarbons, or CFCs, are compounds of chlorine, fluorine, and carbon that came into use in the early 1930s as refrigerants and were later added to spray cans and foam insulation. Their great virtue was stability, since they do not burn, do not corrode metal, and are not toxic to people. In 1974, however, the chemists Mario Molina and Sherwood Rowland of the University of California, Irvine, argued that this stability was a passport to the stratosphere. Because nothing in the lower atmosphere breaks CFCs down, the molecules drift upward for years until intense ultraviolet light finally splits them apart and frees their chlorine atoms.",
+    "What happens next is a chemical chain reaction. A free chlorine atom pulls one oxygen atom away from an ozone molecule, leaving ordinary oxygen behind and forming a compound called chlorine monoxide. When the chlorine monoxide meets a stray oxygen atom, the two combine into another oxygen molecule, and the chlorine atom is released, unchanged, to attack again. The chlorine therefore acts as a catalyst, a substance that speeds a reaction without being consumed, and a single atom can destroy many thousands of ozone molecules before it is locked away in a less reactive compound.",
+    "The argument persuaded the United States and several other nations to ban CFCs from most aerosol sprays by the end of the 1970s, although manufacturers disputed the theory vigorously. Part of the difficulty was that the predicted damage seemed modest. Computer models forecast a gradual thinning of global ozone, measured in a few percent over many decades, rather than a sudden or dramatic collapse.",
+    "No model anticipated what the British Antarctic Survey reported in 1985. Joseph Farman, Brian Gardiner, and Jonathan Shanklin had been monitoring ozone above the Halley research station with a Dobson spectrophotometer, a ground-based instrument that gauges the ozone overhead by comparing the intensities of different wavelengths of sunlight. Their records showed that each southern spring, ozone over Antarctica now fell far below the levels measured in earlier decades. The finding was at once a vindication and a puzzle, since it showed ozone being destroyed, as Molina and Rowland had warned, but on a scale and in a place their theory alone could not explain.",
+    "The explanation lay in the peculiar weather of the polar stratosphere. During the long, dark Antarctic winter, a ring of circling winds called the polar vortex isolates the air above the continent, which grows so cold that thin clouds of ice and nitric acid form where clouds are normally absent. On the surfaces of these cloud particles, chlorine that had been stored in unreactive compounds is converted into forms that sunlight easily breaks apart. When the Sun returns in the spring, a large reservoir of chlorine is released almost at once, and ozone vanishes with startling speed. In 1987 instruments aboard aircraft flying into the vortex found that wherever chlorine monoxide was abundant, ozone was scarce, confirming that chlorine was responsible.",
+    "The political response was unusually swift. In September 1987 governments signed the Montreal Protocol, which required cuts in CFC production, and later amendments turned those cuts into an outright phase-out; in 2009 it became the first United Nations treaty ratified by every member state. Because CFCs linger in the atmosphere for decades, the hole still opens each spring, but scientists now detect signs of healing and expect recovery during the second half of this century."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the 1987 aircraft finding that ozone was scarce wherever chlorine monoxide was abundant relate to the idea that chlorine caused the Antarctic ozone loss?",
+      "choices": [
+        "It confirms the idea.",
+        "It suggests the idea is accurate but does not confirm it.",
+        "It supports the idea in some ways but not in others.",
+        "It does not support the idea."
+      ],
+      "fixed": true,
+      "answer": 0
+    },
+    {
+      "stem": "Which of the following statements best summarizes the process of ozone destruction as it is presented in the third paragraph?",
+      "choices": [
+        "A chlorine atom breaks down ozone and is freed again after each cycle, so one atom can destroy thousands of ozone molecules.",
+        "Ultraviolet light splits ozone into chlorine and oxygen, which then recombine to form CFCs.",
+        "Chlorine monoxide combines with ozone to form the ice clouds that appear over Antarctica.",
+        "Each chlorine atom destroys a single ozone molecule and is then permanently locked away."
+      ]
+    },
+    {
+      "stem": "The main purpose of the sixth paragraph is to:",
+      "choices": [
+        "explain why ozone loss is especially severe over Antarctica in the spring.",
+        "describe the instrument used to measure ozone at the Halley station.",
+        "explain how CFCs travel from the ground to the stratosphere.",
+        "describe the terms of the Montreal Protocol."
+      ]
+    },
+    {
+      "stem": "According to the passage, CFCs were attractive for industrial use because they:",
+      "choices": [
+        "do not burn, do not corrode metal, and are not toxic to people.",
+        "absorb ultraviolet radiation before it reaches the ground.",
+        "break down quickly in the lower atmosphere.",
+        "help form protective clouds in the stratosphere."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 1 that the entire ozone layer would form a shell only about three millimeters thick at sea-level pressure mainly serves to:",
+      "choices": [
+        "emphasize how thin the protective layer actually is.",
+        "explain how a Dobson spectrophotometer measures ozone.",
+        "show that ozone near the ground is a pollutant.",
+        "estimate how much ozone was lost over Antarctica."
+      ]
+    },
+    {
+      "stem": "According to the passage, the Dobson spectrophotometer measures ozone by:",
+      "choices": [
+        "comparing the intensities of different wavelengths of sunlight.",
+        "collecting air samples from aircraft flying into the polar vortex.",
+        "counting the chlorine atoms released from CFCs.",
+        "photographing polar clouds from high altitude."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that computer models forecast a thinning of a few percent over many decades provides support for the claim that:",
+      "choices": [
+        "the damage predicted from CFCs at first seemed modest.",
+        "the Montreal Protocol was signed unusually quickly.",
+        "chlorine acts as a catalyst in destroying ozone.",
+        "the polar vortex isolates the air above Antarctica."
+      ]
+    },
+    {
+      "stem": "According to the passage, the Antarctic ozone hole still opens each spring because:",
+      "choices": [
+        "CFCs already released remain in the atmosphere for decades.",
+        "many nations never ratified the Montreal Protocol.",
+        "the Montreal Protocol banned CFCs only in aerosol sprays.",
+        "the polar clouds produce new chlorine every winter."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a passport to the stratosphere” (paragraph 2) is most likely meant to be read:",
+      "choices": [
+        "literally; as a reference to documents required for high-altitude research flights.",
+        "literally; as a description of a permit manufacturers needed to sell CFCs.",
+        "figuratively; as a way of saying that the stability of CFCs let them survive long enough to reach the upper atmosphere.",
+        "figuratively; as a way of saying that CFCs had become a fashionable subject among atmospheric scientists."
+      ],
+      "fixed": true,
+      "answer": 2
+    }
+  ]
+}

@@ -4,25 +4,97 @@
   "label": "INFORMATIONAL",
   "intro": "These passages were written for this practice test. Passage A discusses light pollution and efforts to reduce it. Passage B is a personal essay by a parent who saw the Milky Way for the first time as an adult.",
   "paragraphs": [
-    "For nearly all of human history, a clear night offered a view of several thousand stars and the pale band of the Milky Way, a spectacle that shaped calendars, navigation, mythology, and the earliest sciences. That view has now vanished for most people living in industrialized countries, replaced by a dull orange or gray glow. A comprehensive atlas of artificial sky brightness published in 2016 estimated that the Milky Way is hidden from more than a third of humanity, including nearly eighty percent of North Americans, and that the great majority of people in the United States and Europe live beneath measurably brightened skies.",
-    "Light pollution is not merely an aesthetic loss, however, because many living things evolved to depend on the regular alternation of daylight and darkness. Newly hatched sea turtles, which instinctively crawl toward the brighter horizon above the ocean, can be drawn inland by beachfront lighting and die before reaching the water. Migrating birds that travel at night become disoriented around illuminated buildings, sometimes circling until exhausted or colliding with windows, and researchers continue to investigate how artificial light at night may disrupt human sleep and the hormone melatonin.",
-    "Organized efforts to limit the problem began with astronomers, whose observatories depended on darkness to function. Flagstaff, Arizona, home of Lowell Observatory, adopted one of the world’s first outdoor lighting ordinances in 1958, and in 1988 an astronomer and a physician founded the International Dark-Sky Association in Tucson to promote similar measures elsewhere. The organization, now called DarkSky International, certifies parks and communities that meet strict standards for outdoor lighting, and Flagstaff became the first community to earn that recognition in 2001.",
-    "Advocates insist that the solution does not require darkness everywhere, only light that is used more thoughtfully. Fully shielded fixtures direct light downward instead of into the sky, timers and motion sensors switch lamps off when no one needs them, and warmer-colored bulbs scatter less in the atmosphere than the blue-rich white light emitted by many early LED streetlights. Yet the problem is still growing, and a 2023 study drawing on tens of thousands of observations by volunteers around the world found that the night sky had been brightening by nearly ten percent a year.",
-    "I was forty-one years old the first time I saw the Milky Way, and I did not recognize it. My daughter and I had driven six hours to a state park in the mountains for her school astronomy project, and when we stepped out of the car after midnight, I assumed that the long, faint smear across the sky was a high cloud catching the glow of some distant town.",
+    "For nearly all of human history, a clear night offered a view of several thousand stars and the pale band of the Milky Way, a spectacle that shaped calendars, navigation, mythology, and the earliest sciences. That view has now vanished for most people living in industrialized countries, replaced by a dull orange or gray glow. Astronomers call this diffuse brightening skyglow, and it can extend for many miles beyond the edge of a city. A comprehensive atlas of artificial sky brightness published in 2016 estimated that the Milky Way is hidden from more than a third of humanity, including nearly eighty percent of North Americans, and that the great majority of people in the United States and Europe live beneath measurably brightened skies.",
+    "Light pollution is not merely an aesthetic loss, however, because many living things evolved to depend on the regular alternation of daylight and darkness. Newly hatched sea turtles, which instinctively crawl toward the brighter horizon above the ocean, can be drawn inland by beachfront lighting and die before reaching the water. Insects are affected as well, since many species circle streetlights until they are eaten or exhausted, a pattern that some ecologists believe contributes to declining insect populations. Migrating birds that travel at night become disoriented around illuminated buildings, sometimes circling until exhausted or colliding with windows, and researchers continue to investigate how artificial light at night may disrupt human sleep and the hormone melatonin.",
+    "Organized efforts to limit the problem began with astronomers, whose observatories depended on darkness to function. Flagstaff, Arizona, home of Lowell Observatory, adopted one of the world’s first outdoor lighting ordinances in 1958, and in 1988 an astronomer and a physician founded the International Dark-Sky Association in Tucson to promote similar measures elsewhere. The organization, now called DarkSky International, certifies parks and communities that meet strict standards for outdoor lighting, and Flagstaff became the first community to earn that recognition in 2001. Today the organization recognizes places on several continents, from remote national parks to small towns.",
+    "Advocates insist that the solution does not require darkness everywhere, only light that is used more thoughtfully. Fully shielded fixtures direct light downward instead of into the sky, timers and motion sensors switch lamps off when no one needs them, and warmer-colored bulbs scatter less in the atmosphere than the blue-rich white light emitted by many early LED streetlights. Such measures often save money as well, since light that spills into the sky is energy that illuminates nothing anyone needs to see. Yet the problem is still growing, and a 2023 study drawing on tens of thousands of observations by volunteers around the world found that the night sky had been brightening by nearly ten percent a year.",
+    "I was forty-one years old the first time I saw the Milky Way, and I did not recognize it. My daughter and I had driven six hours to a state park in the mountains for her school astronomy project, which required her to sketch three constellations and which she was confident she could finish in ten minutes, and when we stepped out of the car after midnight, I assumed that the long, faint smear across the sky was a high cloud catching the glow of some distant town.",
     "It was a park ranger, sweeping a red flashlight across the gravel lot, who told us what we were looking at. She also told us to put our phones away and wait twenty minutes, because our eyes needed time to adjust to the darkness, and I remember feeling faintly ridiculous standing in a field at one in the morning, waiting for nothing in particular to happen. Then, gradually, the sky began to fill, not with a few bright stars but with layer upon layer of dimmer ones, until the constellations I had memorized as a boy were almost lost in the crowd.",
-    "My daughter, who is eleven and has firm opinions about nearly everything, said nothing for a long time. Finally she asked whether all those stars had been there the whole time, even above our house, and I had to admit that they had, and that we had simply been living underneath a lid of our own making.",
+    "My daughter, who is eleven and has firm opinions about nearly everything, said nothing for a long time. Finally, after she had set her sketchbook face down on the hood of the car, she asked whether all those stars had been there the whole time, even above our house, and I had to admit that they had, and that we had simply been living underneath a lid of our own making. I did not have a better answer for her that night, and after a good deal of reading on the subject, I am not sure I have one now.",
     "Since that trip I have become, to my family’s mild embarrassment, the person on our street who talks about porch lights at barbecues. I replaced our glaring floodlight with a shielded fixture on a motion sensor, and two of our neighbors have since done the same, which will certainly not restore the Milky Way to our suburb but strikes me as a reasonable place to begin."
   ],
   "pair_split": 4,
   "questions": [
-    {"stem": "According to Passage A, newly hatched sea turtles can be harmed by artificial light because they:", "choices": ["instinctively move toward the brighter horizon, which lighting can shift inland.", "lose the ability to produce the hormone melatonin.", "collide with the windows of illuminated buildings.", "depend on the Milky Way to find their way to the sea."]},
-    {"stem": "As it is used in paragraph 3, the word *meet* most nearly means:", "choices": ["satisfy.", "encounter by chance.", "gather together with.", "be introduced to."]},
-    {"stem": "Based on Passage A, which statement best captures the solution that dark-sky advocates propose?", "choices": ["Communities should use outdoor light more carefully rather than eliminate it.", "Cities should turn off all streetlights after midnight.", "Observatories should be moved far from populated areas.", "LED streetlights should be replaced with older types of lamps."]},
-    {"stem": "Which of the following details does the author of Passage B highlight as the reason the ranger asked visitors to wait?", "choices": ["Their eyes needed about twenty minutes to adjust to the dark.", "The glow from a distant town had to fade first.", "A high cloud was blocking part of the sky.", "The ranger needed time to check the parking lot with her flashlight."]},
-    {"stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that:", "choices": ["the daughter’s question makes the narrator recognize that light had hidden the stars at home.", "the daughter was bored and wanted to return to the car.", "the narrator explains to the daughter how the constellations were named.", "the stars visible at the park cannot be seen from anywhere else."]},
-    {"stem": "Based on Passage B, it can reasonably be inferred that the narrator regards replacing the floodlight as:", "choices": ["a modest but worthwhile step.", "a change that will soon make the Milky Way visible from the suburb.", "an embarrassing decision the narrator now regrets.", "a requirement imposed by a local ordinance."]},
-    {"stem": "Compared to Passage A, Passage B focuses more on:", "choices": ["a personal experience of seeing a truly dark sky.", "the effects of light pollution on wildlife.", "the history of organized efforts to limit light pollution.", "scientific measurements of sky brightness."]},
-    {"stem": "Which of the following elements of Passage B is NOT included in Passage A?", "choices": ["A description of how human eyes adjust to darkness over time", "A reference to shielded light fixtures", "A mention of motion sensors on outdoor lights", "A statement that the Milky Way is hidden from many people"]},
-    {"stem": "The authors of both passages would most likely agree that:", "choices": ["changes to individual outdoor lights can help reduce light pollution.", "the Milky Way is visible from most suburbs on clear nights.", "artificial light has little effect beyond spoiling the view.", "only astronomers are seriously affected by light pollution."]}
+    {
+      "stem": "According to Passage A, newly hatched sea turtles can be harmed by artificial light because they:",
+      "choices": [
+        "instinctively move toward the brighter horizon, which lighting can shift inland.",
+        "lose the ability to produce the hormone melatonin.",
+        "collide with the windows of illuminated buildings.",
+        "depend on the Milky Way to find their way to the sea."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 3, the word *meet* most nearly means:",
+      "choices": [
+        "satisfy.",
+        "encounter by chance.",
+        "gather together with.",
+        "be introduced to."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures the solution that dark-sky advocates propose?",
+      "choices": [
+        "Communities should use outdoor light more carefully rather than eliminate it.",
+        "Cities should turn off all streetlights after midnight.",
+        "Observatories should be moved far from populated areas.",
+        "LED streetlights should be replaced with older types of lamps."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as the reason the ranger asked visitors to wait?",
+      "choices": [
+        "Their eyes needed about twenty minutes to adjust to the dark.",
+        "The glow from a distant town had to fade first.",
+        "A high cloud was blocking part of the sky.",
+        "The ranger needed time to check the parking lot with her flashlight."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that:",
+      "choices": [
+        "the daughter’s question makes the narrator recognize that light had hidden the stars at home.",
+        "the daughter was bored and wanted to return to the car.",
+        "the narrator explains to the daughter how the constellations were named.",
+        "the stars visible at the park cannot be seen from anywhere else."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the narrator regards replacing the floodlight as:",
+      "choices": [
+        "a modest but worthwhile step.",
+        "a change that will soon make the Milky Way visible from the suburb.",
+        "an embarrassing decision the narrator now regrets.",
+        "a requirement imposed by a local ordinance."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "a personal experience of seeing a truly dark sky.",
+        "the effects of light pollution on wildlife.",
+        "the history of organized efforts to limit light pollution.",
+        "scientific measurements of sky brightness."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A description of how human eyes adjust to darkness over time",
+        "A reference to shielded light fixtures",
+        "A mention of motion sensors on outdoor lights",
+        "A statement that the Milky Way is hidden from many people"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "changes to individual outdoor lights can help reduce light pollution.",
+        "the Milky Way is visible from most suburbs on clear nights.",
+        "artificial light has little effect beyond spoiling the view.",
+        "only astronomers are seriously affected by light pollution."
+      ]
+    }
   ]
 }
