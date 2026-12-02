@@ -298,36 +298,42 @@ def write_questions(st: Step, pos: int, paras: list[str], rng) -> list[dict] | N
         if stem == "VOCAB":
             q = _vocab(st, paras, rng, lo, hi)
         elif stem == "REL":
-            d = st.json(f"Passage:\n\n{_numbered(paras)}\n\nName one finding described in this passage and one idea "
-                        "or theory it bears on, and say whether the finding confirms the idea (0), suggests it is "
-                        "accurate (1), supports it in some ways but not others (2), or does not support it (3). "
-                        "Both must be short noun phrases of 2-9 words with no verb, such as \"the 1984 experiment\" and "
-                        "\"the theory that stress causes ulcers\". Reply with JSON only: {\"finding\": \"...\", "
-                        "\"idea\": \"...\", \"answer\": 0}")
             q = None
-            ok = lambda t: isinstance(t, str) and 2 <= len(t.split()) <= 9 and not re.search(
-                r"\b(is|are|was|were|impairs?|causes?|shows?)\b", t)          # short noun phrases only
-            if d and d.get("answer") in (0, 1, 2, 3) and ok(d.get("finding")) and ok(d.get("idea")):
-                x, y = d["finding"].rstrip("."), d["idea"].rstrip(".")
-                q = {"stem": f"In the context of the passage, how does {x} relate to {y}?", "fixed": True,
-                     "answer": d["answer"],
-                     "choices": [f"It confirms {y}.", f"It suggests that {y} is accurate.",
-                                 f"It supports {y} in some ways but not others.", f"It does not support {y}."]}
+            for _try in range(3):
+                d = st.json(f"Passage:\n\n{_numbered(paras)}\n\nName one finding described in this passage and one idea "
+                            "or theory it bears on, and say whether the finding confirms the idea (0), suggests it is "
+                            "accurate (1), supports it in some ways but not others (2), or does not support it (3). "
+                            "Both must be short noun phrases of 2-9 words with no verb, such as \"the 1984 experiment\" and "
+                            "\"the theory that stress causes ulcers\". Reply with JSON only: {\"finding\": \"...\", "
+                            "\"idea\": \"...\", \"answer\": 0}")
+                ok = lambda t: isinstance(t, str) and 2 <= len(t.split()) <= 9 and not re.search(
+                    r"\b(is|are|was|were|impairs?|causes?|shows?)\b", t)          # short noun phrases only
+                if d and d.get("answer") in (0, 1, 2, 3) and ok(d.get("finding")) and ok(d.get("idea")):
+                    x, y = d["finding"].rstrip("."), d["idea"].rstrip(".")
+                    q = {"stem": f"In the context of the passage, how does {x} relate to {y}?", "fixed": True,
+                         "answer": d["answer"],
+                         "choices": [f"It confirms {y}.", f"It suggests that {y} is accurate.",
+                                     f"It supports {y} in some ways but not others.", f"It does not support {y}."]}
+                if q:
+                    break
         elif stem == "LIT":
-            d = st.json(f"Passage:\n\n{_numbered(paras)}\n\nQuote one figurative expression (a metaphor or idiom, 2-6 "
-                        "words) exactly as it appears in the passage, give its paragraph number, and explain its "
-                        "figurative meaning in under 12 words. Reply with JSON only: {\"phrase\": \"...\", "
-                        "\"paragraph\": 7, \"meaning\": \"...\", \"literal_misreadings\": [\"...\", \"...\"], "
-                        "\"wrong_figurative\": \"...\"}")
             q = None
-            if d and d.get("phrase") and d["phrase"].lower() in " ".join(paras).lower():
-                lits = [str(x) for x in d.get("literal_misreadings", [])][:2]
-                if len(lits) == 2 and d.get("meaning") and d.get("wrong_figurative"):
-                    q = {"stem": f"Based on the passage, the phrase “{d['phrase']}” (paragraph "
-                                 f"{d.get('paragraph', n)}) is most likely meant to be read:",
-                         "choices": [f"figuratively; {d['meaning'].rstrip('.')}.", f"literally; {lits[0].rstrip('.')}.",
-                                     f"literally; {lits[1].rstrip('.')}.",
-                                     f"figuratively; {d['wrong_figurative'].rstrip('.')}."]}
+            for _try in range(3):
+                d = st.json(f"Passage:\n\n{_numbered(paras)}\n\nQuote one figurative expression (a metaphor or idiom, 2-6 "
+                            "words) exactly as it appears in the passage, give its paragraph number, and explain its "
+                            "figurative meaning in under 12 words. Reply with JSON only: {\"phrase\": \"...\", "
+                            "\"paragraph\": 7, \"meaning\": \"...\", \"literal_misreadings\": [\"...\", \"...\"], "
+                            "\"wrong_figurative\": \"...\"}")
+                if d and d.get("phrase") and d["phrase"].lower() in " ".join(paras).lower():
+                    lits = [str(x) for x in d.get("literal_misreadings", [])][:2]
+                    if len(lits) == 2 and d.get("meaning") and d.get("wrong_figurative"):
+                        q = {"stem": f"Based on the passage, the phrase “{d['phrase']}” (paragraph "
+                                     f"{next((i for i, p in enumerate(paras, 1) if d['phrase'].lower() in p.lower()), n)}) is most likely meant to be read:",
+                             "choices": [f"figuratively; {d['meaning'].rstrip('.')}.", f"literally; {lits[0].rstrip('.')}.",
+                                         f"literally; {lits[1].rstrip('.')}.",
+                                         f"figuratively; {d['wrong_figurative'].rstrip('.')}."]}
+                if q:
+                    break
         else:
             q = _q(st, paras, task, stem, style, cite=cite)
         if not q:
