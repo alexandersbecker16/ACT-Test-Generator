@@ -129,6 +129,15 @@ def validate(item: dict, position: int) -> list[str]:
     lo, hi = (450, 1100)
     if not lo <= words <= hi:
         errs.append(f"{words} words (expected {lo}-{hi})")
+    for i in range(1, len(paras)):
+        w = re.findall(r"[a-z']+", paras[i].lower())
+        g = {tuple(w[j:j + 5]) for j in range(len(w) - 4)}
+        for e in paras[:i]:
+            we = re.findall(r"[a-z']+", e.lower())
+            ge = {tuple(we[j:j + 5]) for j in range(len(we) - 4)}
+            if g and len(g & ge) / len(g) > 0.25:
+                errs.append(f"paragraph {i + 1} repeats text from an earlier paragraph")
+                break
     if position == 2 and not (0 < item.get("pair_split", 0) < len(paras)):
         errs.append("paired passage needs pair_split")
     qs = item["questions"]

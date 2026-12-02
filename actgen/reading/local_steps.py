@@ -84,6 +84,19 @@ def _clean_para(t: str) -> str:
     return re.sub(r"\s+", " ", t)
 
 
+def _grams(t: str, n: int = 5) -> set:
+    w = re.findall(r"[a-z']+", t.lower())
+    return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
+def _overlap(t: str, earlier: list[str]) -> float:
+    """Largest share of this paragraph's 5-word sequences found in any earlier paragraph."""
+    g = _grams(t)
+    if not g or not earlier:
+        return 0.0
+    return max(len(g & _grams(e)) / len(g) for e in earlier)
+
+
 def write_text(st: Step, pos: int, seed_topic: str) -> dict | None:
     cfg = PLAN[pos]
     narr = ""
@@ -100,14 +113,19 @@ def write_text(st: Step, pos: int, seed_topic: str) -> dict | None:
     paras: list[str] = []
     for k, p in enumerate(plans, 1):
         so_far = "\n\n".join(paras) if paras else "(none yet)"
-        t = st.text(
-            f"You are writing {cfg['brief']}.{narr}\nTitle: {plan.get('title', '')}\nPlan:\n"
-            + "\n".join(f"{i}. {x}" for i, x in enumerate(plans, 1))
-            + f"\n\nParagraphs written so far:\n{so_far}\n\nWrite paragraph {k} now, about {cfg['words']} words, "
-            f"following its plan and continuing naturally. Do not use headings, titles or lists. Make sure every number "
-            f"and fact agrees with the earlier paragraphs. Reply with the paragraph text only.")
-        t = _clean_para(t)
-        if len(textstats.words(t)) < 25:
+        for _try in range(3):
+            t = st.text(
+                f"You are writing {cfg['brief']}.{narr}\nTitle: {plan.get('title', '')}\nPlan:\n"
+                + "\n".join(f"{i}. {x}" for i, x in enumerate(plans, 1))
+                + f"\n\nParagraphs written so far:\n{so_far}\n\nWrite paragraph {k} now, about {cfg['words']} words, "
+                f"following its plan and moving the passage forward. Every sentence must be new: do not repeat or "
+                f"rephrase sentences from earlier paragraphs. Do not use headings, titles or lists. Make sure every "
+                f"number and fact agrees with the earlier paragraphs. Reply with the paragraph text only.")
+            t = _clean_para(t)
+            if len(textstats.words(t)) >= 25 and _overlap(t, paras) < 0.15:
+                break
+            st.log(f"    paragraph {k}: repeated earlier text or too short; rewriting")
+        else:
             return None
         paras.append(t)
         st.log(f"    paragraph {k}/{cfg['n']}: {len(textstats.words(t))} words")
