@@ -1,0 +1,33 @@
+{
+  "id": "eng-h-paper-clip",
+  "title": "Whose Clip Is It?",
+  "genre": "argument",
+  "length": "short",
+  "paragraphs": [
+    "Ask a Norwegian who invented the paper clip, and you may well hear the name Johan Vaaler. Vaaler received a German patent in 1899 and an American one in 1901 for a bent-wire fastener, and a giant paper-clip sculpture near Oslo now honors his memory.",
+    "The trouble is that Vaaler’s design, like several others patented around the same time, ⟦U 1|were⟧ missing the inner loop that makes the modern clip so effective. ⟦U 2|Consequently,⟧ the familiar double-oval clip, known as the Gem, was already being sold in Britain before Vaaler filed his paperwork. Its loops hold pages tightly, slide on easily, and ⟦U 3|you can remove them without tearing⟧. No one knows for certain who designed it, and it seems never to have been patented at all.",
+    "Why, then, does Norway claim the clip? The answer lies in World War II. During the German occupation, Norwegians pinned paper clips to their ⟦U 4|lapels; a quiet sign⟧ of unity and resistance. After the war, the clip’s link to national pride⟦U 5|, combined with the story of a Norwegian who had patented a similar device,⟧ turned Vaaler into a hero. The true inventor of the Gem may never be identified, but in Norway the humble clip stands for something far larger than office supplies."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "are", "have been", "was"],
+     "answer": 3, "category": "CSE",
+     "explanation": "The singular subject “design” requires the singular verb “was”; the phrase “like several others” does not change the subject."},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "In fact,", "For this reason,", "Similarly,"],
+     "answer": 1, "category": "POW",
+     "explanation": "“In fact” introduces stronger evidence that Vaaler did not invent the familiar clip."},
+    {"stem": "Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?",
+     "choices": ["NO CHANGE", "removal is done without tears", "come off without tearing", "people remove them cleanly"],
+     "answer": 2, "category": "KLA",
+     "explanation": "“Come off without tearing” matches the verb phrases “hold pages tightly” and “slide on easily.”"},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "lapels a quiet sign", "lapels, a quiet sign", "lapels; which was a quiet sign"],
+     "answer": 2, "category": "CSE",
+     "explanation": "A comma correctly sets off the appositive phrase; a semicolon must join two independent clauses."},
+    {"stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+     "choices": ["an explanation of why Vaaler in particular came to be celebrated.", "evidence that Vaaler invented the Gem clip.", "a description of how the paper clips were worn during the war.", "a suggestion that the wartime gesture was dangerous."],
+     "answer": 0, "category": "POW",
+     "explanation": "The phrase connects the wartime symbol to Vaaler’s patent, explaining why he became a national hero."}
+  ]
+}

@@ -23,16 +23,21 @@ def generate(seed: int | None = None, sections=("english", "math", "reading", "s
                 "reading": partial(reading.build_section, source=reading_source, track=track, model=model, url=url,
                                    log=log),
                 "science": science.build_section}
-    out = []
-    for i, name in enumerate(sections):
+    out = {}
+    # Reading is built first so the English section can avoid repeating one of its topics
+    order = sorted(sections, key=lambda n: 0 if n == "reading" else 1)
+    for name in order:
+        if name == "english" and "reading" in out:
+            used = {p.meta.get("topic") for p in out["reading"].passages} - {None}
+            builders["english"] = partial(builders["english"], avoid_topics=tuple(used))
         # each section gets its own stream so changing one generator does not reshuffle the others
         rng = random.Random(f"{seed}:{name}")
         for attempt in range(25):
             try:
-                out.append(builders[name](rng))
+                out[name] = builders[name](rng)
                 break
             except (AssertionError, RuntimeError, IndexError, ValueError):
                 rng = random.Random(f"{seed}:{name}:{attempt}")
         else:
             raise RuntimeError(f"could not build {name}")
-    return Test(seed=seed, sections=out)
+    return Test(seed=seed, sections=[out[n] for n in sections])

@@ -107,9 +107,12 @@ def to_passage(item: dict, first: int) -> Passage:
                    meta={"numbered_paragraphs": False, "source": "library", "id": item["id"]})
 
 
-def choose_set(rng, track: bool) -> list[dict] | None:
-    """Pick 4 long + 2 short passages in test order with the scored category mix, or None."""
-    items = load()
+def choose_set(rng, track: bool, avoid_topics=()) -> list[dict] | None:
+    """Pick 4 long + 2 short passages in test order with the scored category mix, or None.
+
+    Passages whose ``topic`` is in ``avoid_topics`` (e.g. already used by the
+    Reading section of the same test) are skipped."""
+    items = [it for it in load() if it.get("topic") not in set(avoid_topics)]
     st = rlib._read_state() if track else {}
     used = st.get(KIND, {})
     key = lambda it: (used.get(it["id"], 0), rng.random())
@@ -119,10 +122,25 @@ def choose_set(rng, track: bool) -> list[dict] | None:
     l4 = [it for it in longs if mix(it) == (4, 2, 4)]
     if len(l3) < 1 or len(l4) < 2 or len(longs) < 4 or len(shorts) < 2:
         return None
-    a, b = l4[0], l4[1]
-    c = l3[0]
-    d = next(it for it in longs if it not in (a, b, c))
-    order = [a, shorts[0], c, b, shorts[1], d]
+    picked: list[dict] = []
+    topics: set = set()
+
+    def take(pool):
+        for it in pool:
+            t = it.get("topic")
+            if it not in picked and (t is None or t not in topics):
+                picked.append(it)
+                if t:
+                    topics.add(t)
+                return it
+        return None
+
+    a, b, c = take(l4), take(l4), take(l3)
+    d = take(longs)
+    s1, s2 = take(shorts), take(shorts)
+    if None in (a, b, c, d, s1, s2):
+        return None
+    order = [a, s1, c, b, s2, d]
     if track:
         for it in order:
             used[it["id"]] = used.get(it["id"], 0) + 1

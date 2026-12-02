@@ -4,50 +4,136 @@
   "genre": "profile",
   "length": "long",
   "paragraphs": [
-    "In July 1916, an explosion tore through a tunnel being dug beneath Lake Erie to bring fresh water to Cleveland. Workers were trapped far from the entrance, and the first rescuers to go in after them ⟦U 1|was⟧ themselves overcome by poisonous gas. Someone at the scene remembered a local inventor, Garrett Morgan, and sent for ⟦U 2|him and his brother Frank⟧. Wearing breathing hoods of Morgan’s own design, the two men made their way into the tunnel and carried ⟦U 3|some people⟧ back to the surface.",
+    "In July 1916, an explosion tore through a tunnel being dug beneath Lake Erie to bring fresh water to Cleveland. Workers were trapped deep underground, far from the shaft that led back to the surface, and the first rescuers to go in after them ⟦U 1|was⟧ themselves overcome by poisonous gas. Someone at the scene remembered a local inventor, Garrett Morgan, and sent for ⟦U 2|him and his brother Frank⟧. Wearing breathing hoods of Morgan’s own design, the two men made their way into the tunnel and carried ⟦U 3|some people⟧ back to the surface.",
     "Morgan had never trained as an engineer. Born in Paris, Kentucky, in 1877, he moved to Ohio as a teenager and found work repairing sewing ⟦U 4|machines; a job that taught⟧ him how small mechanisms fit together. Before long, he had opened a repair shop of his own. ⟦PT A⟧ In 1914, he received a patent for his safety hood, a canvas covering attached to a tube that hung down near the floor. ⟦BOX 5⟧ ⟦PT B⟧",
     "The tunnel rescue should have made Morgan famous. ⟦U 6|Moreover,⟧ many accounts of the disaster gave the credit to others, and some buyers reportedly canceled orders for the hood once they learned that its inventor was Black. ⟦PT C⟧",
-    "Morgan kept inventing anyway. After witnessing a collision at a busy intersection, ⟦U 7|a traffic signal was designed by him⟧ with a third position ⟦U 8|that stopped and halted⟧ traffic in every direction, giving drivers time to clear the crossing. He patented the signal in 1923 and later sold the rights to General Electric for $40,000. ⟦PT D⟧ Modern traffic lights, with ⟦U 9|its⟧ cautionary yellow phase, carry on the idea that a self-taught mechanic once sketched in Cleveland."
+    "Morgan kept working anyway, and in 1920 he even founded a newspaper, the Cleveland Call, to serve the city’s growing Black community. He also kept inventing. After witnessing a collision at a busy intersection, ⟦U 7|a traffic signal was designed by him⟧ with a third position ⟦U 8|that stopped and halted⟧ traffic in every direction, giving drivers time to clear the crossing. He patented the signal in 1923 and later sold the rights to General Electric for $40,000. ⟦PT D⟧ Modern traffic lights, with ⟦U 9|its⟧ cautionary yellow phase, carry on the idea that a self-taught mechanic once sketched in Cleveland."
   ],
   "questions": [
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "has been", "is", "were"], "answer": 3, "category": "CSE",
-     "explanation": "The plural subject “rescuers” requires the plural past-tense verb “were.”"},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "he and his brother Frank", "himself and his brother Frank", "he and Frank, his brother,"], "answer": 0, "category": "CSE",
-     "explanation": "The object of the verb “sent for” requires the objective pronoun “him.”"},
-    {"stem": "Which choice is clearest and most precise in context?",
-     "choices": ["NO CHANGE", "others", "unconscious workers", "people"], "answer": 2, "category": "KLA",
-     "explanation": "“Unconscious workers” specifies exactly whom the brothers rescued and in what condition."},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "machines. A job that taught", "machines, a job that taught", "machines, a job, that taught"], "answer": 2, "category": "CSE",
-     "explanation": "A comma correctly introduces the appositive phrase describing the repair work; a semicolon or period would leave a fragment."},
-    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
-     "quote": "Morgan understood that smoke and heated gases rise, leaving the cleanest air close to the ground.",
-     "stem_after": "Should the writer make this addition here?",
-     "choices": ["Yes, because it explains the reasoning behind the hood’s unusual design.",
-                 "Yes, because it shows that Morgan had studied chemistry in school.",
-                 "No, because it repeats information given earlier in the paragraph.",
-                 "No, because it distracts from the paragraph’s focus on Morgan’s early life."],
-     "answer": 0, "category": "POW",
-     "explanation": "The sentence clarifies why the hood’s tube hung near the floor."},
-    {"stem": "Which transition word or phrase is most logical in context?",
-     "choices": ["NO CHANGE", "Similarly,", "For example,", "Instead,"], "answer": 3, "category": "POW",
-     "explanation": "“Instead” signals the contrast between the fame Morgan deserved and the neglect he received."},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "his design was a traffic signal", "the traffic signal he designed", "he designed a traffic signal"], "answer": 3, "category": "CSE",
-     "explanation": "The introductory phrase describes Morgan, so “he” must follow it to avoid a dangling modifier."},
-    {"stem": "Which choice is least redundant in context?",
-     "choices": ["NO CHANGE", "that stopped", "that stopped and halted entirely", "halting and stopping"], "answer": 1, "category": "KLA",
-     "explanation": "“Stopped” and “halted” mean the same thing, so one verb is enough."},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "it’s", "their", "there"], "answer": 2, "category": "CSE",
-     "explanation": "The plural possessive “their” agrees with the plural antecedent “traffic lights.”"},
-    {"stem": "The writer wants to add the following sentence to the essay:",
-     "quote": "Two years later, beneath Lake Erie, the device would face the most dramatic test imaginable.",
-     "stem_after": "The sentence would most logically be placed at:",
-     "choices": ["Point A in Paragraph 2.", "Point B in Paragraph 2.", "Point C in Paragraph 3.", "Point D in Paragraph 4."],
-     "answer": 1, "category": "POW",
-     "explanation": "“Two years later” counts forward from the 1914 patent, so the sentence belongs right after it at Point B."}
-  ]
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "has been",
+        "is",
+        "were"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The plural subject “rescuers” requires the plural past-tense verb “were.”"
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "he and his brother Frank",
+        "himself and his brother Frank",
+        "he and Frank, his brother,"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "The object of the verb “sent for” requires the objective pronoun “him.”"
+    },
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "others",
+        "unconscious workers",
+        "people"
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "“Unconscious workers” specifies exactly whom the brothers rescued and in what condition."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "machines. A job that taught",
+        "machines, a job that taught",
+        "machines, a job, that taught"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "A comma correctly introduces the appositive phrase describing the repair work; a semicolon or period would leave a fragment."
+    },
+    {
+      "stem": "At this point, the writer is considering adding the following accurate sentence:",
+      "quote": "Morgan understood that smoke and heated gases rise, leaving the cleanest air close to the ground.",
+      "stem_after": "Should the writer make this addition here?",
+      "choices": [
+        "Yes, because it explains the reasoning behind the hood’s unusual design.",
+        "Yes, because it shows that Morgan had studied chemistry in school.",
+        "No, because it repeats information given earlier in the paragraph.",
+        "No, because it distracts from the paragraph’s focus on Morgan’s early life."
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "The sentence clarifies why the hood’s tube hung near the floor."
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "Similarly,",
+        "For example,",
+        "Instead,"
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "“Instead” signals the contrast between the fame Morgan deserved and the neglect he received."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "his design was a traffic signal",
+        "the traffic signal he designed",
+        "he designed a traffic signal"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The introductory phrase describes Morgan, so “he” must follow it to avoid a dangling modifier."
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "that stopped",
+        "that stopped and halted entirely",
+        "halting and stopping"
+      ],
+      "answer": 1,
+      "category": "KLA",
+      "explanation": "“Stopped” and “halted” mean the same thing, so one verb is enough."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "it’s",
+        "their",
+        "there"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "The plural possessive “their” agrees with the plural antecedent “traffic lights.”"
+    },
+    {
+      "stem": "The writer wants to add the following sentence to the essay:",
+      "quote": "Two years later, beneath Lake Erie, the device would face the most dramatic test imaginable.",
+      "stem_after": "The sentence would most logically be placed at:",
+      "choices": [
+        "Point A in Paragraph 2.",
+        "Point B in Paragraph 2.",
+        "Point C in Paragraph 3.",
+        "Point D in Paragraph 4."
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "“Two years later” counts forward from the 1914 patent, so the sentence belongs right after it at Point B."
+    }
+  ],
+  "topic": "traffic signal"
 }

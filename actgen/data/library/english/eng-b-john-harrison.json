@@ -1,0 +1,37 @@
+{
+  "id": "eng-b-john-harrison",
+  "title": "Keeping Time at Sea",
+  "genre": "history",
+  "length": "short",
+  "paragraphs": [
+    "For centuries, sailors could find their latitude by measuring the height of the sun or the stars, but longitude ⟦U 1|was a whole other thing⟧. ⟦PT A⟧ Because the earth turns fifteen degrees every hour, a navigator who knew the exact time at his home port could compare it with local noon and calculate how far east or west his ship had traveled. The difficulty lay in keeping accurate time at sea, where ⟦U 2|rolling waves, and shifting temperatures⟧ threw ordinary clocks into disarray. ⟦PT B⟧",
+    "In 1714, the British Parliament offered a reward of up to £20,000 for a practical method of determining longitude. John Harrison, a carpenter who had taught himself the craft of clockmaking, devoted decades to the problem. ⟦BOX 3⟧ His first three marine timekeepers were large, heavy ⟦U 4|instruments; the fourth⟧, completed in 1759, resembled an oversized pocket watch.",
+    "On a voyage to Jamaica that began in 1761, the watch, now known as H4, lost only about five seconds. ⟦PT C⟧ Even so, the Board of Longitude demanded further trials and withheld much of the prize. Harrison did not receive a substantial payment until 1773, after King George III took up his cause. ⟦PT D⟧ Harrison died three years later, in 1776, and his timekeepers are now displayed at the Royal Observatory in Greenwich."
+  ],
+  "questions": [
+    {"stem": "Which choice is clearest and most precise in context?",
+     "choices": ["NO CHANGE", "was a thing", "remained nearly impossible to determine", "was hard to do stuff with"], "answer": 2, "category": "KLA",
+     "explanation": "This choice states exactly what the problem with longitude was, while the others are vague."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "rolling waves and shifting temperatures", "rolling, waves and shifting temperatures", "rolling waves and shifting temperatures,"], "answer": 1, "category": "CSE",
+     "explanation": "No comma belongs between two items joined by “and” or between the compound subject and its verb."},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "Lincolnshire, where Harrison grew up, is a largely rural county in eastern England.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["Yes, because it explains how Harrison learned carpentry.",
+                 "Yes, because it shows why Harrison was interested in the sea.",
+                 "No, because it contradicts the claim that Harrison taught himself clockmaking.",
+                 "No, because it adds a geographic detail that distracts from Harrison’s work on the problem."],
+     "answer": 3, "category": "POW",
+     "explanation": "A description of the county has nothing to do with the paragraph’s focus on Harrison’s timekeepers."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "instruments, the fourth", "instruments the fourth", "instruments, and, the fourth"], "answer": 0, "category": "CSE",
+     "explanation": "A semicolon correctly joins the two independent clauses; a comma alone would create a comma splice."},
+    {"stem": "The writer wants to add the following sentence to the essay:",
+     "quote": "Such accuracy was far better than the act of 1714 had required.",
+     "stem_after": "The sentence would most logically be placed at:",
+     "choices": ["Point A in Paragraph 1.", "Point B in Paragraph 1.", "Point C in Paragraph 3.", "Point D in Paragraph 3."],
+     "answer": 2, "category": "POW",
+     "explanation": "“Such accuracy” refers to H4’s loss of only five seconds, described in the sentence just before Point C."}
+  ]
+}

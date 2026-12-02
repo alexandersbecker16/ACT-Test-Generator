@@ -1,0 +1,36 @@
+{
+  "id": "eng-a-marian-anderson",
+  "title": "A Concert on the Memorial Steps",
+  "genre": "history",
+  "length": "short",
+  "paragraphs": [
+    "Born in Philadelphia in 1897, ⟦U 1|the contralto Marian Anderson’s voice had carried her⟧ from a church choir to the great concert halls of Europe, where the conductor Arturo Toscanini reportedly told her that a voice like hers was heard only once in a hundred years. In 1939, however, the Daughters of the American Revolution refused to let her perform at Constitution Hall in Washington, D.C., because she was Black. ⟦BOX 2⟧",
+    "With the help of Secretary of the Interior Harold Ickes, ⟦U 3|Anderson ended up doing her thing⟧ on the steps of the Lincoln Memorial instead. On Easter Sunday a crowd of about 75,000 people gathered before her, and millions more listened on the radio. She opened with “My Country, ’Tis of Thee,” a song whose familiar words about liberty ⟦U 4|was given⟧ new force that afternoon by the singer and the setting alike.",
+    "The concert did not end segregation in American concert halls, but it made the injustice impossible to ignore. Sixteen years later, in 1955, Anderson became the first African American singer to perform with the Metropolitan Opera in New York. By then she was in her late fifties, but the honor confirmed what the crowd at the memorial had understood: her voice belonged on any stage in the country."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "the voice of the contralto Marian Anderson had carried her", "the contralto Marian Anderson had sung her way", "the contralto Marian Anderson’s singing had taken her"],
+     "answer": 2, "category": "CSE",
+     "explanation": "The introductory phrase describes a person who was born, so the person, not her voice, must follow it."},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "In protest, First Lady Eleanor Roosevelt resigned her membership in the organization.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["Yes, because it shows that the refusal provoked a prominent public response, preparing for the concert described next.", "Yes, because it explains why Anderson had performed in Europe.", "No, because it shifts the focus away from Anderson to an unrelated figure.", "No, because it contradicts the claim that Anderson was refused a venue."],
+     "answer": 0, "category": "POW",
+     "explanation": "The sentence shows how serious the controversy became and leads naturally to the government’s help in staging the concert."},
+    {"stem": "Which choice most effectively maintains the essay’s tone?",
+     "choices": ["NO CHANGE", "Anderson got to belt it out", "Anderson kind of just sang", "Anderson gave a free open-air concert"],
+     "answer": 3, "category": "KLA",
+     "explanation": "This choice is precise and matches the essay’s serious, formal tone; the others are casual."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "were given", "was giving", "has given"],
+     "answer": 1, "category": "CSE",
+     "explanation": "The plural subject “words” requires the plural verb “were given.”"},
+    {"stem": "Suppose the writer’s primary purpose had been to describe a moment when an artist’s performance took on significance beyond music. Would this essay accomplish that purpose?",
+     "whole": true,
+     "choices": ["Yes, because it analyzes the vocal technique Anderson used in her performance.", "Yes, because it shows how the Lincoln Memorial concert became a public answer to racial discrimination.", "No, because it focuses mainly on Anderson’s training in Europe.", "No, because it does not describe any particular performance."],
+     "answer": 1, "category": "POW",
+     "explanation": "The essay presents the concert as a response to the Constitution Hall refusal, a meaning that went far beyond the music."}
+  ]
+}

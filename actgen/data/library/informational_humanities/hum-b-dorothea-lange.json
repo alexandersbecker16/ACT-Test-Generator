@@ -13,50 +13,87 @@
     "The tension that Thompson’s story reveals has not disappeared; if anything, it has intensified now that images circulate instantly and permanently. Photographers and editors today debate many of the same questions that Lange’s work raises, including whether a picture of hardship honors its subject or exploits her, and whether public sympathy justifies private exposure. Lange’s photographs persuaded a generation of Americans that rural poverty was real and urgent, an achievement that should not be minimized, but they also remind us that every image of suffering contains a person who did not choose to become a symbol."
   ],
   "questions": [
-    {"stem": "The main purpose of the passage is to:", "choices": [
-      "examine Lange’s 1930s work and the ethics of photographing hardship.",
-      "argue that Stryker, not Lange, deserves credit for Migrant Mother.",
-      "explain Lange’s technical methods for photographing migrant workers.",
-      "criticize modern photographers for abandoning Lange’s standards."]},
-    {"stem": "The main point of the third paragraph is that:", "choices": [
-      "Stryker’s unit documented rural poverty to build support for relief.",
-      "Stryker personally took most of the project’s photographs.",
-      "Lange left the agency over disagreements with Stryker.",
-      "the unit’s photographers worked mainly near San Francisco."]},
-    {"stem": "It can reasonably be inferred from the passage that Florence Owens Thompson:", "choices": [
-      "felt the famous photograph neither helped her nor told her story.",
-      "asked Lange to name her in the caption.",
-      "was paid by the government to be photographed.",
-      "met Lange again after the photograph became famous."]},
-    {"stem": "The information in paragraph 2 primarily functions to:", "choices": [
-      "trace Lange’s shift from studio portraits to Depression documentary.",
-      "explain how the Migrant Mother subject was later identified.",
-      "show that Paul Taylor taught Lange to photograph outdoors.",
-      "describe the founding of the Farm Security Administration."]},
-    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
-      "recounts the author’s personal response to Migrant Mother.",
-      "first identifies the woman in Migrant Mother.",
-      "describes Lange’s decision to turn back to the camp.",
-      "names the other photographers who worked with Lange."]},
-    {"stem": "According to the passage, Lange came upon the camp near Nipomo when she:", "choices": [
-      "turned back after passing a pea pickers’ camp sign.",
-      "was sent there by Stryker with detailed instructions.",
-      "was searching for Florence Owens Thompson.",
-      "was gathering material for An American Exodus."]},
-    {"stem": "In the passage, the author compares studying the woman’s face in the photograph to:", "choices": [
-      "studying a stranger glimpsed through a lit window.",
-      "reading a paragraph about crop prices.",
-      "visiting a family in a mobile home.",
-      "walking through a crowded migrant camp."]},
-    {"stem": "The author most likely mentions that a photograph today can appear on millions of screens within minutes in order to:", "choices": [
-      "contrast the 1930s with today while noting that ethical questions persist.",
-      "argue that Lange’s photographs would be more famous today.",
-      "explain why Thompson was not identified until the 1970s.",
-      "praise modern technology for reducing human suffering."]},
-    {"stem": "As it is used in paragraph 5, the word *conventions* most nearly means:", "choices": [
-      "accepted practices.",
-      "formal meetings.",
-      "international treaties.",
-      "large public gatherings."]}
-  ]
+    {
+      "stem": "The main purpose of the passage is to:",
+      "choices": [
+        "examine Lange’s 1930s work and the ethics of photographing hardship.",
+        "argue that Stryker, not Lange, deserves credit for Migrant Mother.",
+        "explain Lange’s technical methods for photographing migrant workers.",
+        "criticize modern photographers for abandoning Lange’s standards."
+      ]
+    },
+    {
+      "stem": "The main point of the third paragraph is that:",
+      "choices": [
+        "Stryker’s unit documented rural poverty to build support for relief.",
+        "Stryker personally took most of the project’s photographs.",
+        "Lange left the agency over disagreements with Stryker.",
+        "the unit’s photographers worked mainly near San Francisco."
+      ]
+    },
+    {
+      "stem": "It can reasonably be inferred from the passage that Florence Owens Thompson:",
+      "choices": [
+        "felt the famous photograph neither helped her nor told her story.",
+        "asked Lange to name her in the caption.",
+        "was paid by the government to be photographed.",
+        "met Lange again after the photograph became famous."
+      ]
+    },
+    {
+      "stem": "The information in paragraph 2 primarily functions to:",
+      "choices": [
+        "trace Lange’s shift from studio portraits to Depression documentary.",
+        "explain how the Migrant Mother subject was later identified.",
+        "show that Paul Taylor taught Lange to photograph outdoors.",
+        "describe the founding of the Farm Security Administration."
+      ]
+    },
+    {
+      "stem": "The sixth paragraph differs from the rest of the passage in that it:",
+      "choices": [
+        "recounts the author’s personal response to Migrant Mother.",
+        "first identifies the woman in Migrant Mother.",
+        "describes Lange’s decision to turn back to the camp.",
+        "names the other photographers who worked with Lange."
+      ]
+    },
+    {
+      "stem": "According to the passage, Lange came upon the camp near Nipomo when she:",
+      "choices": [
+        "turned back after passing a pea pickers’ camp sign.",
+        "was sent there by Stryker with detailed instructions.",
+        "was searching for Florence Owens Thompson.",
+        "was gathering material for An American Exodus."
+      ]
+    },
+    {
+      "stem": "In the passage, the author compares studying the woman’s face in the photograph to:",
+      "choices": [
+        "studying a stranger glimpsed through a lit window.",
+        "reading a paragraph about crop prices.",
+        "visiting a family in a mobile home.",
+        "walking through a crowded migrant camp."
+      ]
+    },
+    {
+      "stem": "The author most likely mentions that a photograph today can appear on millions of screens within minutes in order to:",
+      "choices": [
+        "contrast the 1930s with today while noting that ethical questions persist.",
+        "argue that Lange’s photographs would be more famous today.",
+        "explain why Thompson was not identified until the 1970s.",
+        "praise modern technology for reducing human suffering."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 5, the word *conventions* most nearly means:",
+      "choices": [
+        "accepted practices.",
+        "formal meetings.",
+        "international treaties.",
+        "large public gatherings."
+      ]
+    }
+  ],
+  "topic": "dorothea lange"
 }

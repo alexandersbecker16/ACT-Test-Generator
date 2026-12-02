@@ -104,7 +104,7 @@ def to_passage(item: dict, position: int, rng) -> Passage:
             answer = choices.index(correct)
         qs.append(Question(stem=q["stem"], choices=choices, answer=answer, category=CATEGORIES[position][k],
                            style="library"))
-    meta = {"source": "library", "id": item["id"]}
+    meta = {"source": "library", "id": item["id"], "topic": item.get("topic")}
     if "pair_split" in item:
         meta["pair_split"] = item["pair_split"]
     return Passage(title=f"Passage {'I II III IV'.split()[position]}", label=item.get("label", "INFORMATIONAL"),

@@ -113,8 +113,15 @@ def _call(url: str, model: str, messages: list[dict], timeout: float, as_json: b
         payload["format"] = "json"
     body = json.dumps(payload).encode()
     req = urllib.request.Request(url.rstrip("/") + "/api/chat", data=body, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())["message"]["content"]
+    for attempt in range(3):                     # ride out brief server hiccups (e.g. a model reload)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.loads(r.read())["message"]["content"]
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == 2:
+                raise
+            import time
+            time.sleep(5 * (attempt + 1))
 
 
 def available(url: str = DEFAULT_URL, timeout: float = 2.0) -> bool:

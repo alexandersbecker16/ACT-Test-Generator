@@ -11,50 +11,129 @@
     "Bazalgette was knighted in 1875. His sewers, many of which remain in use today, ⟦U 9|has proved⟧ so durable that London has only recently completed a major new tunnel to supplement them."
   ],
   "questions": [
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "so full of raw sewage that", "so full, of raw sewage that", "so full of raw sewage; that"], "answer": 1, "category": "CSE",
-     "explanation": "No punctuation should separate “so full of raw sewage” from the “that” clause that completes the comparison."},
-    {"stem": "Given that all the choices are accurate, which one best introduces the paragraph’s main idea?",
-     "choices": ["NO CHANGE",
-                 "Engineers in many other cities also struggled with waste.",
-                 "Parliament met in a building beside the river.",
-                 "Bazalgette, the chief engineer of the Metropolitan Board of Works, already had a plan."],
-     "answer": 3, "category": "POW",
-     "explanation": "The paragraph describes Bazalgette’s plan, which only this choice introduces."},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "caught", "to be catching", "catch"], "answer": 3, "category": "CSE",
-     "explanation": "“Catch” is parallel with the other verbs in the series, “run” and “carry.”"},
-    {"stem": "Which choice is clearest and most precise in context?",
-     "choices": ["NO CHANGE", "had", "specified", "went for"], "answer": 2, "category": "KLA",
-     "explanation": "“Specified” precisely states that Bazalgette required the material in the project’s design."},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "doubled it; reasoning", "doubled it. Reasoning", "doubled, it reasoning"], "answer": 0, "category": "CSE",
-     "explanation": "A comma correctly sets off the participial phrase “reasoning that…” from the main clause."},
-    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
-     "quote": "That margin is a large part of the reason the sewers could still serve London long after its population had grown far beyond the figures Bazalgette had used.",
-     "stem_after": "Should the writer make this addition here?",
-     "choices": ["Yes, because it shows the long-term payoff of the decision described in the preceding sentence.",
-                 "Yes, because it explains how Bazalgette calculated the size of each pipe.",
-                 "No, because it repeats information stated earlier in the essay.",
-                 "No, because it shifts the focus from Bazalgette to the city’s population."],
-     "answer": 0, "category": "POW",
-     "explanation": "The sentence completes the paragraph by showing why doubling the pipes proved wise."},
-    {"stem": "Which choice provides the most logical transition at this point in the essay?",
-     "choices": ["NO CHANGE", "Instead of building", "In addition to building", "Because of building"], "answer": 2, "category": "POW",
-     "explanation": "“In addition to” shows that reshaping the riverbank was a further achievement beyond the sewers."},
-    {"stem": "Which choice is least redundant in context?",
-     "choices": ["NO CHANGE", "reclaiming back", "taking back and reclaiming", "reclaiming"], "answer": 3, "category": "KLA",
-     "explanation": "“Reclaiming” already means taking back, so the other words repeat the idea."},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "has proven", "have proved", "having proved"], "answer": 2, "category": "CSE",
-     "explanation": "The plural subject “sewers” requires the plural verb “have proved.”"},
-    {"stem": "Suppose the writer’s primary purpose had been to show how one engineer’s work responded to a crisis in a major city. Would this essay accomplish that purpose?",
-     "whole": true,
-     "choices": ["No, because it focuses on the history of the Houses of Parliament.",
-                 "Yes, because it describes how Bazalgette’s sewers answered the Great Stink and still serve London.",
-                 "No, because it never explains what caused the Great Stink.",
-                 "Yes, because it compares Bazalgette’s plan with those of several rival engineers."],
-     "answer": 1, "category": "POW",
-     "explanation": "The essay moves from the Great Stink to Bazalgette’s solution and its lasting value."}
-  ]
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "so full of raw sewage that",
+        "so full, of raw sewage that",
+        "so full of raw sewage; that"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "No punctuation should separate “so full of raw sewage” from the “that” clause that completes the comparison."
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best introduces the paragraph’s main idea?",
+      "choices": [
+        "NO CHANGE",
+        "Engineers in many other cities also struggled with waste.",
+        "Parliament met in a building beside the river.",
+        "Bazalgette, the chief engineer of the Metropolitan Board of Works, already had a plan."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The paragraph describes Bazalgette’s plan, which only this choice introduces."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "caught",
+        "to be catching",
+        "catch"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "“Catch” is parallel with the other verbs in the series, “run” and “carry.”"
+    },
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "had",
+        "specified",
+        "went for"
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "“Specified” precisely states that Bazalgette required the material in the project’s design."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "doubled it; reasoning",
+        "doubled it. Reasoning",
+        "doubled, it reasoning"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "A comma correctly sets off the participial phrase “reasoning that…” from the main clause."
+    },
+    {
+      "stem": "At this point, the writer is considering adding the following accurate sentence:",
+      "quote": "That margin is a large part of the reason the sewers could still serve London long after its population had grown far beyond the figures Bazalgette had used.",
+      "stem_after": "Should the writer make this addition here?",
+      "choices": [
+        "Yes, because it shows the long-term payoff of the decision described in the preceding sentence.",
+        "Yes, because it explains how Bazalgette calculated the size of each pipe.",
+        "No, because it repeats information stated earlier in the essay.",
+        "No, because it shifts the focus from Bazalgette to the city’s population."
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "The sentence completes the paragraph by showing why doubling the pipes proved wise."
+    },
+    {
+      "stem": "Which choice provides the most logical transition at this point in the essay?",
+      "choices": [
+        "NO CHANGE",
+        "Instead of building",
+        "In addition to building",
+        "Because of building"
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "“In addition to” shows that reshaping the riverbank was a further achievement beyond the sewers."
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "reclaiming back",
+        "taking back and reclaiming",
+        "reclaiming"
+      ],
+      "answer": 3,
+      "category": "KLA",
+      "explanation": "“Reclaiming” already means taking back, so the other words repeat the idea."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "has proven",
+        "have proved",
+        "having proved"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "The plural subject “sewers” requires the plural verb “have proved.”"
+    },
+    {
+      "stem": "Suppose the writer’s primary purpose had been to show how one engineer’s work responded to a crisis in a major city. Would this essay accomplish that purpose?",
+      "whole": true,
+      "choices": [
+        "No, because it focuses on the history of the Houses of Parliament.",
+        "Yes, because it describes how Bazalgette’s sewers answered the Great Stink and still serve London.",
+        "No, because it never explains what caused the Great Stink.",
+        "Yes, because it compares Bazalgette’s plan with those of several rival engineers."
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "The essay moves from the Great Stink to Bazalgette’s solution and its lasting value."
+    }
+  ],
+  "topic": "london sewers"
 }

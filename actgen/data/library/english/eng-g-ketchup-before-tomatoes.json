@@ -1,0 +1,29 @@
+{
+  "id": "eng-g-ketchup-before-tomatoes",
+  "title": "Ketchup Before Tomatoes",
+  "genre": "history",
+  "length": "short",
+  "paragraphs": [
+    "Ask most people what ketchup is made ⟦U 1|from; and⟧ they will answer without hesitation: tomatoes. Yet the condiment existed for more than a century before anyone thought to put tomatoes in it, and its earliest versions would puzzle a modern diner.",
+    "Many scholars trace the word itself to a term for a fermented fish sauce from southern China. English cooks of the eighteenth century, lacking the original ingredients, ⟦U 2|attempted to try to imitate⟧ its salty, savory flavor with whatever they could find at home. Their recipes called for mushrooms, walnuts, ⟦U 3|and oysters, the result was⟧ usually a thin, dark sauce that resembled soy sauce far more than the thick red condiment familiar today.",
+    "⟦U 4|Later,⟧ in the early nineteenth century, American cooks began boiling tomatoes down with vinegar and spices, and tomato ketchup gradually displaced its older relatives. Homemade batches spoiled quickly, however, so bottled versions found eager buyers. In 1876 the Pittsburgh food company led by Henry J. Heinz began selling tomato ketchup, ⟦U 5|packing it in clear glass bottles so that customers could see what they were buying⟧. Today the tomato is so firmly attached to the name that the mushroom and walnut versions have been almost entirely forgotten."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "from and,", "from, and", "from; while"], "answer": 2, "category": "CSE",
+     "explanation": "A comma before the coordinating conjunction “and” is the standard punctuation for joining these two clauses."},
+    {"stem": "Which choice is least redundant in context?",
+     "choices": ["NO CHANGE", "attempted in an effort to imitate", "made an attempt and tried to imitate", "tried to imitate"], "answer": 3, "category": "KLA",
+     "explanation": "“Tried to imitate” expresses the idea once; the other choices repeat the notion of trying."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "and oysters; the result was", "and oysters the result was", "and, oysters, the result was"], "answer": 1, "category": "CSE",
+     "explanation": "A semicolon separates the two independent clauses, which a comma alone would splice together."},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "Therefore,", "In contrast,", "Similarly,"], "answer": 0, "category": "POW",
+     "explanation": "The paragraph moves forward in time from eighteenth-century England to nineteenth-century America, so “Later” is the logical transition."},
+    {"stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+     "choices": ["an explanation of why homemade ketchup spoiled so quickly.", "evidence that Heinz was the first company to sell any kind of ketchup.", "a detail showing how Heinz displayed the quality of its product to buyers.", "a comparison between tomato ketchup and mushroom ketchup."],
+     "answer": 2, "category": "POW",
+     "explanation": "The phrase describes the clear bottles that let customers inspect the ketchup before buying it."}
+  ]
+}

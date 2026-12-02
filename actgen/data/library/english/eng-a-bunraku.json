@@ -1,0 +1,35 @@
+{
+  "id": "eng-a-bunraku",
+  "title": "Three Hands for One Puppet",
+  "genre": "history",
+  "length": "short",
+  "paragraphs": [
+    "Bunraku, the traditional puppet theater of Japan, took shape in Osaka during the seventeenth and eighteenth centuries. ⟦PT A⟧ ⟦U 1|Its greatest playwright Chikamatsu Monzaemon,⟧ wrote dramas of love and duty, such as “The Love Suicides at Sonezaki,” that are still performed today. The form’s modern name comes from the Bunraku-za, an Osaka theater named for the puppeteer Uemura Bunrakuken.",
+    "A performance joins three arts: the chanter voices every character and narrates the story, the shamisen player ⟦U 2|is someone who supplies the music⟧, and the puppeteers bring the figures to life. ⟦PT B⟧ Each principal puppet, roughly half the size of a person, ⟦U 3|are operated⟧ by three people working in close coordination. The lead puppeteer controls the head and the right hand, a second moves the left hand, and a third works the feet. ⟦PT C⟧ Training is famously long; ⟦U 4|a traditional saying holds that a puppeteer spends ten years on the feet and ten more on the left hand before controlling the head⟧.",
+    "⟦PT D⟧ Audiences quickly stop noticing the puppeteers, so complete is the illusion of a single living figure. In 2008 Bunraku was inscribed on UNESCO’s list of the Intangible Cultural Heritage of Humanity, a recognition of an art that still depends on human hands moving as one."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "Its greatest playwright, Chikamatsu Monzaemon", "Its greatest playwright, Chikamatsu Monzaemon,", "Its greatest, playwright Chikamatsu Monzaemon,"],
+     "answer": 2, "category": "CSE",
+     "explanation": "The nonessential appositive naming the playwright must be set off by commas on both sides."},
+    {"stem": "Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?",
+     "choices": ["NO CHANGE", "supplying the music", "who supplies the music", "supplies the music"],
+     "answer": 3, "category": "KLA",
+     "explanation": "Like “the chanter voices” and “the puppeteers bring,” this item should pair a subject with a simple present-tense verb."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "is operated", "were operated", "have been operated"],
+     "answer": 1, "category": "CSE",
+     "explanation": "The singular subject “puppet” requires the singular verb “is,” and the present tense matches the rest of the paragraph."},
+    {"stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+     "choices": ["a specific illustration of how long it takes to become a lead puppeteer.", "an explanation of how the chanter and the musician work together.", "a description of the size and weight of the puppets.", "a comparison between Bunraku and other forms of theater."],
+     "answer": 0, "category": "POW",
+     "explanation": "The traditional saying gives a concrete sense of the decades of training the paragraph mentions."},
+    {"stem": "The writer wants to add the following sentence to the essay:",
+     "quote": "The two assistants usually work dressed entirely in black, with hoods that make them seem nearly invisible to the audience.",
+     "stem_after": "The sentence would most logically be placed at:",
+     "choices": ["Point A in Paragraph 1.", "Point B in Paragraph 2.", "Point C in Paragraph 2.", "Point D in Paragraph 3."],
+     "answer": 2, "category": "POW",
+     "explanation": "The sentence refers to “the two assistants,” so it must follow the description of the second and third puppeteers."}
+  ]
+}

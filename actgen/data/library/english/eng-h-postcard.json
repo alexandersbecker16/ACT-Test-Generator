@@ -5,7 +5,7 @@
   "length": "long",
   "paragraphs": [
     "The postcard I bought at a flea market last summer cost me fifty cents. Its front shows a hand-tinted view of a seaside hotel, and ⟦U 1|it’s⟧ back carries a message in faded pencil, signed only “Aunt Ruth” and postmarked 1908. The writer squeezed her few lines into the left half of the card, leaving the right half for the address. That tidy division, I later discovered, was itself a small piece of history.",
-    "Sending a message without an envelope was once considered a daring idea. In 1869, Austria-Hungary issued the first official postal ⟦U 2|cards, an economist named Emanuel Herrmann had proposed⟧ them as a cheaper alternative to letters. Some people objected that anyone handling the mail could read what was written, but the cards’ ⟦U 3|low, inexpensive price⟧ proved hard to resist. In 1870, Britain ⟦U 4|issued⟧ its own version, and the United States followed in 1873. ⟦PT A⟧",
+    "Sending a message without an envelope was once considered a daring idea. In 1869, Austria-Hungary issued the first official postal ⟦U 2|cards, an economist named Emanuel Herrmann had proposed them⟧ as a cheaper alternative to letters. Some people objected that anyone handling the mail could read what was written, but the cards’ ⟦U 3|low, inexpensive price⟧ proved hard to resist. In 1870, Britain ⟦U 4|issued⟧ its own version, and the United States followed in 1873. ⟦PT A⟧",
     "These early cards came with ⟦U 5|issues⟧. For years, only the United States government could print cards that traveled at the reduced postage rate. That changed in 1898, when Congress allowed private publishers to print “Private Mailing Cards” that could be mailed for the same price. ⟦PT B⟧ Even then, the entire back of a card was reserved for the address, so senders had to crowd their messages onto the front, writing in the margins, squeezing words into the sky, or ⟦U 6|they would scrawl⟧ across the picture itself. ⟦PT C⟧",
     "⟦U 7|Similarly,⟧ the United States permitted the divided back in 1907, a few years after Britain had done so. Senders could now write on the left side of the back and address the card on the right, leaving the front entirely to the picture. ⟦PT D⟧ ⟦U 8|During the years that followed, Americans⟧ mailed postcards by the hundreds of millions.",
     "Holding the card now, I can read that history at a glance: a picture on the front, a few lines of news on the left, and an address on the right. Aunt Ruth probably gave the layout no thought at all, but it took nearly forty years of rules, complaints, and compromises to give her that space."
@@ -16,9 +16,9 @@
      "answer": 1, "category": "CSE",
      "explanation": "The possessive pronoun “its” is needed; “it’s” means “it is.”"},
     {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "cards; which an economist named Emanuel Herrmann had proposed", "cards, that an economist named Emanuel Herrmann had proposed", "cards, which an economist named Emanuel Herrmann had proposed"],
+     "choices": ["NO CHANGE", "cards; which an economist named Emanuel Herrmann had proposed them", "cards, that an economist named Emanuel Herrmann had proposed", "cards, which an economist named Emanuel Herrmann had proposed"],
      "answer": 3, "category": "CSE",
-     "explanation": "A comma followed by “which” correctly attaches the nonessential clause and avoids the comma splice."},
+     "explanation": "A comma followed by “which” correctly attaches the nonessential clause and avoids both the comma splice and the extra pronoun “them.”"},
     {"stem": "Which choice is least redundant in context?",
      "choices": ["NO CHANGE", "low price", "cheap, low-cost price", "price, which was low and inexpensive,"],
      "answer": 1, "category": "KLA",

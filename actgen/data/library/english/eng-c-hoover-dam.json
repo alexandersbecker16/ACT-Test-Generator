@@ -1,0 +1,38 @@
+{
+  "id": "eng-c-hoover-dam",
+  "title": "Cooling a Mountain of Concrete",
+  "genre": "history",
+  "length": "short",
+  "paragraphs": [
+    "Before a single bucket of concrete could be poured in Black Canyon, the Colorado River had to be moved out of the way. In 1931, crews ⟦U 1|begun boring⟧ four enormous tunnels through the canyon walls, two on the Nevada side and two on the Arizona side, and late the following year the river was turned into them. ⟦PT A⟧ The men who did this dangerous work, many of whom had lost ⟦U 2|their⟧ jobs in the early years of the Great Depression, eventually found housing in Boulder City, a town built for the project.",
+    "The concrete itself posed a subtler problem. As concrete hardens, it gives off heat ⟦U 3|—the same warmth a person can feel by resting a hand on a freshly poured sidewalk—⟧ and a structure this massive, poured as one solid block, would have needed more than a century to cool. ⟦PT B⟧ Engineers instead built the dam as a series of interlocking columns and threaded them with steel pipes that ⟦U 4|dealt with⟧ chilled water through the setting concrete. ⟦PT C⟧",
+    "The dam was finished in 1936, more than two years ahead of schedule. ⟦PT D⟧ Behind it, the rising water slowly filled the canyon and formed Lake Mead, a reservoir that still supplies water to farms and cities across the Southwest."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "begun to bore", "began boring", "beginning boring"],
+     "answer": 2, "category": "CSE",
+     "explanation": "The simple past began is the correct form; begun requires a helping verb such as had."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "his or her", "its", "they’re"],
+     "answer": 0, "category": "CSE",
+     "explanation": "The plural pronoun their agrees with its antecedent, the men, and is the correct possessive form."},
+    {"stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+     "choices": ["an explanation of why the dam was built from interlocking columns.",
+                 "a familiar example that helps readers picture the heat that hardening concrete produces.",
+                 "evidence that the dam’s concrete was poured too quickly.",
+                 "a comparison between the dam and other structures built during the Depression."],
+     "answer": 1, "category": "POW",
+     "explanation": "The aside about a fresh sidewalk gives an everyday illustration of the heat concrete releases as it sets."},
+    {"stem": "Which choice is clearest and most precise in context?",
+     "choices": ["NO CHANGE", "had to do with", "featured", "carried"],
+     "answer": 3, "category": "KLA",
+     "explanation": "Carried precisely states what the pipes did with the chilled water."},
+    {"stem": "The writer wants to add the following sentence to the essay:",
+     "quote": "With the water rerouted, workers raised temporary barriers called cofferdams to keep the river from flowing back into the construction site.",
+     "stem_after": "The sentence would most logically be placed at:",
+     "choices": ["Point A in Paragraph 1.", "Point B in Paragraph 2.", "Point C in Paragraph 2.", "Point D in Paragraph 3."],
+     "answer": 0, "category": "POW",
+     "explanation": "The sentence describes the step that followed turning the river into the tunnels, which is described just before Point A."}
+  ]
+}

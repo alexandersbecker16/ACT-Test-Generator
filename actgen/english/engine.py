@@ -466,19 +466,21 @@ PLAN = [("profile", 10, False), ("institution", 5, True), ("narrative", 10, Fals
         ("argument", 10, False), ("nature", 5, True), ("craft", 10, False)]
 
 
-def build_section(rng, source: str = "library", track: bool = False) -> Section:
+def build_section(rng, source: str = "library", track: bool = False, avoid_topics=()) -> Section:
     """English section from the hand-written library (default) or the rule-based composer.
 
     Falls back to the composer when the library cannot fill a whole test."""
     if source in ("library", "auto"):
         from . import library
-        chosen = library.choose_set(rng, track)
+        chosen = library.choose_set(rng, track, avoid_topics)
         if chosen:
             passages, number = [], 1
             for item in chosen:
                 p = library.to_passage(item, number)
                 number += len(p.questions)
                 passages.append(p)
+            for p, item in zip(passages, chosen):
+                p.meta["topic"] = item.get("topic")
             for k, p in enumerate(passages):
                 p.label = f"PASSAGE {'I II III IV V VI'.split()[k]}"
             sec = Section(name="english", title="English", minutes=35, directions=DIRECTIONS, passages=passages)
