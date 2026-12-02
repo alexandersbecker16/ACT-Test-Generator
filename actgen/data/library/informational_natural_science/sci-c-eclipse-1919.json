@@ -1,0 +1,102 @@
+{
+  "id": "sci-c-eclipse-1919",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "topic": "1919 eclipse test of relativity",
+  "intro": "This passage was written for this practice test. It describes the British eclipse expeditions of 1919 that tested Einstein’s general theory of relativity.",
+  "paragraphs": [
+    "On the morning of May 29, 1919, the astronomer Arthur Eddington stood beside a telescope on the island of Príncipe, off the western coast of Africa, and watched rain clouds roll across the sky. A total eclipse of the sun was due early that afternoon, and he had traveled thousands of miles to photograph it. If the clouds did not part during the few minutes of totality, months of preparation would be lost. Eddington later recalled that he was so busy changing plates during the eclipse that he scarcely had time to glance at the darkened sun itself.",
+    "The goal of the expedition was to test a prediction made by Albert Einstein, whose general theory of relativity, completed in 1915, described gravity not as a force but as a curvature of space and time. According to the theory, a ray of starlight passing close to the sun should be bent slightly by the sun’s gravity. Isaac Newton’s physics could also be stretched to predict some bending, but Einstein’s theory called for an amount roughly twice as large. For a star seen at the very edge of the sun, that amount was only about 1.75 seconds of arc, a tiny fraction of the apparent width of the full moon.",
+    "Measuring the effect required seeing stars close to the edge of the sun, which is possible only when the moon blocks the sun’s glare during a total eclipse. The eclipse of 1919 was unusually favorable, because the sun would lie in front of the Hyades, a cluster of bright stars. Comparing eclipse photographs with photographs of the same stars taken at night months earlier would reveal whether their apparent positions had shifted.",
+    "The Astronomer Royal, Frank Dyson, organized two expeditions so that bad weather at one site would not doom the entire effort. Eddington and Edwin Cottingham sailed to Príncipe, while Andrew Crommelin and Charles Davidson traveled to Sobral, a town in northeastern Brazil. The organizers were acutely aware that Britain had only recently emerged from a long war with Germany, Einstein’s adopted home, and that the test carried symbolic weight.",
+    "On Príncipe the clouds thinned just in time, but they never cleared completely, and only a few of Eddington’s photographic plates showed enough stars to measure. In Sobral the sky was clear, yet a new difficulty appeared. The sun’s heat apparently distorted the mirror feeding the expedition’s main telescope, blurring its images, while a smaller backup telescope produced sharper photographs whose measurements agreed well with Einstein.",
+    "On November 6, 1919, Dyson and Eddington presented the combined results at a joint meeting of the Royal Society and the Royal Astronomical Society in London. They announced that the bending of starlight matched Einstein’s figure rather than Newton’s, and the next day newspapers proclaimed a revolution in science. Einstein, previously known mainly to physicists, became one of the most famous people in the world almost overnight.",
+    "The verdict did not settle every question about the expeditions themselves. Critics later charged that Eddington, already a committed supporter of relativity, had placed too little weight on the blurred Sobral plates, which by themselves seemed to favor the smaller Newtonian value. Some historians portrayed the episode as a case of an eager scientist finding what he hoped to find.",
+    "Others have defended the astronomers, arguing that the distortion of the main Sobral telescope was a legitimate reason to trust its plates less. In 1979 researchers remeasured the Sobral plates with modern equipment and obtained results consistent with Einstein’s prediction. Later eclipse expeditions and, eventually, precise radio measurements of distant quasars confirmed the bending of light with far greater accuracy than any photographic plate allowed. Eddington’s handful of cloudy images thus turned out to be the opening chapter of a much longer story, one whose conclusions have only grown firmer with time."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how do the 1979 remeasurements of the Sobral plates relate to the critics’ claim that the Sobral plates favored the Newtonian value?",
+      "choices": [
+        "The remeasurements confirm the claim.",
+        "The remeasurements suggest the claim is accurate.",
+        "The remeasurements support the claim in some ways but not others.",
+        "The remeasurements do not support the claim."
+      ],
+      "fixed": true,
+      "answer": 3
+    },
+    {
+      "stem": "Which of the following statements best summarizes the method for measuring the bending of starlight as it is presented in the third paragraph?",
+      "choices": [
+        "Eclipse photos of stars were compared with earlier night photos.",
+        "Stars were photographed through the sun during daylight.",
+        "Radio signals from quasars were timed near the sun.",
+        "The moon’s position was tracked across several eclipses."
+      ]
+    },
+    {
+      "stem": "The main purpose of the fourth paragraph is to:",
+      "choices": [
+        "explain how and why two expeditions were organized.",
+        "describe the weather on the day of the eclipse.",
+        "explain Einstein’s view of gravity as curvature.",
+        "describe the public reaction to the results."
+      ]
+    },
+    {
+      "stem": "According to the passage, the eclipse of 1919 was unusually favorable because the sun would be:",
+      "choices": [
+        "in front of a cluster of bright stars.",
+        "directly above the island of Príncipe.",
+        "hidden for an unusually long time.",
+        "visible from both Britain and Germany."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 4 that Britain had recently emerged from a long war with Germany mainly serves to:",
+      "choices": [
+        "explain why the test carried symbolic weight.",
+        "explain why Einstein did not join the expeditions.",
+        "show why the expeditions traveled so far away.",
+        "argue that the results were biased against Einstein."
+      ]
+    },
+    {
+      "stem": "According to the passage, Einstein’s theory predicted that the bending of starlight would be:",
+      "choices": [
+        "roughly twice the amount allowed by Newton’s physics.",
+        "exactly the amount allowed by Newton’s physics.",
+        "too small to measure during an eclipse.",
+        "roughly half the amount allowed by Newton’s physics."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that Eddington was already a committed supporter of relativity provides support for the claim that:",
+      "choices": [
+        "critics doubted that he weighed the evidence fairly.",
+        "the Príncipe sky cleared completely during totality.",
+        "Newton’s physics predicted no bending of light.",
+        "the backup telescope in Sobral produced blurred images."
+      ]
+    },
+    {
+      "stem": "According to the passage, the main telescope at Sobral produced blurred images because:",
+      "choices": [
+        "the sun’s heat apparently distorted its mirror.",
+        "rain clouds covered the sky during totality.",
+        "the moon failed to block the sun’s glare.",
+        "its plates were damaged on the voyage home."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “the opening chapter of a much longer story” (paragraph 8) is most likely meant to be read:",
+      "choices": [
+        "figuratively; the 1919 test began a long series of confirmations.",
+        "figuratively; it implies the 1919 results were later disproved.",
+        "literally; it refers to the first chapter of Eddington’s book.",
+        "literally; it describes a newspaper serial about the eclipse."
+      ]
+    }
+  ]
+}

@@ -26,7 +26,7 @@ import urllib.request
 from .library import KINDS, LABELS, validate
 
 DEFAULT_URL = "http://localhost:11434"
-DEFAULT_MODEL = "qwen2.5:7b"
+from ..ai_setup import DEFAULT_MODEL  # noqa: E402  (one place to change the model)
 
 STEMS = [
     ["The point of view from which the passage is told is best described as that of a:",

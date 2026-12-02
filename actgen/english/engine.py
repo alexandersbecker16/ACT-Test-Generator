@@ -466,13 +466,46 @@ PLAN = [("profile", 10, False), ("institution", 5, True), ("narrative", 10, Fals
         ("argument", 10, False), ("nature", 5, True), ("craft", 10, False)]
 
 
-def build_section(rng, source: str = "library", track: bool = False, avoid_topics=()) -> Section:
-    """English section from the hand-written library (default) or the rule-based composer.
+SLOT_MIX = [("long", (4, 2, 4)), ("short", (2, 1, 2)), ("long", (3, 2, 5)), ("long", (4, 2, 4)),
+            ("short", (2, 1, 2)), ("long", (4, 2, 4))]
 
-    Falls back to the composer when the library cannot fill a whole test."""
-    if source in ("library", "auto"):
+
+def build_section(rng, source: str = "library", track: bool = False, avoid_topics=(), model=None, url=None,
+                  log=print) -> Section:
+    """English section.
+
+    source: ``library`` (hand-written passages), ``ai`` (written by the local
+    open-weight model, falling back to the library for any passage it cannot
+    finish), ``mixed`` (library until it is used up, then the model) or
+    ``procedural`` (the rule-based composer)."""
+    if source in ("library", "auto", "ai", "mixed", "local"):
         from . import library
-        chosen = library.choose_set(rng, track, avoid_topics)
+        use_ai = source in ("ai", "local") or (source == "mixed" and track and library.remaining() < 6)
+        chosen = library.choose_set(rng, track and not use_ai, avoid_topics)
+        if use_ai:
+            from . import ai
+            from ..reading import local_model
+            u, m = url or local_model.DEFAULT_URL, model or local_model.DEFAULT_MODEL
+            call = lambda msgs, as_json: local_model._call(u, m, msgs, 1800, as_json)
+            if local_model.available(u):
+                written = []
+                for k, (length, mix) in enumerate(SLOT_MIX):
+                    log(f"English passage {k + 1} of 6 (AI)...")
+                    item = None
+                    for _ in range(2):
+                        try:
+                            item = ai.write_passage(length, mix, rng, call, log=log)
+                        except (OSError, ValueError, KeyError) as e:
+                            log(f"  model error: {e}")
+                        if item:
+                            break
+                    if not item and chosen:
+                        log("  using a library passage for this slot instead")
+                        item = chosen[k]
+                    written.append(item)
+                chosen = written if all(written) else chosen
+            else:
+                log("local model not reachable; using library passages")
         if chosen:
             passages, number = [], 1
             for item in chosen:

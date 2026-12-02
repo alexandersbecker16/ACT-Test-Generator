@@ -10,6 +10,7 @@ import argparse
 import json
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 from .generator import generate
@@ -23,16 +24,29 @@ def main(argv=None) -> None:
     ap.add_argument("--formats", default="html,md,json", help="comma-separated: html, md, json")
     ap.add_argument("--pdf", action="store_true", help="also write PDFs with wkhtmltopdf")
     ap.add_argument("--sections", default="english,math,reading,science")
-    ap.add_argument("--reading-source", default="auto", choices=["auto", "library", "local", "procedural"],
-                    help="where Reading passages come from: auto (unused hand-written passages, then a local model "
-                         "if running, then rule-based), library, local (Ollama on this computer), or procedural")
-    ap.add_argument("--model", default=None, help="local model name for --reading-source local/auto (default llama3.1:8b)")
+    ap.add_argument("--passages", choices=["library", "ai", "mixed", "rules"], default=None,
+                    help="where English and Reading passages come from: library (hand-written by Claude, instant), "
+                         "ai (written by the open-weight model on this computer), mixed (library until used up, then "
+                         "ai), rules (rule-based composer). Asked interactively if omitted in a terminal.")
+    ap.add_argument("--reading-source", default=None, choices=["auto", "library", "local", "procedural"],
+                    help=argparse.SUPPRESS)
+    ap.add_argument("--setup-ai", action="store_true",
+                    help="download and start the open-weight model (stored in ./models, not in git)")
+    ap.add_argument("--ai-status", action="store_true", help="show whether the open-weight model is ready")
+    ap.add_argument("--model", default=None, help="open-weight model to use with --passages ai/mixed (default qwen2.5:7b)")
     ap.add_argument("--ollama-url", default=None, help="Ollama server URL (default http://localhost:11434)")
     ap.add_argument("--library-status", action="store_true", help="show how many unused library passages remain")
     ap.add_argument("--reset-library", action="store_true", help="forget which library passages have been used")
     ap.add_argument("--compare", action="store_true", help="print a style/difficulty comparison with the reference form")
     ap.add_argument("--runs", type=int, default=10, help="number of forms to average when comparing")
     args = ap.parse_args(argv)
+
+    from . import ai_setup
+    if args.setup_ai or args.ai_status:
+        if args.setup_ai:
+            ai_setup.ensure(args.model or ai_setup.DEFAULT_MODEL, args.ollama_url or ai_setup.DEFAULT_URL)
+        print(ai_setup.status(args.model or ai_setup.DEFAULT_MODEL, args.ollama_url or ai_setup.DEFAULT_URL))
+        return
 
     if args.library_status or args.reset_library:
         from .reading import library
@@ -50,7 +64,22 @@ def main(argv=None) -> None:
         compare.main(runs=args.runs, seed=args.seed or 1)
         return
 
-    test = generate(args.seed, tuple(args.sections.split(",")), reading_source=args.reading_source,
+    passages = args.passages
+    if passages is None and args.reading_source is None and sys.stdin.isatty() and sys.stdout.isatty():
+        print("Where should the English and Reading passages come from?\n"
+              "  1) library - written by Claude, checked against the official form (instant)  [default]\n"
+              "  2) ai      - written by the open-weight model on this computer (several minutes per passage)\n"
+              "  3) mixed   - library passages you have not seen yet, then ai once they run out")
+        choice = input("Choose 1, 2 or 3: ").strip()
+        passages = {"2": "ai", "3": "mixed"}.get(choice, "library")
+    source = args.reading_source or {"library": "library", "ai": "local", "mixed": "auto", "rules": "procedural",
+                                     None: "library"}[passages]
+    if source in ("local", "auto"):
+        model, url = args.model or ai_setup.DEFAULT_MODEL, args.ollama_url or ai_setup.DEFAULT_URL
+        if not ai_setup.ensure(model, url):
+            print("The open-weight model is not available; using library passages instead.")
+            source = "library"
+    test = generate(args.seed, tuple(args.sections.split(",")), reading_source=source,
                     model=args.model, url=args.ollama_url)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)

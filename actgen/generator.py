@@ -13,13 +13,20 @@ from .science import engine as science
 def generate(seed: int | None = None, sections=("english", "math", "reading", "science"),
              reading_source: str = "library", model: str | None = None, url: str | None = None,
              track: bool | None = None, log=print) -> Test:
-    """Build a test.  Without a seed, library passages already seen are avoided (tracked in ~/.actgen)."""
+    """Build a test.
+
+    reading_source chooses where English and Reading passages come from:
+    ``library`` (hand-written), ``local`` (the open-weight model on this
+    computer), ``auto`` (library until used up, then the model) or
+    ``procedural`` (rule-based).  Without a seed, library passages already
+    seen are avoided (tracked in ~/.actgen)."""
     if track is None:
         track = seed is None
     seed = random.randrange(1, 10**9) if seed is None else seed
     from functools import partial
-    builders = {"english": partial(english.build_section, source="procedural" if reading_source == "procedural"
-                                   else "library", track=track), "math": math_.build_section,
+    eng_source = {"procedural": "procedural", "local": "ai", "auto": "mixed"}.get(reading_source, reading_source)
+    builders = {"english": partial(english.build_section, source=eng_source, track=track, model=model, url=url,
+                                   log=log), "math": math_.build_section,
                 "reading": partial(reading.build_section, source=reading_source, track=track, model=model, url=url,
                                    log=log),
                 "science": science.build_section}

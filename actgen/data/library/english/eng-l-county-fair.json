@@ -1,0 +1,137 @@
+{
+  "id": "eng-l-county-fair",
+  "title": "Two Sheep on the Town Square",
+  "genre": "history",
+  "topic": "county fairs",
+  "length": "long",
+  "paragraphs": [
+    "In the autumn of 1807, ⟦U 1|Elkanah Watson a retired merchant⟧ who had taken up farming near Pittsfield, Massachusetts, led two Merino sheep onto the town square and invited his neighbors to look. The animals, prized for their unusually fine wool, ⟦U 2|were originally a Spanish breed⟧, and Watson drew a lesson from the gathering: farmers learned far more from seeing excellent livestock than from reading descriptions of it.",
+    "Within a few years, Watson ⟦U 3|had helped organize the Berkshire Agricultural Society, an association he had a hand in founding,⟧ and its annual cattle show offered cash prizes for the finest animals and crops. ⟦PT A⟧ Watson understood that a contest ⟦U 4|will have turned⟧ a dry lesson in agriculture into a public spectacle. He added a festive procession and prizes for household manufactures such as homemade cloth, and agricultural societies in other counties, seeing the crowds such events attracted, soon copied the formula.",
+    "⟦U 5|However⟧, the fairs grew into something larger than contests. ⟦PT B⟧ By the late nineteenth century, many featured horse races, brass bands, and exhibits of new farm machinery, and every county that held one tried to make ⟦U 6|their⟧ fair the most memorable in the region. After the 1893 World’s Columbian Exposition in Chicago, whose amusement strip was called the Midway Plaisance, organizers began using the word “midway” for their own rows of rides and games. ⟦PT C⟧",
+    "The modern fair still honors its ⟦U 8|origins, children⟧ raised in 4-H clubs lead calves they have fed since spring into the show ring, quilters hang their work beside jars of peach preserves, and ⟦U 9|judges sample pies with the seriousness of scientists⟧. ⟦PT D⟧ Beneath the noise of the midway, the gathering still rests on the idea Watson demonstrated with his sheep. ⟦U 10|Admission prices at many fairs have risen in recent years.⟧"
+  ],
+  "questions": [
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "Elkanah Watson, a retired merchant",
+        "Elkanah Watson; a retired merchant",
+        "Elkanah Watson: a retired merchant"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The nonessential appositive describing Watson must be set off by a comma before it as well as after it."
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best leads into the lesson Watson drew from the gathering?",
+      "choices": [
+        "NO CHANGE",
+        "attracted a crowd of curious farmers",
+        "had thick, heavy fleeces",
+        "needed food and water"
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "Mentioning the curious crowd of farmers sets up Watson’s lesson about how farmers learn by seeing."
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "had helped to organize and found the Berkshire Agricultural Society,",
+        "had helped organize and establish the founding of the Berkshire Agricultural Society,",
+        "had helped organize the Berkshire Agricultural Society,"
+      ],
+      "answer": 3,
+      "category": "KLA",
+      "explanation": "Saying Watson helped organize the society already conveys his role, so the added clause about founding it is repetitive."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "turning",
+        "could turn",
+        "have turned"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "After the past-tense “understood,” the clause needs a finite verb consistent with that tense, “could turn.”"
+    },
+    {
+      "stem": "Which choice provides the most logical transition at this point in the essay?",
+      "choices": [
+        "NO CHANGE",
+        "In contrast",
+        "For example",
+        "Over the following decades"
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The paragraph describes how fairs changed over time, so a transition indicating the passage of time is most logical."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "its",
+        "it’s",
+        "they’re"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The pronoun refers to the singular “every county,” so the singular possessive “its” is required."
+    },
+    {
+      "stem": "The writer wants to add the following sentence to the essay:",
+      "quote": "The same exposition introduced the Ferris wheel, which soon became a fixture of fairgrounds across the country.",
+      "stem_after": "The sentence would most logically be placed at:",
+      "choices": [
+        "Point A in Paragraph 2.",
+        "Point B in Paragraph 3.",
+        "Point C in Paragraph 3.",
+        "Point D in Paragraph 4."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The sentence refers to “the same exposition,” so it belongs right after the sentence about the 1893 World’s Columbian Exposition."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "origins; and children",
+        "origins: children",
+        "origins children"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "A colon correctly introduces the list of examples that illustrate how the fair honors its origins."
+    },
+    {
+      "stem": "Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?",
+      "choices": [
+        "NO CHANGE",
+        "pies that are tasted by judges",
+        "the tasting of pies by judges",
+        "there are judges who are tasting pies"
+      ],
+      "answer": 0,
+      "category": "KLA",
+      "explanation": "Like the earlier clauses, “judges sample pies” places a group of people as the subject of an active verb."
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best concludes the essay by connecting the modern fair to its origins?",
+      "choices": [
+        "NO CHANGE",
+        "Many fairs also host concerts by well-known performers.",
+        "Two centuries after Watson’s sheep stood on a town square, the fair remains a place where neighbors gather to admire one another’s best work.",
+        "Some counties hold their fairs in August rather than September."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "This choice links the present-day fair back to Watson’s first display and its purpose."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "eng-l-year-round-school",
+  "title": "Rethinking the Long Summer",
+  "genre": "argument",
+  "topic": "year-round schooling",
+  "length": "long",
+  "paragraphs": [
+    "Every September, teachers across the country devote the opening weeks of school to review ⟦U 1|work, their students⟧ have forgotten a considerable portion of what they had mastered by June. ⟦PT A⟧ The cause is hardly mysterious. A break of ten or eleven weeks is a long time to go without reading closely or solving equations, and the skills that deteriorate most quickly are precisely those that depend on steady practice. ⟦U 2|For instance⟧, districts should adopt a balanced calendar, one that preserves the same number of school days but distributes ⟦U 3|it⟧ more evenly across the year.",
+    "A balanced calendar does not eliminate vacations; it ⟦U 4|redistributes and rearranges them differently⟧. In a common version, students attend classes for about nine weeks and then take a break of roughly three, a rhythm that repeats throughout the year. ⟦PT B⟧ ⟦U 5|Because these breaks are shorter, students⟧ return to the classroom before their skills have had time to fade. ⟦BOX 6⟧",
+    "The intervals, often called intersessions, also create an opportunity. Students who fall behind in October can attend brief catch-up sessions during the following break instead of waiting until summer school, by which point months of confusion ⟦U 7|has⟧ accumulated. ⟦PT C⟧ Teachers, too, benefit from ⟦U 8|the situation⟧, which allow them to recover from the intensity of the classroom before exhaustion sets in.",
+    "Critics worry that a new calendar would complicate child care and summer employment for teenagers, and those concerns deserve serious attention. ⟦PT D⟧ Still, a schedule inherited from another era should not be treated as sacred. Schools have revised their curricula, their textbooks, and their technology many times over; the calendar deserves the same scrutiny. The real question is whether the school year ought to be organized around tradition or ⟦U 9|whether it should be how students learn⟧."
+  ],
+  "questions": [
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "work: their students",
+        "work their students",
+        "work, and, their students"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "A colon correctly joins the two independent clauses, with the second explaining why the review is necessary; a comma alone creates a comma splice."
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "Nevertheless",
+        "For this reason",
+        "In contrast"
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The recommendation follows from the problem just described, so a cause-and-effect transition is needed."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "they",
+        "its",
+        "them"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The pronoun is the object of “distributes” and refers to the plural “days,” so “them” is required."
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "redistributes them by rearranging them differently",
+        "redistributes them",
+        "redistributes, rearranging, them"
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "“Redistributes” already means arranging differently, so the additional words are repetitive."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "Shorter, students",
+        "Being shorter, students",
+        "Shorter than before, the students"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "The original clause clearly states that the breaks are shorter; the other choices create modifiers that wrongly describe the students."
+    },
+    {
+      "stem": "At this point, the writer is considering adding the following accurate sentence:",
+      "quote": "Many families also enjoy traveling during the quieter weeks of autumn and spring, when popular destinations are less crowded.",
+      "stem_after": "Should the writer make this addition here?",
+      "choices": [
+        "Yes, because it provides additional evidence that shorter breaks help students retain skills.",
+        "Yes, because it introduces the topic of the next paragraph.",
+        "No, because it contradicts the claim that a balanced calendar preserves vacations.",
+        "No, because it shifts the paragraph’s focus from student learning to family travel."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The paragraph concerns how shorter breaks affect learning, so a sentence about family travel would be a digression."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "is",
+        "was",
+        "have"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The plural subject “months” requires the plural verb “have.”"
+    },
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "regular pauses",
+        "things that happen",
+        "this kind of stuff"
+      ],
+      "answer": 1,
+      "category": "KLA",
+      "explanation": "“Regular pauses” clearly identifies what benefits teachers and agrees with the plural verb “allow.”"
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "around how students learn",
+        "to how students learn",
+        "students learning"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "“Around how students learn” parallels “around tradition” in the paired construction."
+    },
+    {
+      "stem": "The writer wants to add the following sentence to the essay:",
+      "quote": "Educators have a name for this pattern: the “summer slide.”",
+      "stem_after": "The sentence would most logically be placed at:",
+      "choices": [
+        "Point A in Paragraph 1.",
+        "Point B in Paragraph 2.",
+        "Point C in Paragraph 3.",
+        "Point D in Paragraph 4."
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "The sentence names the pattern of forgetting described in the essay’s first sentence, so it belongs immediately after it."
+    }
+  ]
+}

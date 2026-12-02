@@ -1,0 +1,101 @@
+{
+  "id": "pair-c-museum-free-days",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "topic": "museum free days",
+  "intro": "Passage A is adapted from an article about admission policies at public museums. Passage B is adapted from an essay by a former museum educator. Both passages were written for this practice test.",
+  "paragraphs": [
+    "Few questions in the museum world have been argued as persistently as whether visitors should pay to enter. The case for charging is straightforward: museums are expensive to operate, and admission fees provide revenue that does not depend on the shifting priorities of governments or donors. The case against charging is equally simple, if harder to measure. A museum that holds a nation’s or a city’s cultural inheritance, its defenders argue, should not place that inheritance behind a turnstile that some residents cannot afford to pass, particularly when public money helped to build and maintain it.",
+    "Different institutions have settled the question in different ways. The museums of the Smithsonian Institution in Washington, D.C., which are supported largely by federal appropriations, have never charged general admission. In New York, the Metropolitan Museum of Art operated for decades under a policy that allowed visitors to pay whatever they wished, a practice tied to the museum’s long relationship with the city, which owns its building. In 2018 the museum revised that policy, requiring most visitors from outside New York State to pay a fixed admission price while keeping the pay-what-you-wish option for state residents and students from neighboring states.",
+    "Britain offers the most closely watched experiment. In 2001 the government restored free entry to the permanent collections of the national museums that had begun charging during the previous decades, including the Natural History Museum and the Victoria and Albert Museum in London. Attendance at the formerly charging institutions rose sharply in the years that followed, and the policy has remained popular with the public, though museum directors have frequently warned that government funding has not kept pace with the costs of maintaining buildings and collections.",
+    "Many American museums that do charge admission have adopted an intermediate solution, setting aside particular days or evenings when entry is free, often with the support of corporate sponsors whose names appear on the promotional banners. Such programs are easy to announce and inexpensive to run, but researchers who study museum audiences have raised a pointed question about them. Surveys at a number of institutions have found that free days tend to attract many people who already visit museums regularly, and fewer of the low-income or first-time visitors the programs are intended to reach. Price, these researchers argue, is only one of several barriers, alongside transportation, unfamiliarity, and the sense that a grand building was not designed for people like oneself.",
+    "For six years I led school tours at a city art museum that held a free day on the first Thursday of every month, and I came to dislike that day more than any other on the calendar. I do not say this lightly. I believe as firmly as anyone that a museum’s collection belongs to the public, and I have never met a colleague who wanted to keep poor families out. But I watched the free Thursdays closely, and what I saw did not match the promises printed on our banners.",
+    "The galleries on those afternoons were crowded, certainly, but they were crowded with the same faces I saw at our members’ evenings: retired professors, art students with sketchbooks, couples from the neighborhoods closest to the museum who simply preferred not to pay. The families from the east side of the city, whose children I met every week on school tours, almost never appeared. When I asked a few parents why, money was rarely the first reason they gave. The bus ride took more than an hour each way, and Thursday afternoons were working afternoons. One mother told me, without any bitterness, that she had assumed the free day was for “museum people.”",
+    "I have come to believe that a free day can become a way for an institution to feel generous without changing very much. The visitors who were missing needed something the banner could not provide: a reason to come, a way to get there, and a person at the door who expected them. The most effective thing our museum ever did was not to waive a fee but to send a bus, twice a month, to a community center on the east side, with an educator on board who learned the riders’ names.",
+    "That program cost far more than a free Thursday, and it reached only a few hundred people a year, which made it an easy target whenever the budget committee met. Yet many of those people came back on their own, which is more than I can say for anything our banners ever accomplished."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, the Metropolitan Museum of Art changed its admission policy in 2018 by:",
+      "choices": [
+        "requiring most out-of-state visitors to pay a fixed price.",
+        "ending free entry for New York State residents.",
+        "giving up its long relationship with the city.",
+        "charging admission only on corporate-sponsored evenings."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *pointed* most nearly means:",
+      "choices": [
+        "sharply direct.",
+        "tapering to a tip.",
+        "aimed at a target.",
+        "marked with dots."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures the research findings about museum free days?",
+      "choices": [
+        "They mostly draw people who already visit museums.",
+        "They have doubled attendance at most American museums.",
+        "They cost sponsors more than they earn in publicity.",
+        "They attract mainly low-income and first-time visitors."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as a reason families from the east side did not attend?",
+      "choices": [
+        "The long bus ride and working afternoons",
+        "The museum’s rules against bringing children",
+        "The cost of membership for a family",
+        "The crowding caused by art students"
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the second paragraph of Passage B is that the free days:",
+      "choices": [
+        "failed to draw the visitors they were meant for.",
+        "brought too many schoolchildren into the galleries.",
+        "were popular with families from the east side.",
+        "earned the museum new members each month."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the author values the bus program because it:",
+      "choices": [
+        "led some new visitors to return independently.",
+        "was cheaper to operate than a free day.",
+        "reached thousands of residents every year.",
+        "replaced the museum’s school tours entirely."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "one educator’s firsthand observations of a free day.",
+        "national policies on museum admission in Britain.",
+        "the funding of the Smithsonian Institution.",
+        "the financial argument for charging admission."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A museum bus sent to a community center",
+        "Free admission sponsored by banners and promotions",
+        "Transportation as a barrier to attending",
+        "Visitors who feel a museum is not for them"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "removing a fee alone may not bring new visitors.",
+        "museums should never charge for admission.",
+        "free days should be ended at all museums.",
+        "Britain’s policy has failed to raise attendance."
+      ]
+    }
+  ]
+}

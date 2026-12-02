@@ -1,0 +1,138 @@
+{
+  "id": "eng-l-bookmobile",
+  "title": "The Library That Went to the Reader",
+  "genre": "history",
+  "topic": "bookmobiles",
+  "length": "long",
+  "paragraphs": [
+    "At the beginning of the twentieth century, a farm family in western Maryland might live ten or fifteen miles from the nearest library, a distance that ⟦U 1|were⟧ nearly impossible to cover during a working day. Mary Lemist Titcomb, the librarian of the Washington County Free Library in Hagerstown, found this situation ⟦U 2|not good⟧. She believed that a public library owed its services to every resident of the county, not merely to those who lived within walking distance of its doors.",
+    "Titcomb’s first solution was to place small collections of books in general stores and post offices scattered across the county. ⟦U 3|Therefore⟧, these deposit stations reached only the people who happened to stop in. In 1905 she tried something bolder: a horse-drawn wagon fitted with shelves on ⟦U 4|its⟧ sides, which carried books directly to farmhouses. The wagon was driven by Joshua Thomas, ⟦U 5|the library’s janitor,⟧ who guided it along routes that reached isolated families.",
+    "Rural readers welcomed the arrangement. ⟦U 6|Stacked with novels, histories, and picture books, children could browse⟧ in their own front yards, and adults who rarely ⟦U 7|ventured into town and seldom made the trip⟧ could choose books for themselves rather than settle for whatever reached the general store. The experiment was not without hazards. In 1910 a train struck the wagon at a railroad crossing ⟦U 8|and destroyed it, the library⟧ replaced it with a motor truck a short time later.",
+    "Titcomb’s idea soon spread far beyond Washington County. ⟦BOX 9⟧ Today’s bookmobiles visit apartment complexes, nursing homes, and schools, and many carry laptops and wireless internet connections along with their books. Each one still rests on Titcomb’s conviction that if readers cannot come to the library, the library must find a way to go to them."
+  ],
+  "questions": [
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "was",
+        "have been",
+        "are"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The relative pronoun “that” refers to the singular “distance,” and the essay is in the past tense, so “was” is required."
+    },
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "kind of a problem",
+        "intolerable",
+        "a thing she noticed"
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "“Intolerable” precisely conveys how strongly Titcomb objected to the situation, which explains her actions."
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "For instance",
+        "Likewise",
+        "However"
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The sentence points out a limitation of the solution just described, so a contrasting transition is needed."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "it’s",
+        "its’",
+        "their"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "The singular possessive pronoun “its” correctly refers to the wagon; “it’s” means “it is.”"
+    },
+    {
+      "stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+      "choices": [
+        "an explanation of why Titcomb chose a wagon instead of a motor truck.",
+        "a suggestion that Thomas disliked driving the wagon.",
+        "a detail identifying Thomas’s ordinary role at the library.",
+        "evidence that the deposit stations had failed."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The phrase tells readers who Thomas was by naming his regular job at the library."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "Children could browse shelves stacked with novels, histories, and picture books",
+        "Stacked with novels, histories, and picture books, browsing was done by children",
+        "Children, stacked with novels, histories, and picture books, could browse"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "This choice removes the dangling modifier, making clear that the shelves, not the children, were stacked with books."
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "ventured into town, making the trip infrequently,",
+        "ventured into town on rare occasions",
+        "ventured into town"
+      ],
+      "answer": 3,
+      "category": "KLA",
+      "explanation": "“Rarely” already expresses how seldom the adults traveled, so any additional phrase repeats the idea."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "and destroyed it the library",
+        "and destroyed it; the library",
+        "and destroyed it, and, the library"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "A semicolon correctly joins the two independent clauses and corrects the comma splice."
+    },
+    {
+      "stem": "At this point, the writer is considering adding the following accurate sentence:",
+      "quote": "Within a few decades, library systems across the United States were operating bookmobiles of their own.",
+      "stem_after": "Should the writer make this addition here?",
+      "choices": [
+        "Yes, because it supports the claim that Titcomb’s idea spread beyond Washington County.",
+        "Yes, because it explains why the first wagon was replaced by a truck.",
+        "No, because it repeats information already given in the previous paragraph.",
+        "No, because it shifts the focus from Titcomb to modern technology."
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "The sentence offers concrete evidence for the paragraph’s opening claim that the idea spread widely."
+    },
+    {
+      "stem": "Suppose the writer’s primary purpose had been to describe the origins of a library service that brings books to readers. Would this essay accomplish that purpose?",
+      "whole": true,
+      "choices": [
+        "Yes, because it argues that bookmobiles are more efficient than library buildings.",
+        "Yes, because it traces the bookmobile from Titcomb’s horse-drawn wagon to the vehicles in use today.",
+        "No, because it focuses mainly on the history of rural post offices.",
+        "No, because it describes only the accident that destroyed the first wagon."
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "The essay explains how Titcomb’s wagon began the bookmobile tradition and how that service continues."
+    }
+  ]
+}

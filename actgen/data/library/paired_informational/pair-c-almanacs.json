@@ -1,0 +1,101 @@
+{
+  "id": "pair-c-almanacs",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "topic": "almanacs",
+  "intro": "Passage A is adapted from an article about the history of American almanacs. Passage B is adapted from an essay by a man recalling his grandmother’s kitchen. Both passages were written for this practice test.",
+  "paragraphs": [
+    "For much of American history, the almanac was among the few printed objects that nearly every household owned, often kept beside the Bible and consulted far more frequently. A typical almanac was a slim paper booklet published once a year, and its core was a calendar arranged to serve people whose work depended on the sky: the times of sunrise and sunset, the phases of the moon, the dates of eclipses, and the movements of the tides. Around that astronomical skeleton, printers packed whatever else might sell, including recipes, remedies, anecdotes, poems, and predictions of the coming year’s weather.",
+    "The most famous colonial example was Poor Richard’s Almanack, which Benjamin Franklin published in Philadelphia from 1732 to 1758 under the name of an invented, henpecked stargazer called Richard Saunders. Franklin scattered brief proverbs through its pages, many of them adapted from older sources, and sayings such as “Early to bed and early to rise, makes a man healthy, wealthy, and wise” outlived the almanac itself. In the 1790s, Benjamin Banneker, a self-taught astronomer and surveyor in Maryland, calculated the astronomical tables for a series of almanacs that were widely sold, an achievement that antislavery advocates cited as evidence against prevailing claims of racial inferiority.",
+    "The longest-lived of these publications began in 1792, when Robert B. Thomas, a schoolteacher in Massachusetts, issued his Farmer’s Almanac for the following year. The word “Old” was added to its title in the nineteenth century, and The Old Farmer’s Almanac has appeared every year since, making it the oldest continuously published periodical in North America. Since 1919 each copy has been printed with a hole punched through its upper corner so that it can hang from a nail, a feature that acknowledges where readers have always kept it. During the Second World War, according to a story the publisher has long repeated, the almanac briefly avoided printing ordinary weather forecasts out of concern that the information might prove useful to enemy agents.",
+    "The almanac’s long-range weather forecasts remain its best-known and most disputed feature. Its editors say they are produced from a secret formula devised by Thomas and refined since, and they have claimed a high rate of accuracy, while meteorologists generally regard forecasts made more than a year in advance as having little scientific basis. Yet the forecasts have never been the whole of the almanac’s appeal. Its pages still mix planting tables with puzzles, household advice, and oddities, preserving a format designed for readers who wanted one useful, inexpensive book to carry them through an entire year.",
+    "My grandmother kept her almanac on a nail beside the back door of her farmhouse, between a calendar from the feed store and a ring of keys whose locks no one could remember. She bought a new copy every September at the hardware store in town, and the old one did not go into the trash; it went into a cardboard box under the stairs, where by the time she died there were forty-three of them, their corners softened by decades of thumbs.",
+    "My cousins, who are practical people, liked to tease her about the weather predictions, and every winter someone would read aloud the forecast for a week that had turned out sunny when the book had promised snow. She never defended the forecasts, which surprised me. She simply said that she did not buy the almanac to be told what would happen, and that if anyone wanted certainty, the television had a man for that.",
+    "I think I understand now what she meant, and I agree with her more than I expected to. When I finally went through the box under the stairs, I found that she had used the margins as a diary. Next to the moon tables she had written the dates she planted peas, the morning the well pump froze, the week my grandfather was in the hospital, the price she got for a heifer one dry August, and, in very small letters beside one June, the day I was born.",
+    "The almanac, for her, was not a prediction but a frame, a printed year she could fill in with the one she actually lived. Its sunrises and tide tables were reliable in the way that hardly anything else in her life was, and against that steady background her own record of frost, illness, and births could be laid down and kept. I have the box in my own house now, and I find that I consult it more often than I would admit to my cousins."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, The Old Farmer’s Almanac has been printed with a hole in its corner since 1919 so that it:",
+      "choices": [
+        "can be hung on a nail.",
+        "can be bound with earlier editions.",
+        "can be sold more cheaply in stores.",
+        "can display its weather forecasts on the cover."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 1, the word *core* most nearly means:",
+      "choices": [
+        "central part.",
+        "seed case.",
+        "group of members.",
+        "required course."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures the place of weather forecasts in the almanac?",
+      "choices": [
+        "They are famous and disputed but only part of its appeal.",
+        "They are its only reason for remaining in print.",
+        "They have been confirmed as accurate by most meteorologists.",
+        "They were dropped after scientists criticized the secret formula."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as something he discovered in his grandmother’s old almanacs?",
+      "choices": [
+        "Personal notes she had written in the margins",
+        "A record of how often the forecasts were wrong",
+        "Receipts from the hardware store in town",
+        "Keys to locks no one could remember"
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the second paragraph of Passage B is that the grandmother:",
+      "choices": [
+        "did not value the almanac for its forecasts.",
+        "believed the forecasts more than the television.",
+        "was hurt by her grandchildren’s teasing.",
+        "stopped buying the almanac after a snowy winter."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the author now regards the almanacs as:",
+      "choices": [
+        "a valuable record of his grandmother’s life.",
+        "a collection worth selling to dealers.",
+        "a source of dependable weather predictions.",
+        "clutter that his cousins should have discarded."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "what one owner’s almanacs meant to her personally.",
+        "the almanac’s role in colonial American publishing.",
+        "the astronomical tables printed in early almanacs.",
+        "the scientific basis for long-range weather forecasts."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "An almanac used as a personal diary",
+        "An almanac kept hanging on a nail",
+        "Doubts about the almanac’s weather predictions",
+        "Tables listing sunrises and moon phases"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "an almanac offered more than weather forecasts.",
+        "Franklin’s proverbs are the almanac’s best feature.",
+        "the almanac’s secret formula should be made public.",
+        "television forecasts have made almanacs obsolete."
+      ]
+    }
+  ]
+}

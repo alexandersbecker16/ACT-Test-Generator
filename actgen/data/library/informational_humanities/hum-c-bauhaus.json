@@ -1,0 +1,72 @@
+{
+  "id": "hum-c-bauhaus",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "topic": "bauhaus",
+  "intro": "This passage, adapted from a book about modern architecture and design, was written for this practice test.",
+  "paragraphs": [
+    "The Bauhaus existed for only fourteen years and occupied three different cities, yet its influence can be found in nearly every office tower, kitchen chair, and desk lamp built in the decades that followed. To follow the school from place to place is to watch an idea being shaped by circumstance. Each move was forced by politics or money, and each new home altered what the school believed and what it produced. The story is best told, then, as a series of addresses.",
+    "My own introduction to the Bauhaus came in a dentist’s waiting room, where I sat on a chair made of bent chrome tubing and black leather and wondered, without knowing its history, why something so plain looked so deliberate. Years later I learned that its design descended from one made in Dessau in the 1920s, and I felt slightly foolish for having assumed that such a familiar object had simply always existed. That small embarrassment taught me that the most successful revolutions in design tend to disappear into ordinary life, so that we sit on them without noticing.",
+    "The school began in Weimar in 1919, when the architect Walter Gropius merged an academy of fine art with a school of arts and crafts and announced that the old barriers between artist and craftsman should be abolished. Students began with a preliminary course that encouraged them to unlearn academic habits by experimenting with materials, textures, and colors. Only then did they enter workshops devoted to weaving, metal, pottery, carpentry, and other crafts. The faculty included painters such as Paul Klee and Wassily Kandinsky, an unusual choice for a school that hoped to transform the design of everyday objects, and the early Bauhaus often seemed closer to a utopian community than to a trade school. Its members argued about diet, spirituality, and politics as passionately as they argued about chairs, and the citizens of Weimar watched them with growing suspicion.",
+    "Weimar’s conservative political climate proved hostile to the experiment, and when the regional government cut the school’s funding, Gropius moved it to the industrial city of Dessau in 1925. There he designed a new building, completed in 1926. Its workshop wing was enclosed by a wall of glass that exposed the activity inside like the case of a transparent watch. In Dessau, the school increasingly turned toward industry, producing prototypes intended for mass manufacture, including lamps from the metal workshop and the tubular steel furniture associated with Marcel Breuer, who is said to have been inspired by the handlebars of his bicycle. Such objects were meant to be cheap, durable, and reproducible, a goal that distinguished them sharply from the handmade luxuries of earlier design movements.",
+    "The weaving workshop, led for several years by Gunta Stölzl, became one of the school’s most commercially successful departments, although women at the Bauhaus had often been steered toward textiles rather than architecture. This tension between the school’s radical claims and its conventional habits was never fully resolved, and it serves as a reminder that institutions proclaiming a break with the past usually carry a good deal of that past with them.",
+    "Gropius resigned in 1928, and after a brief period under the architect Hannes Meyer, leadership passed in 1930 to Ludwig Mies van der Rohe. By then the Nazi Party was gaining strength, and its members attacked the Bauhaus as foreign and politically dangerous. Flat roofs and bare walls, which the school regarded as honest and rational, struck its enemies as alien to German tradition. The Dessau school was closed in 1932, and Mies reopened it as a private institution in a disused factory in Berlin, but under continued pressure from the new regime it shut its doors for good in 1933.",
+    "The closing of the school turned out to be the beginning of its widest influence, as its teachers carried its methods abroad. Josef and Anni Albers went to Black Mountain College in North Carolina in 1933, László Moholy-Nagy founded a New Bauhaus in Chicago in 1937, Gropius began teaching at Harvard in the same year, and Mies arrived in Chicago in 1938 to lead the architecture program at what became the Illinois Institute of Technology. The glass and steel towers of postwar American cities owe a considerable debt to these exiles, whose ideas found in a new country the industrial scale they had always imagined."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "follow the Bauhaus through its moves and later influence.",
+      "argue that Bauhaus furniture is uncomfortable to use.",
+      "describe Walter Gropius’s childhood and early training.",
+      "compare German and American approaches to painting."
+    ]},
+    {"stem": "The main point of the third paragraph is that:", "choices": [
+      "the Weimar Bauhaus tried to unite fine art and craft.",
+      "the Weimar Bauhaus trained students only as architects.",
+      "Klee and Kandinsky founded the Bauhaus in Weimar.",
+      "the Bauhaus rejected all work in traditional crafts."
+    ]},
+    {"stem": "It can reasonably be inferred from the passage that the move to Dessau affected the school by:", "choices": [
+      "turning its work more toward industrial production.",
+      "ending its interest in metal and furniture.",
+      "making it a private institution in Berlin.",
+      "removing painters from its faculty entirely."
+    ]},
+    {"stem": "The information in paragraph 5 primarily functions to:", "choices": [
+      "point out a contradiction within the school’s practices.",
+      "explain why the Nazi Party closed the school.",
+      "describe the design of the Dessau building.",
+      "list the teachers who emigrated to America."
+    ]},
+    {"stem": "The second paragraph differs from the rest of the passage in that it:", "choices": [
+      "describes the author’s personal encounter with Bauhaus design.",
+      "explains why the school moved out of Weimar.",
+      "names the school’s three directors in order.",
+      "traces the influence of the school in America."
+    ]},
+    {"stem": "According to the passage, after the Dessau school closed, Mies reopened the Bauhaus:", "choices": [
+      "in a disused factory in Berlin.",
+      "at Harvard University in Massachusetts.",
+      "in a new building in Weimar.",
+      "at Black Mountain College."
+    ]},
+    {"stem": "In the passage, the author compares the glass wall of the Dessau workshop wing to:", "choices": [
+      "the case of a transparent watch.",
+      "the handlebars of a bicycle.",
+      "a utopian community.",
+      "a glass and steel tower."
+    ]},
+    {"stem": "The author most likely mentions Breuer’s bicycle handlebars in order to:", "choices": [
+      "illustrate the school’s interest in industrial materials.",
+      "show that Breuer preferred cycling to design.",
+      "explain why Gropius resigned as director.",
+      "prove that the furniture was made by hand."
+    ]},
+    {"stem": "As it is used in paragraph 4, the word *climate* most nearly means:", "choices": [
+      "prevailing atmosphere.",
+      "typical weather.",
+      "geographic region.",
+      "air temperature."
+    ]}
+  ]
+}

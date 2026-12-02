@@ -1,0 +1,104 @@
+{
+  "id": "sci-c-higgs-boson",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "topic": "higgs boson",
+  "intro": "This passage was written for this practice test. It traces the nearly fifty-year search for the Higgs boson.",
+  "paragraphs": [
+    "In 1964 several groups of theoretical physicists, working independently in Edinburgh, Brussels, and London, arrived at nearly the same strange idea within a few months of one another. Their equations describing the fundamental forces behaved elegantly only if the particles that carry those forces had no mass at all. Experiments, however, strongly indicated that the carriers of the weak nuclear force must be extremely heavy, and reconciling the mathematics with the evidence seemed impossible.",
+    "The solution these physicists proposed was an invisible field permeating every point of space, including the apparently empty vacuum between the stars. Particles that interact strongly with this field acquire a large mass, while particles that ignore it, such as the photon, remain massless and travel at the speed of light. Peter Higgs, one of the Edinburgh theorists, pointed out that such a field should also produce a particle of its own, and that particle eventually came to carry his name.",
+    "Popular accounts often compare the field to a cosmic molasses through which particles must wade, and physicists accept the comparison while warning that it is imperfect. They also stress a point that is frequently overlooked. The Higgs field gives electrons and quarks their masses, but most of the mass of a proton, and therefore of ordinary matter, comes instead from the energy of the strong force binding its quarks together.",
+    "The theory offered no prediction of the mass of the Higgs particle itself, so experimenters had no idea exactly where to look. Through the 1990s and 2000s, accelerators in Switzerland and in Illinois ruled out a series of possible masses without producing a convincing signal. The task finally passed to the Large Hadron Collider at CERN, a ring twenty-seven kilometers around buried roughly a hundred meters beneath the border between France and Switzerland.",
+    "Inside that ring, two beams of protons circle in opposite directions at nearly the speed of light, guided by superconducting magnets cooled below the temperature of outer space. The collider began operating in 2008, but only nine days later a faulty electrical connection caused an accident that damaged dozens of magnets. Repairs delayed serious experiments for more than a year, a frustrating setback for thousands of scientists who had already waited decades.",
+    "Even with the machine running, the hunt resembled a search for a single voice in a roaring stadium. A Higgs particle, if one formed, would decay almost instantly, so detectors could record only its debris, such as pairs of high-energy photons. Because ordinary collisions produce similar debris in enormous quantities, physicists had to gather billions of events and look for a slight statistical excess at one particular mass.",
+    "Two separate detectors, known as ATLAS and CMS, were operated by independent teams so that each could check the other’s results. The physicists set a demanding standard called five sigma, meaning that the chance of random background alone producing so strong a signal had to be smaller than about one in three million. On July 4, 2012, both teams announced at CERN that they had crossed that threshold and found a new particle with a mass of about 125 billion electron volts.",
+    "Higgs, who was in the audience that morning, was seen wiping tears from his eyes as the results were presented. Over the following year, measurements of the new particle’s spin and decay patterns matched the predictions of the theory, and in 2013 Higgs and François Englert shared the Nobel Prize in Physics. Englert’s collaborator Robert Brout had died in 2011 and could not share an award that is never given after death. The discovery completed one long-standing picture of nature, yet physicists still cannot explain why the particle has the particular mass it does."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the point that most of a proton’s mass comes from the strong force relate to the idea that the Higgs field gives ordinary matter its mass?",
+      "choices": [
+        "The point confirms the idea.",
+        "The point suggests the idea is accurate.",
+        "The point supports the idea in some ways but not others.",
+        "The point does not support the idea."
+      ],
+      "fixed": true,
+      "answer": 2
+    },
+    {
+      "stem": "Which of the following statements best summarizes the solution proposed by the 1964 physicists as it is presented in the second paragraph?",
+      "choices": [
+        "A field filling space gives mass to interacting particles.",
+        "The weak force carriers are actually massless particles.",
+        "The strong force supplies most of a proton’s mass.",
+        "Photons gain mass by moving through empty space."
+      ]
+    },
+    {
+      "stem": "The main purpose of the fifth paragraph is to:",
+      "choices": [
+        "describe how the collider works and an early setback.",
+        "explain why the theory could not predict a mass.",
+        "compare the ATLAS detector with the CMS detector.",
+        "describe the reactions to the 2012 announcement."
+      ]
+    },
+    {
+      "stem": "According to the passage, the Large Hadron Collider’s ring is located:",
+      "choices": [
+        "beneath the border between France and Switzerland.",
+        "beneath the city of Edinburgh.",
+        "near the earlier accelerator in Illinois.",
+        "inside a laboratory in Brussels."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 4 that the theory offered no prediction of the particle’s mass mainly serves to:",
+      "choices": [
+        "explain why the search took so long.",
+        "show that the 1964 theory was later rejected.",
+        "argue that earlier accelerators were poorly designed.",
+        "explain why photons have no mass."
+      ]
+    },
+    {
+      "stem": "According to the passage, the five sigma standard required that the chance of background alone producing the signal be smaller than:",
+      "choices": [
+        "about one in a hundred.",
+        "about one in twenty-seven thousand.",
+        "about one in three million.",
+        "about one in 125 billion."
+      ],
+      "fixed": true,
+      "answer": 2
+    },
+    {
+      "stem": "In the context of the passage, the detail that ordinary collisions produce similar debris in enormous quantities provides support for the claim that:",
+      "choices": [
+        "finding the Higgs particle was like finding one voice in a crowd.",
+        "the collider’s magnets were damaged in 2008.",
+        "the Higgs particle lasts a long time before decaying.",
+        "the photon does not interact with the Higgs field."
+      ]
+    },
+    {
+      "stem": "According to the passage, Robert Brout did not share the 2013 Nobel Prize because he:",
+      "choices": [
+        "had died before the prize was awarded.",
+        "had worked in Brussels rather than Edinburgh.",
+        "had not predicted the existence of a particle.",
+        "had disputed the results announced in 2012."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a cosmic molasses” (paragraph 3) is most likely meant to be read:",
+      "choices": [
+        "figuratively; it pictures the field as slowing particles, giving them mass.",
+        "figuratively; it implies that the theory was slow to gain acceptance.",
+        "literally; it describes a sticky fluid filling the collider’s ring.",
+        "literally; it refers to a substance found between the stars."
+      ]
+    }
+  ]
+}

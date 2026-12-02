@@ -1,0 +1,102 @@
+{
+  "id": "sci-c-tardigrade-survival",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "topic": "tardigrade survival",
+  "intro": "This passage was written for this practice test. It examines how tardigrades survive conditions that would kill nearly any other animal.",
+  "paragraphs": [
+    "Scrape a damp cushion of moss from an old stone wall, soak it in water, and examine the runoff under a microscope, and there is a reasonable chance of finding a tardigrade. The animal is usually less than a millimeter long, with a plump segmented body and eight stubby legs ending in tiny claws. Its lumbering gait inspired the German pastor Johann Goeze, who described it in 1773, to call it a little water bear, and the Italian naturalist Lazzaro Spallanzani soon gave the group a name meaning slow stepper.",
+    "Spallanzani also noticed the property that has made tardigrades famous among biologists. When the moss around them dried out, the animals shriveled into lifeless specks, yet many of them revived after he added water again. For more than two centuries researchers have tested the limits of that ability, and the results have repeatedly exceeded what seemed biologically possible. A frequently repeated story describes tardigrades reviving from museum moss more than a century old, but that report is poorly documented, and reliable revivals involve much shorter periods of dryness.",
+    "As its surroundings dry, a tardigrade pulls in its legs and head and contracts into a compact barrel-shaped form called a tun. It loses nearly all of the water in its body, and its metabolism slows to a tiny fraction of its normal rate, so low that it can be difficult to detect. In this state, which biologists call anhydrobiosis, or life without water, the animal can persist for years and then resume crawling within hours of being moistened.",
+    "Tuns have survived experimental treatments that would destroy almost any other animal. Some have endured temperatures close to absolute zero, brief heating well beyond the boiling point of water, and pressures many times greater than those at the bottom of the deepest ocean trench. In 2007 a European satellite carried dried tardigrades into orbit and exposed them to the vacuum of space for ten days, and some of them recovered and even produced offspring after returning to Earth.",
+    "Such feats raise an obvious question, since water is the medium in which nearly every chemical process of life takes place. In most organisms, drying causes proteins to unfold and clump together and cell membranes to rupture, damage that cannot be undone. For years the leading explanation for tardigrade resilience was a sugar called trehalose, which helps brine shrimp and some other organisms survive drying by forming a protective glassy coating inside their cells.",
+    "That explanation, however, fit tardigrades poorly, because many species contain little or no trehalose. In 2017 a team led by the American biologist Thomas Boothby reported that tardigrades instead produce unusual proteins that lack a fixed shape while dissolved. As the animal dries, these proteins appear to form a glasslike solid that immobilizes the cell’s delicate molecules, holding them in place until water returns.",
+    "Other discoveries have revealed additional defenses that work alongside this glassy shield. A Japanese research group studying one tardigrade species identified a protein, which they named Dsup, that binds to the animal’s DNA and appears to protect it from damage caused by radiation. When the researchers inserted the gene for Dsup into cultured human cells, those cells suffered noticeably less DNA damage from X-rays than unaltered cells did.",
+    "It would be a mistake, though, to picture tardigrades as indestructible. Most of their extraordinary resistance applies only to the dried tun, and active, hydrated tardigrades are far more fragile than their reputation implies. The animals did not evolve to survive outer space; they evolved to endure the ordinary drying of moss and soil, and their resistance to other hazards appears to be largely a byproduct. Scientists now hope these tiny survivors may hold practical lessons, such as how to store vaccines and other fragile medicines without refrigeration."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the finding that many tardigrade species contain little or no trehalose relate to the explanation that trehalose accounts for tardigrade resilience?",
+      "choices": [
+        "The finding confirms the explanation.",
+        "The finding suggests the explanation is accurate.",
+        "The finding supports the explanation in some ways but not others.",
+        "The finding does not support the explanation."
+      ],
+      "fixed": true,
+      "answer": 3
+    },
+    {
+      "stem": "Which of the following statements best summarizes the tun state as it is presented in the third paragraph?",
+      "choices": [
+        "A dried, curled-up tardigrade nearly stops its metabolism.",
+        "A tardigrade swims rapidly to find water.",
+        "A tardigrade produces offspring while frozen.",
+        "A tardigrade sheds its legs to conserve energy."
+      ]
+    },
+    {
+      "stem": "The main purpose of the seventh paragraph is to:",
+      "choices": [
+        "describe a protein that may shield tardigrade DNA.",
+        "explain how trehalose forms a glassy coating.",
+        "describe the 2007 experiment in orbit.",
+        "argue that tardigrades cannot be harmed."
+      ]
+    },
+    {
+      "stem": "According to the passage, the name Spallanzani gave the tardigrade group means:",
+      "choices": [
+        "slow stepper.",
+        "little water bear.",
+        "life without water.",
+        "moss dweller."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 5 that drying causes proteins in most organisms to unfold and clump together mainly serves to:",
+      "choices": [
+        "show why tardigrade survival needs an explanation.",
+        "prove that tardigrades contain no proteins.",
+        "explain why brine shrimp cannot survive drying.",
+        "show that the 2007 experiment failed."
+      ]
+    },
+    {
+      "stem": "According to the passage, in 2007 dried tardigrades were exposed to the vacuum of space for:",
+      "choices": [
+        "ten days.",
+        "a few hours.",
+        "several years.",
+        "two centuries."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that active, hydrated tardigrades are far more fragile than dried tuns provides support for the claim that:",
+      "choices": [
+        "tardigrades are not truly indestructible.",
+        "tardigrades evolved to survive outer space.",
+        "trehalose protects tardigrades from radiation.",
+        "tardigrades cannot revive after drying."
+      ]
+    },
+    {
+      "stem": "According to the passage, human cells given the gene for Dsup:",
+      "choices": [
+        "suffered less DNA damage from X-rays.",
+        "survived complete drying for years.",
+        "produced large amounts of trehalose.",
+        "formed a glasslike solid when dried."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a little water bear” (paragraph 1) is most likely meant to be read:",
+      "choices": [
+        "figuratively; it likens the tardigrade’s lumbering walk to a bear’s.",
+        "figuratively; it implies tardigrades are fierce, dangerous predators.",
+        "literally; it identifies tardigrades as young aquatic bears.",
+        "literally; it describes a bear species that lives in moss."
+      ]
+    }
+  ]
+}

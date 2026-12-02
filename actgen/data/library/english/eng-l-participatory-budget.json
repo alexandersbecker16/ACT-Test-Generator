@@ -1,0 +1,31 @@
+{
+  "id": "eng-l-participatory-budget",
+  "title": "Let the Neighbors Decide",
+  "genre": "argument",
+  "topic": "participatory budgeting",
+  "length": "short",
+  "paragraphs": [
+    "Most residents never examine their city’s budget, a document that can run to hundreds of pages and ⟦U 1|is approved⟧ at meetings few people attend. There is a better approach. In 1989 the city of Porto Alegre, Brazil, began allowing residents to decide directly how to spend a portion of its public money, a practice now known as participatory budgeting. ⟦BOX 2⟧ Our city should set aside part of its own capital budget for the same purpose.",
+    "The process is straightforward. Residents propose projects, volunteers develop the most promising ideas into detailed plans, and ⟦U 3|neighbors vote; on which⟧ proposals to fund. The resulting projects tend to be ⟦U 4|things⟧, such as a repaired playground, new streetlights on a dark block, or a ramp at a library entrance, but they are chosen by the people who will actually use them.",
+    "The playgrounds and streetlights matter, but the deeper benefit lies elsewhere. ⟦U 5|Even so⟧, residents who take part learn how much a new sidewalk costs, why some worthy requests must wait, and how to persuade neighbors who see things differently. A city that invites its residents to help write the budget gains citizens who understand it."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "are approved", "approving", "were approved"], "answer": 0, "category": "CSE",
+     "explanation": "The verb refers to the singular “document” and matches the present tense of “can run,” so “is approved” is correct."},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "Since then, the practice has spread to cities in North America, Europe, and beyond.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["Yes, because it explains why Porto Alegre adopted the practice.", "Yes, because it shows that the idea has been tried far beyond its origin, which supports the writer’s proposal.", "No, because it contradicts the claim that few people attend budget meetings.", "No, because it distracts from the essay’s focus on Brazil."], "answer": 1, "category": "POW",
+     "explanation": "Showing that many cities have adopted the practice strengthens the case that the writer’s city should do the same."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "neighbors vote, on which", "neighbors vote on which", "neighbors, vote on which"], "answer": 2, "category": "CSE",
+     "explanation": "No punctuation belongs between the verb “vote” and the preposition “on” that completes it."},
+    {"stem": "Which choice is clearest and most precise in context?",
+     "choices": ["NO CHANGE", "stuff that is small", "kinds of items", "modest"], "answer": 3, "category": "KLA",
+     "explanation": "“Modest” precisely describes the scale of the examples that follow."},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "Instead", "Otherwise", "Through the process"], "answer": 3, "category": "POW",
+     "explanation": "The sentence describes what residents learn by participating, so “Through the process” is the logical link."}
+  ]
+}

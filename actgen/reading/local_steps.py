@@ -97,7 +97,7 @@ def _overlap(t: str, earlier: list[str]) -> float:
     return max(len(g & _grams(e)) / len(g) for e in earlier)
 
 
-def write_text(st: Step, pos: int, seed_topic: str) -> dict | None:
+def write_text(st: Step, pos, seed_topic: str, min_words: int = 500, max_words: int = 1050) -> dict | None:
     cfg = PLAN[pos]
     narr = ""
     if pos == 0:
@@ -130,8 +130,8 @@ def write_text(st: Step, pos: int, seed_topic: str) -> dict | None:
         paras.append(t)
         st.log(f"    paragraph {k}/{cfg['n']}: {len(textstats.words(t))} words")
     total = len(textstats.words(" ".join(paras)))
-    if not 500 <= total <= 1050:
-        st.log(f"    {total} words in all; outside 500-1050, starting over")
+    if not min_words <= total <= max_words:
+        st.log(f"    {total} words in all; outside {min_words}-{max_words}, starting over")
         return None
     return {"title": plan.get("title", "Untitled"), "paragraphs": paras}
 
