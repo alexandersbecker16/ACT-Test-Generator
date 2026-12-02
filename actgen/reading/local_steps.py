@@ -249,6 +249,7 @@ def write_questions(st: Step, pos: int, paras: list[str], rng) -> list[dict] | N
              "[X] to:\" and the correct choice is what X is compared to.", None),
             (None, "function", "The stem is \"The author most likely mentions [a specific detail] in order to:\".",
              None),
+            ("VOCAB", "vocab", "", None),
         ]
     elif pos == 2:
         pn = mid(6, 8)

@@ -119,3 +119,32 @@ class EnglishLibraryTests(unittest.TestCase):
             for q in sec.all_questions():
                 if not q.meta.get("whole_passage"):
                     self.assertRegex(text, rf"⟦(U|BOX) {q.number}[|⟧]")
+
+
+class LocalStepsTests(unittest.TestCase):
+    def test_every_passage_type_asks_nine_questions_in_reference_order(self):
+        from unittest import mock
+        from actgen.reading import local_steps as L
+
+        def fake_q(st, paras, task, stem, style, **k):
+            return {"stem": stem or style, "choices": list("abcd"), "style": style}
+
+        class Stub:
+            extra = {"narration": "third"}
+
+            def json(self, prompt, tries=3):
+                return {"answer": 1, "finding": "the first finding", "idea": "the main idea", "phrase": "x y",
+                        "paragraph": 2, "meaning": "m", "literal_misreadings": ["a", "b"], "wrong_figurative": "w"}
+
+            def log(self, *a):
+                pass
+
+        paras = ["x y text “quoted” here"] * 11
+        with mock.patch.object(L, "_q", fake_q), \
+                mock.patch.object(L, "_vocab", lambda *a, **k: {"stem": "v", "choices": list("abcd"), "style": "vocab"}):
+            for pos, n in enumerate([11, 7, 8, 7]):
+                qs = L.write_questions(Stub(), pos, paras[:n], random.Random(pos))
+                self.assertEqual(len(qs), 9, pos)
+                for q, want in zip(qs, L.STYLE[pos]):
+                    if "style" in q:
+                        self.assertEqual(q["style"], want, (pos, q))
