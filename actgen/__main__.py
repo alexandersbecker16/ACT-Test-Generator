@@ -39,8 +39,10 @@ def main(argv=None) -> None:
         if args.reset_library:
             library.state_path().unlink(missing_ok=True)
             print("library usage history cleared")
+        from .english import library as elib
         for kind in library.KINDS:
-            print(f"{kind:32} {library.remaining(kind):3} unused of {len(library.load(kind))}")
+            print(f"reading {kind:32} {library.remaining(kind):3} unused of {len(library.load(kind))}")
+        print(f"english {'passages':32} {elib.remaining():3} unused of {len(elib.load())}")
         return
 
     if args.compare:

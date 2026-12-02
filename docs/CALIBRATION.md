@@ -35,33 +35,33 @@ python tools/build_reference_profile.py QUESTIONS.pdf ANSWER_KEY.pdf
   (easy one-step items first, multi-step algebra, geometry and probability
   later).
 
-## Latest comparison (30 generated forms, Reading from the passage library)
+## Latest comparison (30 generated forms; English and Reading from the passage libraries)
 
 ```
 Comparison of 30 generated forms with d2e0bafd-25MC1_Enhanced_ACT_Just_Questions.pdf
 
 == ENGLISH
   questions                    ref   50.00   gen   50.00
-  stem words (mean)            ref   13.06   gen   10.84
-  option words (mean)          ref    5.00   gen    3.85  <-- off by >20%
-  passage words (mean)         ref  280.67   gen  245.54
-  passage avg_sentence_len (mean) ref   22.48   gen   20.69
-  passage fk_grade (mean)      ref   12.12   gen    9.92
-  passage long_word_pct (mean) ref   28.28   gen   22.99
-  categories: POW ref 15 gen 15.2, KLA ref 8 gen 8.5, CSE ref 17 gen 16.3
+  stem words (mean)            ref   13.06   gen   11.38
+  option words (mean)          ref    5.00   gen    5.29
+  passage words (mean)         ref  280.67   gen  266.16
+  passage avg_sentence_len (mean) ref   22.48   gen   21.28
+  passage fk_grade (mean)      ref   12.12   gen   10.35
+  passage long_word_pct (mean) ref   28.28   gen   24.21
+  categories: POW ref 15 gen 15.0, KLA ref 8 gen 8.0, CSE ref 17 gen 17.0
   question styles (count per form):
-    grammar            ref   20   gen  20.1
-    transition         ref    5   gen   4.7
-    redundancy         ref    4   gen   5.0
-    delete             ref    4   gen   2.9
-    goal               ref    4   gen   4.1
-    add                ref    3   gen   3.4
-    placement          ref    3   gen   3.1
-    tone               ref    2   gen   1.7
-    pattern            ref    2   gen   1.7
-    precision          ref    2   gen   1.8
-    revise             ref    1   gen   0.7
-    other              ref    0   gen   0.9
+    grammar            ref   20   gen  21.4
+    transition         ref    5   gen   4.9
+    redundancy         ref    4   gen   2.7
+    goal               ref    4   gen   3.9
+    delete             ref    4   gen   2.4
+    placement          ref    3   gen   1.8
+    add                ref    3   gen   3.2
+    precision          ref    2   gen   2.7
+    pattern            ref    2   gen   1.1
+    tone               ref    2   gen   2.0
+    revise             ref    1   gen   1.5
+    other              ref    0   gen   2.4
 
 == MATH
   questions                    ref   45.00   gen   45.00
@@ -80,17 +80,17 @@ Comparison of 30 generated forms with d2e0bafd-25MC1_Enhanced_ACT_Just_Questions
   categories: KID ref 13 gen 13.0, CS ref 9 gen 9.0, IKI ref 5 gen 5.0
   question styles (count per form):
     detail             ref    7   gen   7.0
-    paragraph_main     ref    4   gen   4.0
-    inference          ref    4   gen   4.0
     other              ref    4   gen   4.0
+    paragraph_main     ref    4   gen   4.0
     function           ref    4   gen   4.0
+    inference          ref    4   gen   4.0
     comparison         ref    3   gen   3.0
+    main_idea          ref    2   gen   2.0
     vocab              ref    2   gen   2.0
     summary            ref    2   gen   2.0
-    main_idea          ref    2   gen   2.0
-    relationship       ref    1   gen   1.0
     literal            ref    1   gen   1.0
     characterization   ref    1   gen   1.0
+    relationship       ref    1   gen   1.0
     point_of_view      ref    1   gen   1.0
 
 == SCIENCE
@@ -100,16 +100,16 @@ Comparison of 30 generated forms with d2e0bafd-25MC1_Enhanced_ACT_Just_Questions
   categories: IOD ref 16 gen 15.2, SIN ref 9 gen 8.9, EMI ref 9 gen 9.9
   question styles (count per form):
     calculate          ref   11   gen   8.0
+    other              ref    5   gen   6.9
     viewpoint          ref    5   gen   5.6
     claim              ref    5   gen   4.7
-    other              ref    5   gen   6.9
-    design             ref    4   gen   6.3
     outside            ref    4   gen   3.8
+    design             ref    4   gen   6.3
     interpolate        ref    3   gen   0.8
     trend              ref    2   gen   1.0
     read_data          ref    1   gen   2.8
 
-== ANSWER LETTERS: A ref 19 gen 20.8, B ref 18 gen 23.0, C ref 23 gen 23.1, D ref 22 gen 19.1, F ref 18 gen 20.0, G ref 14 gen 22.1, H ref 16 gen 24.3, J ref 27 gen 18.7
+== ANSWER LETTERS: A ref 19 gen 21.0, B ref 18 gen 22.4, C ref 23 gen 24.3, D ref 22 gen 18.2, F ref 18 gen 19.9, G ref 14 gen 21.8, H ref 16 gen 24.6, J ref 27 gen 18.7
 == MATH topic-by-position match with reference ramp (form 1): 42/45
 ```
 
@@ -122,8 +122,11 @@ Comparison of 30 generated forms with d2e0bafd-25MC1_Enhanced_ACT_Just_Questions
   categories all match the reference within 16%. The library supports about
   10 tests without repeats; after that, `--reading-source auto` uses a local
   model if one is running, otherwise the rule-based composer.
-* Underlined portions in English are a little shorter than on the real test
-  (shorter answer choices).
+* English passages come from a library of 60 individually written essays
+  (40 long, 20 short; `actgen/data/library/english/`, format in
+  `docs/ENGLISH_LIBRARY_FORMAT.md`), enough for about ten English sections.
+  Category mix matches exactly; they read about two grade levels easier than
+  the reference (Flesch–Kincaid 10.4 vs. 12.1).
 * Math figures (Venn diagram, hexagon, cylinder) are described in words or
   tables rather than drawn.
 * Science answer keys are slightly less likely to be the last choice (D/J),
