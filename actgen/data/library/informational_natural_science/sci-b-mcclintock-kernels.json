@@ -1,0 +1,100 @@
+{
+  "id": "sci-b-mcclintock-kernels",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It concerns the geneticist Barbara McClintock and her research on maize, or corn.",
+  "paragraphs": [
+    "An ear of multicolored corn, the kind hung on doors as an autumn decoration, resembles a mosaic, with purple, yellow, and white kernels scattered across the cob. On close inspection, many individual kernels are themselves speckled with dots and streaks of color. To most people the pattern is merely ornamental, but in the late 1940s it presented a genuine mystery to Barbara McClintock, a geneticist at Cold Spring Harbor Laboratory on Long Island. Her solution would eventually transform how biologists picture the genome, the complete set of genetic instructions an organism carries.",
+    "McClintock was already among the most respected figures in her discipline. In 1931, working with her student Harriet Creighton, she had demonstrated that when chromosomes exchange segments during the formation of reproductive cells, the visible physical exchange corresponds to a reshuffling of inherited traits. That finding connected the abstract rules of heredity to structures that could actually be observed under a microscope. Her particular talent lay in interpreting maize chromosomes, which are large enough to be distinguished from one another, and in linking their shapes and breakages to traits that appeared in successive generations of plants.",
+    "The speckled kernels violated a fundamental expectation. A kernel’s color is controlled by genes that direct the production of pigment, and every cell in a kernel inherits identical genes from a single fertilized cell, so a kernel should be either uniformly colored or uniformly pale. Patches of pigment on a pale background implied that a pigment gene that had been switched off was abruptly switching back on in certain cells. The change, moreover, was evidently being transmitted to every cell descended from the one in which it had occurred.",
+    "McClintock traced the pattern through generations of carefully controlled crosses and compared it with what she observed under the microscope. Eventually she identified the culprit as a genetic element she called Dissociation, or Ds, which could break a chromosome at the location where it resided. More startling, Ds did not always reside in the same location, because it could leave one site on a chromosome and insert itself at another, a process now called transposition. It moved, however, only when a second element, which she named Activator, or Ac, was present elsewhere in the plant’s genetic material.",
+    "With that discovery the spots finally made sense. When Ds lodges inside a pigment gene, it disrupts the gene, and the kernel tissue remains colorless. If Ds jumps out again in a single cell, that cell regains the ability to manufacture pigment and passes the ability on to all its descendants, producing a colored patch. The size of each patch records when the jump occurred, since an early exit leaves many descendant cells and a broad streak, while a late exit produces only a tiny freckle, so every kernel is a kind of diary of events inside its own cells.",
+    "McClintock presented her findings at a Cold Spring Harbor symposium in 1951, and the response was largely bewildered silence. Part of the difficulty was that her argument rested on intricate crosses that few listeners could follow. A deeper obstacle was conceptual, since most geneticists pictured genes as fixed at stable addresses along a chromosome, like beads on a string, and elements that relocated themselves seemed to contradict that tidy image. Discouraged by the reception, she continued her research but eventually stopped publishing detailed results in the major journals, summarizing them instead in the laboratory’s annual reports.",
+    "Vindication arrived slowly and from unexpected directions. In the late 1960s and the 1970s, researchers studying bacteria discovered stretches of DNA that could move from place to place, and similar mobile elements soon appeared in fruit flies, yeast, and nearly every other organism examined. The human genome, it turned out, is roughly half composed of sequences derived from such elements. In 1983 McClintock received the Nobel Prize in Physiology or Medicine, unshared, for her discovery of mobile genetic elements, more than three decades after the symposium at which so few had grasped what she was describing."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how do the speckled kernels McClintock studied relate to the expectation that a kernel should be either uniformly colored or uniformly pale?",
+      "choices": [
+        "They confirm the expectation, since each kernel’s color is controlled by its genes.",
+        "They suggest that the expectation is accurate for most kernels on an ear.",
+        "They support the expectation in some ways but not others, since only purple kernels were speckled.",
+        "They do not support the expectation, since individual kernels showed patches of color on a pale background."
+      ],
+      "fixed": true,
+      "answer": 3
+    },
+    {
+      "stem": "Which of the following statements best summarizes McClintock’s 1931 work with Harriet Creighton as it is presented in the second paragraph?",
+      "choices": [
+        "It showed that a visible exchange of chromosome segments matched a reshuffling of inherited traits.",
+        "It identified Ds as an element capable of breaking a chromosome.",
+        "It established that maize chromosomes are too small to be told apart.",
+        "It revealed that mobile elements make up roughly half of the human genome."
+      ]
+    },
+    {
+      "stem": "The main purpose of the fifth paragraph is to:",
+      "choices": [
+        "explain how the movement of Ds produces colored spots of different sizes.",
+        "describe how McClintock first identified Ds and Ac.",
+        "explain why other geneticists were reluctant to accept her ideas.",
+        "trace the discovery of mobile elements in other organisms."
+      ]
+    },
+    {
+      "stem": "According to the passage, Ds moved only when:",
+      "choices": [
+        "a second element, Activator, was present in the plant’s genetic material.",
+        "a pigment gene had been switched off.",
+        "the kernel was at an early stage of its development.",
+        "the chromosome had already been broken at that site."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 6 that most geneticists pictured genes as fixed at stable addresses along a chromosome mainly serves to:",
+      "choices": [
+        "identify a conceptual reason that McClintock’s findings were difficult to accept.",
+        "show that McClintock’s crosses contained errors that listeners noticed.",
+        "explain how Ds disrupts a pigment gene.",
+        "describe the method McClintock used to distinguish maize chromosomes."
+      ]
+    },
+    {
+      "stem": "According to the passage, after the 1951 symposium McClintock summarized her detailed results in:",
+      "choices": [
+        "the laboratory’s annual reports.",
+        "a series of articles in major journals.",
+        "her Nobel Prize lecture.",
+        "a textbook written with Harriet Creighton."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that mobile elements were found in fruit flies, yeast, and humans provides support for the claim that:",
+      "choices": [
+        "the phenomenon McClintock described in maize is widespread among living things.",
+        "mobile elements exist only in plants and bacteria.",
+        "the size of a colored patch records when a jump occurred.",
+        "most listeners at the 1951 symposium understood her argument."
+      ]
+    },
+    {
+      "stem": "According to the passage, a broad streak of color on a kernel results when Ds:",
+      "choices": [
+        "leaves a pigment gene early in the kernel’s development.",
+        "leaves a pigment gene late in the kernel’s development.",
+        "inserts itself into a pigment gene.",
+        "breaks a chromosome in every cell of the kernel."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a kind of diary” (paragraph 5) is most likely meant to be read:",
+      "choices": [
+        "figuratively; it conveys that the pattern of spots preserves a record of when genetic changes occurred.",
+        "figuratively; it implies that McClintock kept her ideas private rather than publishing them.",
+        "literally; it refers to the notebooks in which McClintock logged each of her crosses.",
+        "literally; it describes dates that McClintock wrote on the kernels she studied."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "pair-b-olmsted-parks",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "intro": "Passage A is adapted from an article about the landscape architect Frederick Law Olmsted. Passage B is adapted from a personal essay by a gardener who works in a city park. Both passages were written for this practice test.",
+  "paragraphs": [
+    "Frederick Law Olmsted, born in Hartford, Connecticut, in 1822, came to landscape design only after trying a remarkable number of other careers. He sailed to China as a young man, ran an experimental farm on Staten Island, and in the 1850s traveled through the slave states as a correspondent for the New-York Daily Times, publishing detailed accounts of Southern society that sharpened his convictions about democracy and the conditions of ordinary life.",
+    "In 1857 New York City was preparing to build a large public park in the middle of Manhattan, and Olmsted secured the post of superintendent of the site. Together with the English-born architect Calvert Vaux, he entered the competition to design the park, and their entry, called the Greensward Plan, won in 1858. One of its most admired features was a set of sunken transverse roads that carried crosstown traffic beneath the level of the park, so that carts and carriages would not disturb people strolling above.",
+    "Olmsted believed that a park was not a luxury but a necessity of urban life, and he wrote at length about its purpose. City dwellers, he argued, were worn down by noise, crowding, and constant vigilance, and broad pastoral scenery offered them relief that worked on the mind almost without their noticing. He also insisted that such landscapes should be open to every class of citizen, because a park where rich and poor walked side by side could serve as a daily rehearsal for democratic life.",
+    "Central Park was followed by a long series of commissions, many of them now regarded as masterpieces of the field. Olmsted and Vaux designed Prospect Park in Brooklyn, and Olmsted later shaped Boston’s chain of parks known as the Emerald Necklace, the grounds of the United States Capitol, and the site of the World’s Columbian Exposition held in Chicago in 1893. In an 1865 report on Yosemite Valley, he argued that government had a duty to preserve extraordinary scenery for all of the people, an idea that anticipated the national parks.",
+    "Historians have come to view Olmsted’s legacy with appreciation as well as some reservations. His landscapes look so natural that visitors often assume they were simply preserved, when in fact workers moved enormous quantities of earth and rock and planted vast numbers of trees to create them. The construction of Central Park also required the removal of earlier residents, including the inhabitants of Seneca Village, a community largely made up of African American property owners, a reminder that even democratic ideals can carry hidden costs.",
+    "Every morning from April through November I report to a tool shed near the northern end of a park that Frederick Law Olmsted laid out more than a century ago, and every morning I am reminded that his meadows do not maintain themselves. People who stroll past me tend to assume that the hills and thickets have always been there. They do not see the eight of us who keep them looking that way.",
+    "The work is unglamorous and endless. In spring we pull invasive vines that would otherwise smother the native shrubs within a few seasons, and in summer we reseed the lawns that picnickers, soccer players, and dogs wear down to bare dirt. After every heavy storm we walk the slopes with long rakes, clearing leaves and gravel from the old drainage grates so that the paths do not wash out by the following morning.",
+    "I have read enough about Olmsted to know that he intended visitors to forget the city while they were in his parks, and I have come to think that they must also forget us. The illusion of untouched nature depends on labor that remains invisible, and I confess that I take a certain quiet pride in being part of a trick performed for millions of strangers.",
+    "Still, the visitors themselves are the best argument for what he built. On any warm afternoon I can count a dozen languages on the main lawn, along with retirees playing chess, teenagers sprawled on blankets, and office workers eating lunch on the grass in their good shoes. Nobody checks anyone’s income at the gate, and on afternoons like those I think the trick is worth the trouble."
+  ],
+  "pair_split": 5,
+  "questions": [
+    {
+      "stem": "According to Passage A, the sunken transverse roads in the Greensward Plan were admired because they:",
+      "choices": [
+        "kept crosstown traffic from disturbing people walking in the park.",
+        "allowed carriages to reach the park’s meadows more quickly.",
+        "drained rainwater away from the park’s paths and lawns.",
+        "connected Central Park to Prospect Park in Brooklyn."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 3, the word *relief* most nearly means:",
+      "choices": [
+        "release from strain.",
+        "the elevation of land.",
+        "public financial assistance.",
+        "a substitute worker."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures Olmsted’s beliefs about the purpose of public parks?",
+      "choices": [
+        "Parks restore the minds of weary city dwellers and should be shared by people of every class.",
+        "Parks are attractive luxuries that only prosperous cities can afford.",
+        "Parks should be reserved mainly for wealthy citizens who pay for their upkeep.",
+        "Parks are valuable chiefly because they raise the price of nearby property."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as part of the crew’s work after heavy storms?",
+      "choices": [
+        "Clearing leaves and gravel from drainage grates",
+        "Pulling invasive vines from native shrubs",
+        "Reseeding lawns worn down by picnickers and dogs",
+        "Moving earth and rock to reshape the hills"
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the fourth paragraph of Passage B is that:",
+      "choices": [
+        "the variety of people enjoying the park justifies the effort of maintaining it.",
+        "the park has become too crowded for the crew to work effectively.",
+        "visitors should be charged a fee to help pay for the park’s upkeep.",
+        "the author prefers the park in the morning before visitors arrive."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the author regards the invisibility of the crew’s labor with:",
+      "choices": [
+        "a quiet satisfaction at helping sustain an illusion that serves visitors.",
+        "bitter resentment that the public ignores the gardeners.",
+        "indifference, since the work is only a seasonal job.",
+        "embarrassment that the park is not truly natural."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "the ongoing work required to keep an Olmsted park looking natural.",
+        "the events that led to the design of Central Park.",
+        "the variety of places Olmsted designed over his career.",
+        "the communities displaced when Central Park was built."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "The removal of invasive plants that threaten native shrubs",
+        "The idea that Olmsted’s landscapes appear more natural than they are",
+        "Olmsted’s hope that parks would give relief from city life",
+        "Parks used by people of many different backgrounds"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "the natural look of Olmsted’s parks is the product of deliberate human effort.",
+        "Olmsted’s parks were built on land that had never been inhabited.",
+        "Olmsted cared more about appearance than about who used his parks.",
+        "Olmsted’s parks are no longer used as he intended."
+      ]
+    }
+  ]
+}

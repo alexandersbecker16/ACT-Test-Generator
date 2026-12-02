@@ -1,0 +1,62 @@
+{
+  "id": "hum-b-dorothea-lange",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, adapted from a book about American documentary photography, was written for this practice test.",
+  "paragraphs": [
+    "Today a photograph of human suffering can travel around the world within minutes of being taken, appearing on millions of screens before anyone has learned the name of the person it depicts. In the 1930s the process was slower and far more deliberate, yet the questions it raised were remarkably similar to our own. No body of work raises them more sharply than the photographs Dorothea Lange made for the federal government during the Great Depression.",
+    "Lange had operated a successful portrait studio in San Francisco, photographing prosperous families, until the economic collapse drew her out into the streets. In 1933 she photographed a lone man in a battered hat leaning on a wooden rail near a breadline, a tin cup cradled between his arms, and the picture, later titled White Angel Breadline, announced a new direction in her work. Her images of the unemployed and of migrant workers brought her to the attention of Paul Taylor, an economist at the University of California, Berkeley, who was studying rural labor. The two collaborated on reports about the migrants arriving in California, later married, and in 1939 published a book together, An American Exodus.",
+    "In 1935 Lange joined the photographic unit of the Resettlement Administration, a New Deal agency that was absorbed into the new Farm Security Administration two years later. The unit was directed by Roy Stryker, a former economics instructor who believed that photographs could document rural poverty in ways that statistics could not and thereby build public support for federal relief programs. Stryker assembled a remarkable group of photographers, including Walker Evans, Arthur Rothstein, Russell Lee, and Marion Post Wolcott. He sent them across the country with detailed instructions about what to record, from eroded fields to crowded camps to the faces of the people living in them.",
+    "The most famous picture of the entire project came almost by accident. In March 1936, driving home after weeks on the road, Lange passed a sign for a pea pickers’ camp near Nipomo, California, drove on for several miles, and then turned back. She found a woman and several of her children sheltering beneath a makeshift tent, made a handful of exposures in about ten minutes, and left. One of those frames, showing the woman with a hand raised to her face and two children turning away from the camera on either side of her, became known as Migrant Mother. It remains among the most reproduced photographs in American history.",
+    "The woman’s name did not appear in Lange’s caption, and for more than four decades the public knew nothing about her. In the late 1970s a newspaper reporter located her. She was Florence Owens Thompson, then living in a mobile home in California, who said that she had never received any money from the picture and that she wished it had not been taken. Her family later recalled that she had felt the photograph turned her into a symbol of poverty while the details of her actual life, including her Cherokee heritage and her decades of hard work, went unrecorded. Lange, for her part, had worked within the conventions of a government project, in which the photographs belonged to the public and the subjects were treated less as individuals than as representatives of a national condition.",
+    "I first saw Migrant Mother as a teenager, printed in a history textbook beside a paragraph about crop prices, and I remember studying the woman’s face the way one studies a stranger glimpsed through a lit window at night, curious and slightly ashamed of my curiosity. Only years later did I learn her name, and the knowledge changed the picture for me. She stopped being an emblem and became a person who had been looked at by more people than she could ever have imagined, most of whom never wondered what she thought about it.",
+    "The tension that Thompson’s story reveals has not disappeared; if anything, it has intensified now that images circulate instantly and permanently. Photographers and editors today debate many of the same questions that Lange’s work raises, including whether a picture of hardship honors its subject or exploits her, and whether public sympathy justifies private exposure. Lange’s photographs persuaded a generation of Americans that rural poverty was real and urgent, an achievement that should not be minimized, but they also remind us that every image of suffering contains a person who did not choose to become a symbol."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "examine Dorothea Lange’s documentary work of the 1930s and the questions it raises about photographing people in hardship.",
+      "argue that Roy Stryker, rather than Lange, deserves credit for Migrant Mother.",
+      "explain the technical methods Lange used to photograph migrant workers.",
+      "criticize modern photographers for abandoning the standards Lange set."]},
+    {"stem": "The main point of the third paragraph is that:", "choices": [
+      "the government photographic unit led by Stryker set out to document rural poverty in order to build support for relief.",
+      "Stryker personally took most of the photographs produced by the project.",
+      "Lange left the agency because she disagreed with Stryker’s instructions.",
+      "the unit’s photographers worked mainly in and around San Francisco."]},
+    {"stem": "It can reasonably be inferred from the passage that Florence Owens Thompson:", "choices": [
+      "was unhappy that the photograph made her famous without benefiting her or telling her story.",
+      "asked Lange to include her name in the photograph’s caption.",
+      "was paid by the government for allowing herself to be photographed.",
+      "met Lange again after the photograph became famous."]},
+    {"stem": "The information in paragraph 2 primarily functions to:", "choices": [
+      "describe how Lange shifted from studio portraiture to documenting the effects of the Depression.",
+      "explain how the woman in Migrant Mother was eventually identified.",
+      "show that Paul Taylor taught Lange how to photograph outdoors.",
+      "describe the founding of the Farm Security Administration."]},
+    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
+      "recounts the author’s personal response to Migrant Mother.",
+      "identifies the woman in Migrant Mother for the first time.",
+      "describes Lange’s decision to turn back toward the camp.",
+      "names the other photographers who worked alongside Lange."]},
+    {"stem": "According to the passage, Lange came upon the camp near Nipomo when she:", "choices": [
+      "turned back after driving past a sign for a pea pickers’ camp.",
+      "was sent there by Stryker with detailed instructions.",
+      "was searching for Florence Owens Thompson.",
+      "was gathering material for An American Exodus."]},
+    {"stem": "In the passage, the author compares studying the woman’s face in the photograph to:", "choices": [
+      "studying a stranger glimpsed through a lit window at night.",
+      "reading a paragraph about crop prices.",
+      "visiting a family in a mobile home.",
+      "walking through a crowded migrant camp."]},
+    {"stem": "The author most likely mentions that a photograph today can appear on millions of screens within minutes in order to:", "choices": [
+      "set up a contrast with the 1930s while indicating that the ethical questions remain similar.",
+      "argue that Lange’s photographs would be even more famous if they were taken today.",
+      "explain why Thompson’s identity was not discovered until the 1970s.",
+      "praise modern technology for reducing human suffering."]},
+    {"stem": "As it is used in paragraph 5, the word *conventions* most nearly means:", "choices": [
+      "accepted practices.",
+      "formal meetings.",
+      "international treaties.",
+      "large public gatherings."]}
+  ]
+}
