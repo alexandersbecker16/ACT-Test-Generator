@@ -94,3 +94,28 @@ class LocalModelTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EnglishLibraryTests(unittest.TestCase):
+    def test_every_english_passage_is_valid(self):
+        from actgen.english import library as elib
+        for item in elib.load():
+            self.assertEqual(elib.validate(item), [], item["id"])
+
+    def test_english_section_from_library_has_reference_mix(self):
+        from collections import Counter
+        from actgen.english import engine as eng, library as elib
+        if elib.choose_set(random.Random(0), track=False) is None:
+            self.skipTest("English library cannot fill a section yet")
+        for s in range(10):
+            sec = eng.build_section(random.Random(s))
+            self.assertTrue(all(p.meta.get("source") == "library" for p in sec.passages))
+            self.assertEqual([len(p.questions) for p in sec.passages], [10, 5, 10, 10, 5, 10])
+            self.assertEqual(Counter(q.category for q in sec.all_questions() if q.scored),
+                             Counter({"CSE": 17, "POW": 15, "KLA": 8}))
+            nums = [q.number for q in sec.all_questions()]
+            self.assertEqual(nums, list(range(1, 51)))
+            text = " ".join(p for psg in sec.passages for p in psg.paragraphs)
+            for q in sec.all_questions():
+                if not q.meta.get("whole_passage"):
+                    self.assertRegex(text, rf"⟦(U|BOX) {q.number}[|⟧]")

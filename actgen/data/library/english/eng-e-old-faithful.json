@@ -1,0 +1,34 @@
+{
+  "id": "eng-e-old-faithful",
+  "title": "Why Old Faithful Keeps Time",
+  "genre": "nature",
+  "length": "short",
+  "paragraphs": [
+    "Old Faithful is neither the tallest geyser in Yellowstone National Park nor the most powerful. Its fame rests instead on its dependability. Members of an 1870 expedition gave the geyser its name after watching it ⟦U 1|go off a bunch⟧ at strikingly regular intervals, and visitors have gathered on benches around its cone ever since. Today it erupts roughly every hour and a half, hurling boiling water some thirty to fifty-five meters into the air. Each of its eruptions ⟦U 2|last⟧ between about one and a half and five minutes.",
+    "⟦U 3|Yellowstone became the world’s first national park in 1872.⟧ Rain and melted snow seep deep underground, where rock warmed by the magma beneath Yellowstone heats the water well past its ordinary boiling point. A narrow constriction in the geyser’s channel keeps that water under enormous pressure, so it cannot easily turn to steam. Eventually, however, some of it flashes into vapor and forces water out of the vent⟦U 4|; this⟧ suddenly lowers the pressure on the water below, which then boils almost instantly and bursts toward the surface.",
+    "Because a longer eruption empties more of the underground reservoir, park rangers can forecast the next eruption with impressive accuracy simply by noting how long the previous one lasted. The geyser’s schedule, in other words, is written in its own plumbing."
+  ],
+  "questions": [
+    {"stem": "Which choice is clearest and most precise in context?",
+     "choices": ["NO CHANGE", "do its thing", "erupt repeatedly", "happen several times"],
+     "answer": 2, "category": "KLA",
+     "explanation": "“Erupt repeatedly” states exactly what the expedition members observed the geyser doing."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "have lasted", "are lasting", "lasts"],
+     "answer": 3, "category": "CSE",
+     "explanation": "The subject “Each” is singular, so it requires the singular verb “lasts.”"},
+    {"stem": "Given that all the choices are accurate, which one best introduces the paragraph’s main idea?",
+     "choices": ["NO CHANGE", "The geyser’s regularity depends on an unusual combination of heat, water, and underground plumbing.", "Many visitors photograph the bison that wander near the geyser basin.", "Geysers are found in only a handful of places around the world."],
+     "answer": 1, "category": "POW",
+     "explanation": "The paragraph explains how heat, water, and the geyser’s channel produce eruptions, which this sentence introduces."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", ", this", " this", ", and this lowering"],
+     "answer": 0, "category": "CSE",
+     "explanation": "A semicolon correctly joins two independent clauses; a comma alone would create a comma splice."},
+    {"stem": "Suppose the writer’s primary purpose had been to summarize the history of Yellowstone National Park. Would this essay accomplish that purpose?",
+     "whole": true,
+     "choices": ["Yes, because it explains when and how the geyser received its name.", "Yes, because it describes the work of park rangers over many decades.", "No, because it focuses on how a single geyser works and why its eruptions are predictable.", "No, because it argues that Old Faithful is less impressive than other geysers in the park."],
+     "answer": 2, "category": "POW",
+     "explanation": "The essay concentrates on Old Faithful’s mechanics and regularity rather than on the park’s history."}
+  ]
+}
