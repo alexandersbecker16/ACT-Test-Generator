@@ -823,363 +823,341 @@ The sentence would most logically be placed at:
 
 ### LITERARY NARRATIVE: Passage I
 
-*This story, "The Tell," was written for this practice test.*
+*This story, “Deep Water,” was written for this practice test.*
 
-[1] Mateo had not wanted to come. His grandmother had asked at breakfast, and his mother had given him the look that meant the question was already settled, so at fifteen he found himself sitting in the passenger seat on the way to the sewing room at the back of the farmhouse instead of heading off to a birthday party across town. He kept his answers to a single word the whole way there.
+[1] The summer I was eleven, I informed the registration form for Camp Tamarack that I was an advanced swimmer. I want to be clear that I did not tell a person. A person might have looked at me, at my narrow chest and my glasses held on with an elastic strap, and asked a follow-up question. The form had only three boxes, and the third box, Advanced, was the one my cousin Teddy had checked the year before, and Teddy had come home with a magnificent sunburn and a story about jumping off a floating raft into water so deep it was black.
 
-[2] The sewing room smelled of cotton and pressed fabric, and beneath it was the peculiar smell of a place that had been left alone longer than it should have been. An unfinished quilt stretched across a wooden frame. To him it looked like a patient waiting to be seen, forgotten and faintly hopeful. A single window let in a band of pale light, and Mateo counted the minutes and tried not to think about what his friends were doing without him.
+[2] I could not swim at all. I could stand in a pool, and I could walk across a pool with tremendous confidence, moving my arms in a way that I believed resembled swimming when viewed from the deck. My mother, who was busy that spring with a new job and my baby sister, signed the form without reading it carefully, which is how I arrived at Tamarack Lake with a blue plastic tag on a string around my neck.
 
-[3] Mateo had known his grandmother for as long as he could remember, but mostly as the relative who arrived late to holidays with dust on her sleeves. She had learned quilting from an older neighbor and had made quilts for forty years, usually for little more than the pleasure of it. People in town said that she could fix almost anything, though Mateo had never been sure whether they meant it as a compliment.
+[3] The tags were the entire system. Every camper had one, red for beginners, white for intermediates, and blue for deep water, and whenever you went into the lake you hung yours on a hook on the buddy board at the end of the dock. The lifeguards could glance at the board and know exactly who was where. Blue tags got the raft, while red tags got a roped-off square of shallow water near the beach, where the younger children splashed and shrieked and occasionally lost their sneakers.
 
-[4] Years before, when Mateo was small enough to be lifted onto a stool to watch, his grandmother had let him hold a thimble worn thin at the tip for a whole afternoon without using it, simply so that he could get used to the weight of it. Mateo had forgotten that afternoon entirely until now, and the memory returned with a startling completeness: the stool, the light, the smell of cotton and pressed fabric, and his grandmother humming something tuneless under her breath.
+[4] The swim test was scheduled for the second morning. I spent the first night lying in my bunk, listening to the boy above me grind his teeth and planning my illness with great care. By breakfast I had developed a stomachache of such conviction that the nurse let me spend the whole morning on a cot in the infirmary, reading a water-stained magazine article about penguins. I remember thinking that the penguins had it easy.
 
-[5] She opened the bag and took out a thimble worn thin at the tip, handling it with the kind of care most people reserve for photographs or old letters. Mateo had expected something more modern, since every video he had ever seen about quilting involved a computerized sewing machine, and he said so, a little more sharply than he meant to. His grandmother turned the thimble over in her hand before answering. "A computerized sewing machine is fine," she said without looking up. "But this has never once needed charging."
+[5] The test was never rescheduled, because nobody noticed I had missed it; I was, after all, a blue tag. For eight days I hung my tag on the hook, walked to the edge of the dock, and lowered myself into the water by the ladder, where I could grip the bottom rung and kick in a manner I hoped looked recreational. Then I would climb back out and announce to anyone nearby that the water was freezing.
 
-[6] For the next two hours, Mateo sat on an overturned crate and watched while his grandmother rocked the needle through the layers, taking several tiny stitches at once. Every so often she smoothed the fabric with a flat hand and tilted her head, watching for what she called "the tell": a faint pucker in the cloth behind the needle, which meant that the stitches were pulling too tight—or that it was not yet. To Mateo, nothing seemed to change at all. Mateo said nothing, but he began to estimate how much work remained, and the number was not encouraging.
+[6] The person who noticed was Gus, the waterfront director, a large and silent man of about sixty whose skin had the color and texture of an old baseball glove. Gus sat in a tall wooden chair at the end of the dock all day, and campers claimed he could see through water as easily as other people saw through windows. On the ninth afternoon, as I hauled myself up the ladder for the fourth time, he leaned down from his chair. “Water cold?” he asked, and I told him it was freezing. He nodded slowly and looked out at the lake. “I do an early swim at six in the morning for people who want to get faster, and nobody else ever comes,” he said. “You might want to get faster.”
 
-[7] Somewhere in the middle of the afternoon, Mateo stopped checking the time; Mateo could not have said exactly when it happened. The work was not exciting, not in any way that would have made sense to his friends, but there was something absorbing about the patience of it, about the way his grandmother seemed to be having a long and careful conversation with the unfinished quilt in a language Mateo did not yet speak.
+[7] I was there at six the next morning, shivering in a towel, and so was Gus. He never mentioned the tag. He walked me into the red-tag square, which at that hour was empty and as smooth as poured glass, and he showed me how to put my face in and blow bubbles, a skill I had previously considered beneath me. He held one hand flat under my stomach while I kicked, and whenever I sank he lifted me up and said, “One more,” in exactly the same patient voice every time.
 
-[8] It occurred to Mateo, not for the first time, that most of the adults he knew spent their days doing things they could not explain to anyone else. His grandmother was different. Whatever she did here, she could have shown it to a child, and the child would have understood at once whether it had been done well.
+[8] We did this every morning for three weeks. I learned to float on my back, which felt like lying on a mattress that might at any moment change its mind. I learned to breathe to the side, swallowing perhaps half the lake in the process. By the third week Gus no longer kept his hand under me; he walked along beside me in the water, and then one morning he simply stood still and let me go on alone.
 
-[9] Then his grandmother straightened up, held out the thimble, and told him that it was his turn. Mateo protested that he would only ruin it, but his grandmother shook her head and said that most things were much harder to ruin than people imagined. She guided his hand where her own had been. "Small," she said. "Smaller than you think. Now pay attention."
+[9] On the last morning of camp, he pointed at the raft. I looked at it for a long time. It was perhaps forty yards out, its white boards bright in the early sun, and the water between here and there was every bit as black as Teddy had promised. Then I swam. I did not swim well, and I am fairly certain I invented one or two new strokes along the way, but when my hand finally slapped the slick wood of the raft’s ladder, I hung there gasping and turned around. Gus was standing at the end of the dock, in front of the buddy board.
 
-[10] At first Mateo noticed nothing at all, and he began to suspect that the whole thing was a kind of joke that adults played on children. Then, underneath everything else, he caught it: a faint pucker in the cloth behind the needle. Mateo adjusted, so slightly that he was not sure he had moved at all, and then again, until at last the pattern of stars lined up corner to corner. He realized that he had been holding his breath, and he let it out slowly, half afraid that even so small a movement would undo what he had done.
-
-[11] By the time they finished, it was dark outside. On the drive home, his grandmother asked whether Mateo had been bored. Mateo considered lying. "At first," he admitted. Then he looked down at his hands, which still smelled faintly of cotton and pressed fabric. "Not at the end."
-
-[12] His grandmother laughed and turned up the radio, and for the rest of the drive Mateo found himself watching for a faint pucker in the cloth behind the needle in everything—in the hum of the engine, in the pattern of the road—without quite meaning to.
+[10] He lifted my blue tag off its hook, examined it for a moment in the morning light, and hung it carefully back up.
 
 **1.** The point of view from which the passage is told is best described as that of a:
 
-- A. third person narrator who relates the thoughts and feelings of many characters.
-- B. third person narrator who relates the thoughts and feelings of primarily one character.
-- C. first person narrator who recounts events that the narrator only heard about.
-- D. first person narrator who takes part in the events as they happen.
+- A. first-person narrator recalling, as an adult, his childhood.
+- B. first-person narrator limited to his eleven-year-old perspective.
+- C. third-person narrator describing a camper and a waterfront director.
+- D. first-person narrator who is the waterfront director.
 
 **2.** The passage as a whole can best be described as an exploration of:
 
-- F. a young person's growing appreciation for a skill through time spent with an expert.
-- G. an adult's return to a familiar place on the eve of its sale and what the place has meant.
-- H. a discovery that changes how a young person understands an older relative.
-- J. an ordinary object that takes on special importance to the person who owns it.
+- F. the strict safety rules of summer camps.
+- G. a shy boy’s struggle to make friends.
+- H. a boy’s lie quietly undone by a helpful adult.
+- J. a boy’s rivalry with the cousin he envies.
 
-**3.** Mateo's grandmother's comment about the thimble in paragraph 5 most strongly suggests that she values the tool's:
+**3.** It can reasonably be inferred that Gus’s invitation to the early swim in paragraph 6 indicates that he:
 
-- A. connection to a famous quilter.
-- B. modern design.
-- C. monetary value.
-- D. reliability and simplicity.
+- A. plans to report the narrator’s lie to his mother.
+- B. knows the narrator cannot swim and wants to help discreetly.
+- C. thinks the narrator is a strong swimmer needing a challenge.
+- D. needs help preparing the waterfront each morning.
 
-**4.** In paragraph 5, Mateo's grandmother's response to Mateo's remark about a computerized sewing machine can best be described as:
+**4.** In paragraph 4, the narrator’s response to the scheduled swim test can best be described as:
 
-- F. dry and unbothered.
-- G. boastful and exaggerated.
-- H. openly hostile.
-- J. long-winded and technical.
+- F. an honest confession to the camp nurse.
+- G. an open refusal to take part.
+- H. avoidance disguised as sudden illness.
+- J. eager, careful preparation for the test.
 
-**5.** In the opening paragraphs, Mateo is characterized as:
+**5.** In the passage, Gus is characterized as:
 
-- A. anxious to prove that the job can be trusted to a beginner.
-- B. reluctant to be there and eager for the day to end.
-- C. lonely and unsure of a place in a new town.
-- D. wistful about a place that is about to change hands.
+- A. strict and quick to punish rule breakers.
+- B. observant, patient, and discreet.
+- C. distracted and uninterested in the campers.
+- D. talkative and easily fooled by campers.
 
-**6.** According to the passage, Mateo's grandmother could tell that the stitches were pulling too tight by noticing:
+**6.** According to the passage, the narrator checked the Advanced box on the registration form because:
 
-- F. a faint pucker in the cloth behind the needle.
-- G. the hollow knock a finished loaf made when its bottom was tapped.
-- H. a slow wavering in the sound, like a ripple in water.
-- J. a faint flicker of the rim past the brake pad.
+- F. his cousin Teddy had checked it the year before.
+- G. a lifeguard at his pool had recommended it.
+- H. his mother said the advanced group was more fun.
+- J. he had passed a swimming test at school.
 
-**7.** One main point of the sixth paragraph is that:
+**7.** One main point of the third paragraph is that:
 
-- A. Mateo immediately understands why Mateo's grandmother works so carefully.
-- B. Mateo's grandmother works quickly so that they can leave early.
-- C. Mateo is impatient to try the work without help.
-- D. Mateo cannot yet notice what Mateo's grandmother notices and is discouraged by how much work remains.
+- A. each tag color determined where a camper could swim.
+- B. red-tag campers could not enter the lake at all.
+- C. the narrator traded his blue tag for a white one.
+- D. lifeguards assigned tags by each camper’s age.
 
-**8.** In the passage, the unfinished quilt is directly compared to:
+**8.** In the passage, the sensation of floating on his back is directly compared to:
 
-- F. a thimble worn thin at the tip.
-- G. a patient waiting to be seen.
-- H. a doctor.
-- J. a band of pale light.
+- F. a floating raft in deep water.
+- G. a mattress that might change its mind.
+- H. looking through a window.
+- J. an old baseball glove.
 
-**9.** The last paragraph most strongly suggests that:
+**9.** The last paragraph suggests that, by hanging the blue tag back up, Gus is indicating that:
 
-- A. Mateo's grandmother is disappointed in Mateo's work.
-- B. Mateo is annoyed by the music on the radio.
-- C. The afternoon has changed the way Mateo pays attention.
-- D. Mateo plans to stop helping Mateo's grandmother.
+- A. he did not see the narrator reach the raft.
+- B. the narrator must take the swim test next summer.
+- C. he will tell the camp director about the lie.
+- D. the narrator has finally earned his blue tag.
 
 ### INFORMATIONAL: Passage II
 
-*This passage, "Six Dots," was written for this practice test. In the early nineteenth century, only a handful of books existed for blind readers.*
+*This passage, adapted from a book about American documentary photography, was written for this practice test.*
 
-[1] In the early 1800s, the few books available to blind readers were printed in enormous raised versions of ordinary letters. A reader traced each letter with a fingertip, and because the letters had to be large enough to feel, a single book could fill several heavy volumes. The Royal Institute for Blind Youth in Paris, the first school of its kind, owned only a few dozen of these books, and its students read them slowly, often forgetting the beginning of a sentence before they reached its end.
+[1] Today a photograph of human suffering can travel around the world within minutes of being taken, appearing on millions of screens before anyone has learned the name of the person it depicts. In the 1930s the process was slower and far more deliberate, yet the questions it raised were remarkably similar to our own. No body of work raises them more sharply than the photographs Dorothea Lange made for the federal government during the Great Depression.
 
-[2] The Royal Institute itself was a damp, crowded building near the Seine, and its students lived with the conviction, widely shared at the time, that blindness confined a person to a narrow range of occupations. The school taught music and handcrafts such as chair caning and basket weaving, and its founder, Valentin Haüy, had been among the first to insist that blind children could be educated at all. Even so, the lack of books meant that most instruction was oral; students memorized what they were told because they had almost no way of reading it for themselves.
+[2] Lange had operated a successful portrait studio in San Francisco, photographing prosperous families, until the economic collapse drew her out into the streets. In 1933 she photographed a lone man in a battered hat leaning on a wooden rail near a breadline, a tin cup cradled between his arms, and the picture, later titled White Angel Breadline, announced a new direction in her work. Her images of the unemployed and of migrant workers brought her to the attention of Paul Taylor, an economist at the University of California, Berkeley, who was studying rural labor. The two collaborated on reports about the migrants arriving in California, later married, and in 1939 published a book together, An American Exodus.
 
-[3] The deeper problem was that raised letters were designed for the eye, not the hand. The curves and serifs that make a printed letter easy to recognize at a glance are difficult to distinguish by touch, and no amount of practice made reading them fast. Writing was harder still; a blind student had no practical way to produce raised letters at all, which meant that reading, for those who managed it, remained a one-way street.
+[3] In 1935 Lange joined the photographic unit of the Resettlement Administration, a New Deal agency that was absorbed into the new Farm Security Administration two years later. The unit was directed by Roy Stryker, a former economics instructor who believed that photographs could document rural poverty in ways that statistics could not and thereby build public support for federal relief programs. Stryker assembled a remarkable group of photographers, including Walker Evans, Arthur Rothstein, Russell Lee, and Marion Post Wolcott. He sent them across the country with detailed instructions about what to record, from eroded fields to crowded camps to the faces of the people living in them.
 
-[4] An unlikely solution came from the military. Charles Barbier, a former French army captain, had devised a system of raised dots and dashes that soldiers could read in the dark without lighting a lamp and revealing their position. The army found it too complicated, but in 1821 Barbier presented his "night writing" to the students in Paris. His code represented sounds rather than letters, used cells of up to twelve dots, and had no way to show punctuation or spelling, yet the students saw at once that dots were far easier to feel than lines.
+[4] The most famous picture of the entire project came almost by accident. In March 1936, driving home after weeks on the road, Lange passed a sign for a pea pickers’ camp near Nipomo, California, drove on for several miles, and then turned back. She found a woman and several of her children sheltering beneath a makeshift tent, made a handful of exposures in about ten minutes, and left. One of those frames, showing the woman with a hand raised to her face and two children turning away from the camera on either side of her, became known as Migrant Mother. It remains among the most reproduced photographs in American history.
 
-[5] Among those students was Louis Braille, who had lost his sight after an accident in his father's workshop at the age of three. Braille, then twelve, set about simplifying Barbier's code. By 1824 he had worked out the essentials of a system based on a cell of only six dots, arranged in two columns of three, small enough to be felt in its entirety by a single fingertip. He published a full description in 1829, including signs for punctuation and, later, for mathematics and music.
+[5] The woman’s name did not appear in Lange’s caption, and for more than four decades the public knew nothing about her. In the late 1970s a newspaper reporter located her. She was Florence Owens Thompson, then living in a mobile home in California, who said that she had never received any money from the picture and that she wished it had not been taken. Her family later recalled that she had felt the photograph turned her into a symbol of poverty while the details of her actual life, including her Cherokee heritage and her decades of hard work, went unrecorded. Lange, for her part, had worked within the conventions of a government project, in which the photographs belonged to the public and the subjects were treated less as individuals than as representatives of a national condition.
 
-[6] The genius of the six-dot cell lay in its economy. Two columns of three positions allow sixty-three possible patterns, enough for every letter of the alphabet, accented letters, numbers, and punctuation, yet each pattern is small enough to be read without moving the finger. Braille also recognized that a reading system must be a writing system, and his method could be produced by hand with a simple slate and a pointed stylus, pressing dots into paper from the back, so that students could take notes, write letters, and copy books for one another.
+[6] I first saw Migrant Mother as a teenager, printed in a history textbook beside a paragraph about crop prices, and I remember studying the woman’s face the way one studies a stranger glimpsed through a lit window at night, curious and slightly ashamed of my curiosity. Only years later did I learn her name, and the knowledge changed the picture for me. She stopped being an emblem and became a person who had been looked at by more people than she could ever have imagined, most of whom never wondered what she thought about it.
 
-[7] Acceptance was slow. Some teachers preferred raised letters precisely because sighted people could read them too, and for a time the system was actually discouraged at the school where it had been invented. Students continued to use it among themselves, passing it from older pupils to younger ones.
-
-[8] Braille himself did not live to see his system triumph. He spent most of his adult life as a teacher at the institute, where he was admired by his students, and he continued to refine his code, adding a method of writing that could be read by sighted correspondents. He suffered for years from tuberculosis and died in 1852 at the age of forty-three, still largely unknown outside the small world of the school.
-
-[9] The school officially adopted Braille's system in 1854, two years after his death, and from there it spread across Europe and eventually the world, though English-speaking countries argued for decades over competing versions before settling on a common code.
-
-[10] I first learned braille as an adult, haltingly, and what struck me most was not its cleverness but its modesty. Each cell is tiny; it asks the hand to do only what a hand can do well. There is something moving about an invention that succeeds not by impressing its users but by fitting them, and I suspect that is why a system devised by a twelve-year-old has outlasted nearly every attempt to replace it.
+[7] The tension that Thompson’s story reveals has not disappeared; if anything, it has intensified now that images circulate instantly and permanently. Photographers and editors today debate many of the same questions that Lange’s work raises, including whether a picture of hardship honors its subject or exploits her, and whether public sympathy justifies private exposure. Lange’s photographs persuaded a generation of Americans that rural poverty was real and urgent, an achievement that should not be minimized, but they also remind us that every image of suffering contains a person who did not choose to become a symbol.
 
 **10.** The main purpose of the passage is to:
 
-- F. argue that raised letters were a better system than braille.
-- G. describe daily life at a nineteenth-century school for the blind.
-- H. explain how a reading system based on raised dots was developed and eventually accepted.
-- J. compare the military codes used by several European armies.
+- F. criticize modern photographers for abandoning Lange’s standards.
+- G. explain Lange’s technical methods for photographing migrant workers.
+- H. examine Lange’s 1930s work and the ethics of photographing hardship.
+- J. argue that Stryker, not Lange, deserves credit for Migrant Mother.
 
 **11.** The main point of the third paragraph is that:
 
-- A. Raised letters were too expensive for most schools to buy.
-- B. Sighted teachers refused to learn raised letters.
-- C. Raised letters were difficult to read by touch and offered no practical way to write.
-- D. Blind readers preferred listening to books read aloud.
+- A. Stryker’s unit documented rural poverty to build support for relief.
+- B. Lange left the agency over disagreements with Stryker.
+- C. the unit’s photographers worked mainly near San Francisco.
+- D. Stryker personally took most of the project’s photographs.
 
-**12.** It can reasonably be inferred from the passage that students continued to use Braille's system before 1854 mainly because:
+**12.** It can reasonably be inferred from the passage that Florence Owens Thompson:
 
-- F. their teachers required it.
-- G. it was the only system sighted people could read.
-- H. they found it far more practical than the alternatives.
-- J. the army had adopted it.
+- F. met Lange again after the photograph became famous.
+- G. asked Lange to name her in the caption.
+- H. was paid by the government to be photographed.
+- J. felt the famous photograph neither helped her nor told her story.
 
-**13.** The information in the fourth paragraph primarily functions to:
+**13.** The information in paragraph 2 primarily functions to:
 
-- A. describe the main objection to Braille's system.
-- B. provide evidence that raised letters were faster to read.
-- C. explain where the idea of reading by raised dots came from.
-- D. explain why the army adopted night writing.
+- A. trace Lange’s shift from studio portraits to Depression documentary.
+- B. describe the founding of the Farm Security Administration.
+- C. explain how the Migrant Mother subject was later identified.
+- D. show that Paul Taylor taught Lange to photograph outdoors.
 
-**14.** The tenth paragraph differs from the rest of the passage in that it:
+**14.** The sixth paragraph differs from the rest of the passage in that it:
 
-- F. predicts how the subject will change in the future.
-- G. provides statistics that support the author's argument.
-- H. presents the author's personal reflection on braille.
-- J. describes opposition to a change in detail.
+- F. first identifies the woman in Migrant Mother.
+- G. recounts the author’s personal response to Migrant Mother.
+- H. describes Lange’s decision to turn back to the camp.
+- J. names the other photographers who worked with Lange.
 
-**15.** According to the passage, Barbier's original code differed from Braille's system in that Barbier's code:
+**15.** According to the passage, Lange came upon the camp near Nipomo when she:
 
-- A. was officially adopted in 1854.
-- B. included signs for music.
-- C. was printed in large raised letters.
-- D. used cells of up to twelve dots.
+- A. was gathering material for An American Exodus.
+- B. was sent there by Stryker with detailed instructions.
+- C. turned back after passing a pea pickers’ camp sign.
+- D. was searching for Florence Owens Thompson.
 
-**16.** In the passage, the author compares reading with raised letters, for those who managed it, to:
+**16.** In the passage, the author compares studying the woman’s face in the photograph to:
 
-- F. a one-way street.
-- G. a heavy volume.
-- H. a military code.
-- J. a lamp in the dark.
+- F. visiting a family in a mobile home.
+- G. studying a stranger glimpsed through a lit window.
+- H. walking through a crowded migrant camp.
+- J. reading a paragraph about crop prices.
 
-**17.** The author most likely mentions that soldiers could read night writing without lighting a lamp in order to:
+**17.** The author most likely mentions that a photograph today can appear on millions of screens within minutes in order to:
 
-- A. suggest that Barbier was himself blind.
-- B. explain the original purpose of Barbier's system.
-- C. show that the army preferred braille to raised letters.
-- D. emphasize how dangerous the school was at night.
+- A. contrast the 1930s with today while noting that ethical questions persist.
+- B. praise modern technology for reducing human suffering.
+- C. explain why Thompson was not identified until the 1970s.
+- D. argue that Lange’s photographs would be more famous today.
 
-**18.** As it is used in paragraph 10, the word *modesty* most nearly means:
+**18.** As it is used in paragraph 5, the word *conventions* most nearly means:
 
-- F. shyness.
-- G. simplicity.
-- H. decency.
-- J. humility.
+- F. formal meetings.
+- G. large public gatherings.
+- H. accepted practices.
+- J. international treaties.
 
 ### INFORMATIONAL: Passage III
 
-*Passage A, "Scoring the Poem," and Passage B, a personal essay, were written for this practice test.*
+*Passage A is adapted from an article about the landscape architect Frederick Law Olmsted. Passage B is adapted from a personal essay by a gardener who works in a city park. Both passages were written for this practice test.*
 
 **Passage A**
 
-[1] The poetry slam was invented in Chicago in the mid-1980s by Marc Smith, a construction worker and poet who had grown frustrated with readings at which poets mumbled into their manuscripts while audiences waited politely for the end. Smith's solution was to turn the reading into a competition. Poets performed their work, and judges chosen at random from the audience held up scores from zero to ten, often to loud approval or protest from everyone else in the room.
+[1] Frederick Law Olmsted, born in Hartford, Connecticut, in 1822, came to landscape design only after trying a remarkable number of other careers. He sailed to China as a young man, ran an experimental farm on Staten Island, and in the 1850s traveled through the slave states as a correspondent for the New-York Daily Times. His detailed accounts of Southern society sharpened his convictions about democracy and about the conditions in which ordinary people lived and worked.
 
-[2] The format spread quickly. Within a few years, slams were being held in cities across the United States, and in 1990 the first National Poetry Slam brought teams from several cities together. Today slams take place on every continent, and youth slam programs have introduced thousands of students to poetry as something to be spoken and heard rather than merely studied on the page.
+[2] In 1857 New York City was preparing to build a large public park in the middle of Manhattan, and Olmsted secured the post of superintendent of the site. Together with the English-born architect Calvert Vaux, he entered the competition to design the park, and their entry, called the Greensward Plan, won in 1858. One of its most admired features was a set of sunken transverse roads that carried crosstown traffic beneath the level of the park, so that carts and carriages would not disturb people strolling above.
 
-[3] Supporters argue that the slam has restored a connection between poetry and its audience that had weakened over the twentieth century, when much poetry came to be written primarily for other poets. A slam poem must reach listeners in a single hearing, and the immediate response of the crowd rewards clarity, rhythm, and emotional honesty.
+[3] Olmsted believed that a park was not a luxury but a necessity of urban life, and he wrote at length about its purpose. City dwellers, he argued, were worn down by noise, crowding, and constant vigilance, and broad pastoral scenery offered them relief that worked on the mind almost without their noticing. He also insisted that such landscapes should be open to every class of citizen, because a park where rich and poor walked side by side could serve as a daily rehearsal for democratic life.
 
-[4] Critics, including some poets, respond that the scoring rewards performance over substance, encouraging work that is loud and dramatic at the expense of subtlety. Smith himself has often said that the points are not the point, a phrase repeated at many slams as a reminder that the competition exists to draw people in, not to settle which poem is best.
+[4] Central Park was followed by a long series of commissions, many of them now regarded as masterpieces of the field. Olmsted and Vaux designed Prospect Park in Brooklyn, and Olmsted later shaped Boston’s chain of parks known as the Emerald Necklace, the grounds of the United States Capitol, and the site of the World’s Columbian Exposition held in Chicago in 1893. In an 1865 report on Yosemite Valley, he argued that government had a duty to preserve extraordinary scenery for all of the people, an idea that anticipated the national parks. Olmsted retired in 1895 and died in 1903, but the firm he had built continued under his son and stepson for decades afterward.
 
-[5] The rules of a slam are deliberately simple. Poems must usually be the performer's own work and must stay within a time limit, often three minutes; props, costumes, and musical accompaniment are generally forbidden, so that the words and the voice that delivers them must carry the performance on their own.
+[5] Historians have come to view Olmsted’s legacy with deep appreciation as well as some reservations, and both responses begin with how his parks were actually made. His landscapes look so natural that visitors often assume they were simply preserved, when in fact workers moved enormous quantities of earth and rock and planted vast numbers of trees to create them. The construction of Central Park also required the removal of earlier residents, including the inhabitants of Seneca Village, a community founded by free African Americans, many of whom owned their land, a reminder that even democratic ideals can carry hidden costs.
 
 **Passage B**
 
-[6] I was fifteen the first time I went to a slam, dragged by a friend who promised it would be over by nine, and I sat near the door so that I could leave. What I found instead changed my mind about a great many things.
+[6] Every morning from April through November I report to a tool shed near the northern end of a park that Frederick Law Olmsted laid out more than a century ago, and every morning I am reminded that his meadows do not maintain themselves. People who stroll past me tend to assume that the hills and thickets have always been there. They do not see the eight of us who keep them looking that way, or the trucks we park discreetly behind the maintenance yard fence before the first joggers arrive.
 
-[7] Like most kids, I had assumed that poetry slams were for other people, older people or people with some special talent or reason to care. Nobody in my family had ever suggested otherwise, and nothing in my experience had given me any reason to doubt it.
+[7] The work is unglamorous, repetitive, and, as far as I can tell, endless. In spring we pull invasive vines that would otherwise smother the native shrubs within a few seasons, and in summer we reseed the lawns that picnickers, soccer players, and dogs wear down to bare dirt. After every heavy storm we walk the slopes with long rakes, clearing leaves and gravel from the old drainage grates so that the paths do not wash out by the following morning. In autumn we haul leaves by the ton and prune the branches that storms have cracked before they can fall on a bench or a stroller.
 
-[8] Then I noticed a poet who forgot her lines halfway through, stood silent for a long moment, and was cheered louder than anyone else when she found her place. I could not have explained why it affected me so much, and I am not sure I can explain it now. I only remember that I stopped moving and stood there for a long time, and that when I was finally pulled away, I asked when we could come back.
+[8] I have read enough about Olmsted to know that he intended visitors to forget the city while they were in his parks, and I have come to think that they must also forget us. A woman once stopped me near the lake to say how lucky the city was that this patch of wilderness had survived, and I simply thanked her rather than explain that my crew had replanted the whole bank the previous spring. The illusion of untouched nature depends on labor that remains invisible, and I confess that I take a certain quiet pride in being part of a trick performed for millions of strangers.
 
-[9] I went back many times after that, first with my family and then on my own. By the time I was seventeen, I was helping out at the back room of a coffee shop on Grand Avenue, which until then had been, for me, a space usually reserved for chess players and people studying for exams. We wrote, rewrote, and rehearsed in front of one another until we could say our poems without looking at the page, and a senior who had competed in the city finals and gave notes so blunt that they were almost funny made it a personal mission to teach me everything I did not know, which was nearly everything.
+[9] Still, the visitors themselves are the best argument for what he built. On any warm afternoon I can count a dozen languages on the main lawn, along with retirees playing chess, teenagers sprawled on blankets, and office workers eating lunch on the grass in their good shoes. Nobody checks anyone’s income at the gate, and on afternoons like those I think the trick is worth the trouble.
 
-[10] What I came to love was less the thing itself than what happened around it: the audience snapped and shouted for poems by kids who barely spoke in class; I did not have a name for that feeling then. I am not sure I have one now.
+**19.** According to Passage A, the sunken transverse roads in the Greensward Plan were admired because they:
 
-[11] I am studying literature these days, and I sometimes try to explain to people why a poetry slam matters. I usually fail. The honest answer is that I was a kid who expected nothing, and I was given something, and I have spent a good part of my life since trying to pass it on.
+- A. kept crosstown traffic from disturbing park walkers.
+- B. let carriages reach the meadows more quickly.
+- C. drained rainwater from paths and lawns.
+- D. connected Central Park to Prospect Park.
 
-**19.** According to Passage A, Marc Smith created the poetry slam in part because he was frustrated with:
+**20.** As it is used in paragraph 3, the word *relief* most nearly means:
 
-- A. the cost of publishing poetry.
-- B. judges who favored famous poets.
-- C. readings at which poets mumbled and audiences waited for the end.
-- D. the lack of poetry taught in schools.
+- F. a substitute worker.
+- G. the elevation of land.
+- H. public financial assistance.
+- J. release from strain.
 
-**20.** As it is used in paragraph 3, the word *immediate* most nearly means:
+**21.** Based on Passage A, which statement best captures Olmsted’s beliefs about the purpose of public parks?
 
-- F. closely related.
-- G. instant.
-- H. nearest.
-- J. urgent.
+- A. Parks restore weary city dwellers and should serve every class.
+- B. Parks are luxuries only prosperous cities can afford.
+- C. Parks should be reserved mainly for wealthy citizens.
+- D. Parks matter chiefly because they raise property values.
 
-**21.** Based on Passage A, which statement best captures the relationship between scoring and the purpose of a slam?
+**22.** Which of the following details does the author of Passage B highlight as part of the crew’s work after heavy storms?
 
-- A. The scores are the most important result of every slam.
-- B. The scores are chosen by professional poets.
-- C. The scores are meant mainly to draw people in rather than to decide which poem is best.
-- D. The scores are meant to discourage dramatic performance.
+- F. Reseeding lawns worn down by picnickers and dogs
+- G. Clearing leaves and gravel from drainage grates
+- H. Pulling invasive vines from native shrubs
+- J. Moving earth and rock to reshape the hills
 
-**22.** Which of the following details does the author of Passage B highlight as the moment that changed the author's attitude?
+**23.** In the context of Passage B, the main point of the fourth paragraph of Passage B is that:
 
-- F. The audience cheering for a poet who had forgotten her lines
-- G. A conversation with a stranger
-- H. The cost of admission
-- J. The size of the final slam of the year
+- A. the variety of park visitors justifies the work of upkeep.
+- B. visitors should pay a fee for the park’s upkeep.
+- C. crowds keep the crew from working effectively.
+- D. the author prefers the park before visitors arrive.
 
-**23.** In the context of Passage B, the main point of the third paragraph is that the author:
+**24.** Based on Passage B, it can reasonably be inferred that the author regards the invisibility of the crew’s labor with:
 
-- A. was bored and eager to leave.
-- B. was more interested in the building than in the people.
-- C. was unexpectedly moved by a single sight.
-- D. was embarrassed by what other people were doing.
-
-**24.** Based on Passage B, it can reasonably be inferred that the author views that first experience as:
-
-- F. a disappointing experience.
-- G. a transformative experience.
-- H. significant in childhood but not in adulthood.
-- J. memorable but ultimately unimportant.
+- F. embarrassment that the park is not truly natural.
+- G. quiet satisfaction at sustaining an illusion that serves visitors.
+- H. bitter resentment that the public ignores the gardeners.
+- J. indifference, since the work is only seasonal.
 
 **25.** Compared to Passage A, Passage B focuses more on:
 
-- A. the author's personal experience with poetry slams.
-- B. the spread of slams to other countries.
-- C. the origins of the poetry slam.
-- D. debates about how poems are scored.
+- A. the events leading to Central Park’s design.
+- B. the communities displaced by Central Park.
+- C. the range of places Olmsted designed.
+- D. the ongoing work of keeping an Olmsted park looking natural.
 
 **26.** Which of the following elements of Passage B is NOT included in Passage A?
 
-- F. An account of the author's first experience of a poetry slam
-- G. A reference to poetry slams
-- H. A reference to young people performing poetry
-- J. A mention of audiences responding to poets
+- F. The removal of invasive plants threatening native shrubs
+- G. Parks used by people of many backgrounds
+- H. Olmsted’s hope that parks would relieve city strain
+- J. The idea that Olmsted’s landscapes only look natural
 
-**27.** The authors of both passages would most likely agree that poetry slams:
+**27.** The authors of both passages would most likely agree that:
 
-- A. should be judged by professional poets.
-- B. reward subtle poems over dramatic ones.
-- C. were more popular in the 1980s than they are today.
-- D. can make poetry more appealing to people who might otherwise ignore it.
+- A. Olmsted’s parks are no longer used as intended.
+- B. Olmsted’s parks were built on never-inhabited land.
+- C. Olmsted’s parks look natural because of deliberate human effort.
+- D. Olmsted cared more about appearance than about users.
 
 ### INFORMATIONAL: Passage IV
 
-*This passage, "The Restless Floor of the Sea," was written for this practice test. The theory of plate tectonics holds that Earth's outer shell is divided into large plates that move slowly over time.*
+*This passage was written for this practice test. It reviews the evidence that many birds rely on their sense of smell.*
 
-[1] For centuries, geologists assumed that the continents had always occupied the same positions, since no one could imagine a force strong enough to move them. To explain why similar fossils appeared on continents separated by oceans, they proposed long-vanished land bridges that had supposedly sunk beneath the sea, though no trace of such bridges had ever been found on the ocean floor.
+[1] In the 1930s, according to a story ornithologists still enjoy repeating, engineers at a California oil company noticed something peculiar about their gas pipelines. Natural gas is odorless, so the company added ethyl mercaptan, a compound that smells strongly of rotting flesh, to make leaks detectable. Workers soon observed that turkey vultures congregated wherever gas was escaping, circling above leaks that no person had yet located.
 
-[2] The same assumption shaped explanations of mountains. Many geologists believed that the planet had been slowly cooling and contracting since its formation, wrinkling its crust the way the skin of a drying apple wrinkles, and that mountain ranges were the folds produced by this shrinking.
+[2] The vultures were accomplishing something that, for more than a century, many biologists had assumed birds could scarcely do at all. Birds were regarded as creatures of sight and sound, and that assumption seemed confirmed in the 1820s, when John James Audubon, the celebrated painter of American birds, reported a pair of experiments. Vultures, he wrote, ignored a decaying carcass concealed beneath brush, yet they attacked a deer skin filled with dry grass that merely looked like an animal. His experiments were later criticized, partly because the birds he tested may have been black vultures, a species that hunts largely by sight, but his conclusion hardened into textbook wisdom.
 
-[3] In 1912, Alfred Wegener, a German scientist who studied weather and climate, proposed instead that the continents had once been joined and had slowly drifted apart. He pointed to the way the coastlines of South America and Africa fit together and to identical fossil reptiles found on both. Most geologists rejected the idea, chiefly because Wegener could not explain what force could push continents through solid rock.
+[3] The first substantial evidence against that wisdom came from anatomy, and it was assembled by an unlikely investigator. Betsy Bang, a medical illustrator at Johns Hopkins who began dissecting birds out of personal curiosity, examined the olfactory bulb, the region of the brain that first processes signals from the nose. In a 1968 study with the neurologist Stanley Cobb, she compared the size of that bulb with the size of the rest of the brain in more than a hundred species. Songbirds had tiny bulbs, but turkey vultures, kiwis, and the seabirds known as tubenoses had bulbs so large that it was difficult to believe they served no purpose.
 
-[4] Wegener was not a geologist by training, and many specialists resented an outsider's attempt to overturn the foundations of their field. He died in 1930 on an expedition across the Greenland ice sheet, decades before his central idea was vindicated, though in a form that differed considerably from the one he had proposed.
+[4] A second line of evidence came from behavior. In the 1960s the ornithologist Kenneth Stager, investigating the pipeline story, demonstrated that turkey vultures were attracted to ethyl mercaptan released into the air. Later experiments showed that the birds could locate carcasses hidden under a forest canopy, where eyesight is of little use. Kiwis, flightless birds of New Zealand that forage at night, proved to have nostrils at the very tip of their long bills, an arrangement that allows them to detect earthworms beneath the leaf litter.
 
-[5] The decisive evidence came from the ocean floor, which was almost entirely unmapped in Wegener's lifetime. In the early 1950s, Marie Tharp, a geologist who turned depth soundings into maps, noticed a deep valley running along the crest of the Mid-Atlantic Ridge, a feature suggesting that the sea floor was being pulled apart there. Her colleagues were skeptical at first, but further soundings confirmed the valley's existence along the length of the ridge.
+[5] The third line, and in some respects the most surprising, came from chemistry at sea. Tubenoses, the group that includes albatrosses, petrels, and shearwaters, forage across vast expanses of open ocean that appear featureless to a human observer. In the 1990s the biologist Gabrielle Nevitt began investigating how these birds find food there, and she concentrated on dimethyl sulfide, or DMS. This gas is released when phytoplankton, the microscopic drifting algae of the ocean, are damaged, especially when krill and other tiny animals graze on them, so a plume of DMS marks a place where the birds’ prey is concentrated.
 
-[6] Tharp worked largely from data collected by others, since women were at that time not permitted aboard many research vessels. Her painstaking method involved plotting thousands of depth readings by hand and drawing the shape of the ocean floor between them, producing maps that revealed mountain ranges and valleys no human eye had ever seen.
+[6] Nevitt and her colleagues found that many tubenoses were attracted to slicks of DMS released on the ocean surface, and that the strength of the response varied among species. To a petrel, she proposed, the ocean is not a blank expanse but a shifting landscape of smells, with peaks of odor rising over the places where food accumulates. Later research raised a troubling implication, because floating plastic that becomes coated with algae also emits DMS, which may help explain why so many seabirds swallow plastic debris.
 
-[7] In 1963, researchers studying the magnetism of the sea floor reported that the rock on either side of the ridge was arranged in matching stripes. As molten rock rose at the ridge and cooled, it recorded the direction of Earth's magnetic field, which reverses periodically; as the new floor spread outward, it carried that record with it, producing mirror-image bands on both sides of the ridge.
+[7] Together, these three kinds of evidence overturned an assumption that had persisted for generations, although the reversal was gradual rather than sudden. Researchers now recognize that the sense of smell varies enormously among birds, being minor in some species and essential in others. Its long neglect, many of them argue, reflected the limitations of the scientists more than the limitations of the birds, since humans, being intensely visual animals themselves, had assumed that birds must navigate the world in the same way.
 
-[8] The magnetic evidence fit a hypothesis advanced a few years earlier by the geologist Harry Hess, who had proposed that hot material rises beneath the ridges, creates new crust, and spreads away from them, while old crust sinks back into the interior along deep ocean trenches.
+**28.** In the context of the passage, how does Bang’s finding that turkey vultures have large olfactory bulbs relate to the idea that these birds use their sense of smell?
 
-[9] By the end of the 1960s, most geologists had accepted a new theory, plate tectonics, in which Earth's surface is broken into rigid plates that move over a hotter, more pliable layer beneath.
+- F. The finding confirms the idea.
+- G. The finding suggests the idea is accurate.
+- H. The finding supports the idea in some ways but not others.
+- J. The finding does not support the idea.
 
-[10] The theory explained a great deal at once: why most earthquakes and volcanoes occur along narrow belts, why great mountain ranges such as the Himalayas rise where continents collide, and why the oldest rocks of the ocean floor are far younger than the oldest rocks on land.
+**29.** Which of the following statements best summarizes Audubon’s experiments as they are presented in the second paragraph?
 
-[11] Today satellite measurements show plates moving a few centimeters each year, about as fast as fingernails grow, and geologists continue to debate exactly which forces drive them, a reminder that the evidence that redrew the map also raised new questions.
+- A. Vultures gathered above scented gas leaks.
+- B. Vultures ignored a hidden carcass but attacked a stuffed skin.
+- C. Vultures found carcasses hidden beneath a forest canopy.
+- D. Black and turkey vultures responded alike to a carcass.
 
-**28.** In the context of the passage, how does the discovery of matching magnetic stripes relate to the idea that the continents have always stayed in place?
+**30.** The main purpose of the fifth paragraph is to:
 
-- F. The discovery of matching magnetic stripes confirms the idea that the continents have always stayed in place.
-- G. The discovery of matching magnetic stripes suggests that the idea that the continents have always stayed in place is accurate.
-- H. The discovery of matching magnetic stripes supports the idea that the continents have always stayed in place in some ways and does not support it in others.
-- J. The discovery of matching magnetic stripes does not support the idea that the continents have always stayed in place.
+- F. explain how kiwis find earthworms at night.
+- G. describe Bang’s measurements of tubenose brains.
+- H. explain how dimethyl sulfide could guide seabirds to food.
+- J. show that floating plastic harms seabirds.
 
-**29.** Which of the following statements best summarizes Tharp's work as it is presented in the fifth paragraph?
+**31.** According to the passage, kiwis are able to detect earthworms partly because they have:
 
-- A. Tharp proved that land bridges had once connected the continents.
-- B. Tharp's maps revealed a valley that suggested the sea floor was being pulled apart.
-- C. Tharp discovered fossils on the ocean floor.
-- D. Tharp showed that the Mid-Atlantic Ridge was not a real feature.
+- A. an ability to sense dimethyl sulfide in soil.
+- B. nostrils at the tip of their long bills.
+- C. long bills that sense vibrations in leaf litter.
+- D. unusually large eyes for foraging at night.
 
-**30.** The main purpose of the seventh paragraph is to:
+**32.** In the context of the passage, the statement in paragraph 2 that Audubon’s birds may have been black vultures mainly serves to:
 
-- F. describe the methods Tharp used to make her maps.
-- G. argue that Wegener's evidence was mistaken.
-- H. explain why Earth's magnetic field reverses.
-- J. explain how magnetic stripes on the sea floor provided evidence of spreading.
+- F. note a possible flaw in experiments behind the textbook view.
+- G. praise Audubon’s accuracy as a bird painter.
+- H. explain why ethyl mercaptan was added to gas.
+- J. show that black vultures have the largest olfactory bulbs.
 
-**31.** According to the passage, most geologists rejected Wegener's proposal chiefly because:
+**33.** According to the passage, dimethyl sulfide is released when:
 
-- A. no fossils had been found on both continents.
-- B. he had studied weather rather than rocks.
-- C. the coastlines of South America and Africa do not fit together.
-- D. he could not explain what force could move the continents.
+- A. natural gas escapes from leaking pipelines.
+- B. phytoplankton are damaged, as by grazing krill.
+- C. carcasses decay beneath a forest canopy.
+- D. seabirds feed on fish near the surface.
 
-**32.** In the context of the passage, the statement in the first paragraph that they proposed long-vanished land bridges mainly serves to:
+**34.** In the context of the passage, the detail that floating plastic coated with algae emits DMS provides support for the claim that:
 
-- F. describe the evidence Tharp found on the sea floor.
-- G. suggest that land bridges still exist.
-- H. prove that the continents were once joined.
-- J. show how geologists explained the fossil evidence without moving the continents.
+- F. tubenoses have smaller olfactory bulbs than songbirds.
+- G. seabirds find food at sea mainly by sight.
+- H. the cue guiding seabirds to food may also mislead them.
+- J. only healthy phytoplankton release DMS.
 
-**33.** According to the passage, Marie Tharp was:
+**35.** According to the passage, in the 1930s turkey vultures were observed gathering:
 
-- A. a physicist who studied Earth's magnetic field.
-- B. a satellite engineer.
-- C. a geologist who turned depth soundings into maps.
-- D. a German scientist who studied weather and climate.
+- A. around a deer skin filled with dry grass.
+- B. over slicks of DMS on the ocean surface.
+- C. above leaks in gas pipelines.
+- D. near a carcass concealed beneath brush.
 
-**34.** In the context of the passage, the detail that rock on either side of the ridge was arranged in matching stripes provides support for the claim that:
+**36.** Based on the passage, the phrase “a shifting landscape of smells” (paragraph 6) is most likely meant to be read:
 
-- F. land bridges once connected South America and Africa.
-- G. Earth's magnetic field has always pointed in the same direction.
-- H. new sea floor forms at the ridge and spreads outward.
-- J. the continents have never moved.
-
-**35.** According to the passage, the report of matching magnetic stripes was made in:
-
-- A. 1912.
-- B. 1952.
-- C. 1963.
-- D. 1969.
-
-**36.** Based on the passage, the phrase "redrew the map" (last paragraph) is most likely meant to be read:
-
-- F. literally; the continents moved during the 1960s.
-- G. figuratively; the evidence changed scientists' understanding of Earth's surface.
-- H. figuratively; the evidence was later shown to be false.
-- J. literally; mapmakers redrew the borders between countries.
+- F. figuratively; it implies the changing ocean confuses seabirds.
+- G. literally; it refers to the islands where petrels nest.
+- H. figuratively; it describes odors that give the ocean usable structure.
+- J. literally; it describes waves carrying floating plastic.
 
 *End of Test 3.*
 

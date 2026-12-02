@@ -35,7 +35,7 @@ python tools/build_reference_profile.py QUESTIONS.pdf ANSWER_KEY.pdf
   (easy one-step items first, multi-step algebra, geometry and probability
   later).
 
-## Latest comparison (30 generated forms)
+## Latest comparison (30 generated forms, Reading from the passage library)
 
 ```
 Comparison of 30 generated forms with d2e0bafd-25MC1_Enhanced_ACT_Just_Questions.pdf
@@ -53,13 +53,13 @@ Comparison of 30 generated forms with d2e0bafd-25MC1_Enhanced_ACT_Just_Questions
     grammar            ref   20   gen  20.1
     transition         ref    5   gen   4.7
     redundancy         ref    4   gen   5.0
-    goal               ref    4   gen   4.1
     delete             ref    4   gen   2.9
-    placement          ref    3   gen   3.1
+    goal               ref    4   gen   4.1
     add                ref    3   gen   3.4
-    precision          ref    2   gen   1.8
-    pattern            ref    2   gen   1.7
+    placement          ref    3   gen   3.1
     tone               ref    2   gen   1.7
+    pattern            ref    2   gen   1.7
+    precision          ref    2   gen   1.8
     revise             ref    1   gen   0.7
     other              ref    0   gen   0.9
 
@@ -71,27 +71,27 @@ Comparison of 30 generated forms with d2e0bafd-25MC1_Enhanced_ACT_Just_Questions
 
 == READING
   questions                    ref   36.00   gen   36.00
-  stem words (mean)            ref   17.58   gen   14.60
-  option words (mean)          ref    7.80   gen    7.50
-  passage words (mean)         ref  787.00   gen  688.39
-  passage avg_sentence_len (mean) ref   25.56   gen   23.22
-  passage fk_grade (mean)      ref   11.89   gen   10.51
-  passage long_word_pct (mean) ref   22.15   gen   21.59
+  stem words (mean)            ref   17.58   gen   14.82
+  option words (mean)          ref    7.80   gen    7.26
+  passage words (mean)         ref  787.00   gen  766.88
+  passage avg_sentence_len (mean) ref   25.56   gen   25.40
+  passage fk_grade (mean)      ref   11.89   gen   11.88
+  passage long_word_pct (mean) ref   22.15   gen   23.77
   categories: KID ref 13 gen 13.0, CS ref 9 gen 9.0, IKI ref 5 gen 5.0
   question styles (count per form):
     detail             ref    7   gen   7.0
-    other              ref    4   gen   4.0
     paragraph_main     ref    4   gen   4.0
     inference          ref    4   gen   4.0
+    other              ref    4   gen   4.0
     function           ref    4   gen   4.0
     comparison         ref    3   gen   3.0
-    summary            ref    2   gen   2.0
     vocab              ref    2   gen   2.0
+    summary            ref    2   gen   2.0
     main_idea          ref    2   gen   2.0
-    point_of_view      ref    1   gen   1.0
-    characterization   ref    1   gen   1.0
-    literal            ref    1   gen   1.0
     relationship       ref    1   gen   1.0
+    literal            ref    1   gen   1.0
+    characterization   ref    1   gen   1.0
+    point_of_view      ref    1   gen   1.0
 
 == SCIENCE
   questions                    ref   40.00   gen   40.00
@@ -100,30 +100,28 @@ Comparison of 30 generated forms with d2e0bafd-25MC1_Enhanced_ACT_Just_Questions
   categories: IOD ref 16 gen 15.2, SIN ref 9 gen 8.9, EMI ref 9 gen 9.9
   question styles (count per form):
     calculate          ref   11   gen   8.0
-    other              ref    5   gen   6.9
-    claim              ref    5   gen   4.7
     viewpoint          ref    5   gen   5.6
+    claim              ref    5   gen   4.7
+    other              ref    5   gen   6.9
     design             ref    4   gen   6.3
     outside            ref    4   gen   3.8
     interpolate        ref    3   gen   0.8
     trend              ref    2   gen   1.0
     read_data          ref    1   gen   2.8
 
-== ANSWER LETTERS: A ref 19 gen 21.2, B ref 18 gen 22.0, C ref 23 gen 23.3, D ref 22 gen 19.5, F ref 18 gen 20.0, G ref 14 gen 21.3, H ref 16 gen 23.7, J ref 27 gen 20.0
+== ANSWER LETTERS: A ref 19 gen 20.8, B ref 18 gen 23.0, C ref 23 gen 23.1, D ref 22 gen 19.1, F ref 18 gen 20.0, G ref 14 gen 22.1, H ref 16 gen 24.3, J ref 27 gen 18.7
 == MATH topic-by-position match with reference ramp (form 1): 42/45
 ```
 
 ## Known gaps
 
-* Reading passages match the reference question mix passage by passage
-  (`actgen/reading/engine.py: PASSAGE_STYLES`, enforced by
-  `tests/test_reading.py`).  They average ~690 words vs. ~790 and read at
-  about grade 10.5 vs. 11.9: within 15%, still slightly shorter and easier.
-* Informational Reading passages come from curated topic banks (6 humanities,
-  5 paired, 6 natural science) so their facts stay accurate; two forms that
-  draw the same topic share facts, though openings, optional paragraphs and
-  phrasing differ.  Literary narratives are fully compositional (7 plots ×
-  16 settings × 2 narrators × casts) and share almost no wording.
+* Reading passages come from a library of 40 individually written passages
+  (10 per passage type; `actgen/data/library/`), each validated by
+  `python -m actgen.reading.check_library`. Passage length, sentence length,
+  reading level, answer-choice length, question styles and reporting
+  categories all match the reference within 16%. The library supports about
+  10 tests without repeats; after that, `--reading-source auto` uses a local
+  model if one is running, otherwise the rule-based composer.
 * Underlined portions in English are a little shorter than on the real test
   (shorter answer choices).
 * Math figures (Venn diagram, hexagon, cylinder) are described in words or

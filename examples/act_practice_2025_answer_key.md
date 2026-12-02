@@ -109,42 +109,42 @@
 
 | # | Answer | Category |
 | --- | --- | --- |
-| 1 | B | Not scored |
-| 2 | F | Not scored |
-| 3 | D | Not scored |
-| 4 | F | Not scored |
+| 1 | A | Not scored |
+| 2 | H | Not scored |
+| 3 | B | Not scored |
+| 4 | H | Not scored |
 | 5 | B | Not scored |
 | 6 | F | Not scored |
-| 7 | D | Not scored |
+| 7 | A | Not scored |
 | 8 | G | Not scored |
-| 9 | C | Not scored |
+| 9 | D | Not scored |
 | 10 | H | CS |
-| 11 | C | KID |
-| 12 | H | KID |
-| 13 | C | CS |
-| 14 | H | CS |
-| 15 | D | KID |
-| 16 | F | KID |
-| 17 | B | CS |
-| 18 | G | CS |
-| 19 | C | KID |
-| 20 | G | CS |
-| 21 | C | KID |
-| 22 | F | KID |
-| 23 | C | KID |
+| 11 | A | KID |
+| 12 | J | KID |
+| 13 | A | CS |
+| 14 | G | CS |
+| 15 | C | KID |
+| 16 | G | KID |
+| 17 | A | CS |
+| 18 | H | CS |
+| 19 | A | KID |
+| 20 | J | CS |
+| 21 | A | KID |
+| 22 | G | KID |
+| 23 | A | KID |
 | 24 | G | KID |
-| 25 | A | IKI |
+| 25 | D | IKI |
 | 26 | F | IKI |
-| 27 | D | IKI |
-| 28 | J | IKI |
+| 27 | C | IKI |
+| 28 | G | IKI |
 | 29 | B | KID |
-| 30 | J | CS |
-| 31 | D | KID |
-| 32 | J | CS |
-| 33 | C | KID |
+| 30 | H | CS |
+| 31 | B | KID |
+| 32 | F | CS |
+| 33 | B | KID |
 | 34 | H | IKI |
 | 35 | C | KID |
-| 36 | G | CS |
+| 36 | H | CS |
 
 ## Science
 
