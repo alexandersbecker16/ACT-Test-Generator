@@ -10,10 +10,18 @@ from .reading import engine as reading
 from .science import engine as science
 
 
-def generate(seed: int | None = None, sections=("english", "math", "reading", "science")) -> Test:
+def generate(seed: int | None = None, sections=("english", "math", "reading", "science"),
+             reading_source: str = "library", model: str | None = None, url: str | None = None,
+             track: bool | None = None, log=print) -> Test:
+    """Build a test.  Without a seed, library passages already seen are avoided (tracked in ~/.actgen)."""
+    if track is None:
+        track = seed is None
     seed = random.randrange(1, 10**9) if seed is None else seed
+    from functools import partial
     builders = {"english": english.build_section, "math": math_.build_section,
-                "reading": reading.build_section, "science": science.build_section}
+                "reading": partial(reading.build_section, source=reading_source, track=track, model=model, url=url,
+                                   log=log),
+                "science": science.build_section}
     out = []
     for i, name in enumerate(sections):
         # each section gets its own stream so changing one generator does not reshuffle the others

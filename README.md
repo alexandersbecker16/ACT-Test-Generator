@@ -1,10 +1,11 @@
 # ACT Test Generator
 
 Generates complete, full-length ACT-style practice tests (English, Mathematics,
-Reading, and Science) **algorithmically**. No language model, no API calls, and
-no bank of pre-written questions: every passage, question, answer choice, data
-table, and graph is composed at run time from rules, models, and vocabulary.
-Pure Python standard library; one test takes about 10 ms.
+Reading, and Science). **No API calls and no usage tokens**: English, Math and
+Science are composed at run time from rules and models, and Reading passages
+come from a library of individually written passages (optionally topped up by
+a free language model running on your own computer). Pure Python standard
+library; one test takes well under a second.
 
 ```
 python -m actgen --seed 42 --pdf
@@ -24,8 +25,36 @@ style and difficulty were matched against an official practice form.
 |---|---|---|
 | **English** | 6 essays (profile, local history, personal narrative, argument, nature, craft) with underlined items | A random "world" (person, field, town, dates, obstacle, outcome) is realized through sentence templates that mark testable *slots*. Each slot knows its correct form and **derives errors by rule**: verb agreement and tense from a conjugation engine, comma splices and fused sentences at clause joins, broken nonessential-clause punctuation, pronoun case, apostrophes, informal or imprecise word choices, redundant phrasing, illogical transitions. Passage-level items (add a sentence, delete a phrase, sentence placement with Points A–D, writer's purpose) come from paragraph metadata. |
 | **Math** | 45 problems on the reference form's topic ramp | 50 parameterized generators draw new numbers, compute the answer exactly (with `fractions`), and build distractors from the specific mistakes students make (sign errors, inverted ratios, missing a step, unsimplified radicals). The key's position is randomized. |
-| **Reading** | Literary narrative, informational (humanities), paired passages, informational (natural science) | The literary narrative is composed from a plot archetype (apprenticeship, last day before a sale, a lucky object, a costly mistake, a competition, a discovered secret, a newcomer), one of 16 settings, a first- or third-person narrator and a cast, so the story itself changes from form to form, not just the names. Informational passages are built from curated, well-documented topic banks, each topic with its own paragraphs, varied openings, optional paragraphs and phrasing. Each passage's 9 questions follow the reference form's question mix for that passage (point of view, main idea, paragraph function, detail, inference, vocabulary in context, comparison, figurative language) and are tied to specific paragraphs. |
+| **Reading** | Literary narrative, informational (humanities), paired passages, informational (natural science) | Passages come from a library of complete, individually written passages (see below), each with nine questions in the reference form's question order for that passage (point of view, main idea, paragraph function, detail, inference, vocabulary in context, comparison, figurative language). Every library passage is checked by `python -m actgen.reading.check_library`. |
 | **Science** | 2 data-representation, 1 conflicting-viewpoints, 4 research-summary passages | Experiments are run on small models of real phenomena (enzyme activity, pendulums, seedling growth, brine-shrimp hatching, ...) with realistic noise to produce tables and SVG graphs. Questions are computed from the data (trends, interpolation, ratios, averages, controlled and dependent variables, predictions). Viewpoint questions are computed from a claim matrix. |
+
+## Where Reading passages come from
+
+| `--reading-source` | What you get |
+|---|---|
+| `auto` (default) | Hand-written library passages you have not seen yet. Once a passage type is used up, a local model if one is running, otherwise the rule-based composer. |
+| `library` | Always the hand-written library (passages may repeat once it is used up). |
+| `local` | New passages written by a model on your own computer via [Ollama](https://ollama.com); each one must pass the same checks as the library before it is used. |
+| `procedural` | The rule-based composer (combines a plot, setting and narrator; curated facts for nonfiction). |
+
+Without `--seed`, used library passages are remembered in `~/.actgen/used.json`
+so you do not see the same passage twice; `--library-status` shows what is left
+and `--reset-library` clears the history. With `--seed`, the form is
+reproducible and nothing is recorded.
+
+To use a local model (free, no account, runs offline after the download):
+
+```
+# install Ollama from https://ollama.com, then:
+ollama pull llama3.1:8b
+python -m actgen --reading-source local
+```
+
+A local model takes a few minutes per test on a typical laptop and writes less
+polished passages than the library; drafts that fail the checks are sent back
+for correction, and the library is used if the model keeps failing.
+
+To add passages to the library, follow [`docs/LIBRARY_FORMAT.md`](docs/LIBRARY_FORMAT.md).
 
 ## Usage
 

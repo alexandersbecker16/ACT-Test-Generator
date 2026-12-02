@@ -315,8 +315,45 @@ def discovery(rng) -> Passage:
 
 # =============================================================================== section
 
-def build_section(rng) -> Section:
-    passages = [literary(rng), history(rng), paired(rng), discovery(rng)]
+SOURCES = ("auto", "library", "local", "procedural")
+
+
+def build_section(rng, source: str = "library", track: bool = False, model: str | None = None,
+                  url: str | None = None, log=print) -> Section:
+    """Build the Reading section.
+
+    source:
+      * ``library``    – hand-written passages (default); procedural only if the library is empty.
+      * ``auto``       – unused library passages first; once a passage type has been used up
+                         (tracked across runs), a local model if one is running, else procedural.
+      * ``local``      – a model running on this computer (see :mod:`local_model`); falls back to the library.
+      * ``procedural`` – the rule-based composer in this module.
+    """
+    from . import library, local_model
+    builders = [literary, history, paired, discovery]
+    passages = []
+    local_ok = None
+    for pos, kind in enumerate(library.KINDS):
+        p = None
+        want_local = source == "local" or (source == "auto" and track and library.remaining(kind) == 0)
+        if want_local:
+            if local_ok is None:
+                local_ok = local_model.available(url or local_model.DEFAULT_URL)
+                if not local_ok:
+                    log("local model not reachable (is Ollama running?); using the passage library instead")
+            if local_ok:
+                log(f"asking the local model for Passage {'I II III IV'.split()[pos]}...")
+                item = local_model.write_passage(pos, rng, model=model or local_model.DEFAULT_MODEL,
+                                                 url=url or local_model.DEFAULT_URL, log=log)
+                if item:
+                    p = library.to_passage(item, pos, rng)
+        if p is None and source != "procedural" and not (source == "auto" and track and library.remaining(kind) == 0):
+            item = library.choose(kind, rng, track)
+            if item:
+                p = library.to_passage(item, pos, rng)
+        if p is None:
+            p = builders[pos](rng)
+        passages.append(p)
     n = 1
     for k, p in enumerate(passages):
         p.title = f"Passage {'I II III IV'.split()[k]}"
