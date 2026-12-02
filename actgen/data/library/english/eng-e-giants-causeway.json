@@ -1,0 +1,136 @@
+{
+ "id": "eng-e-giants-causeway",
+ "title": "The Road the Giant Built",
+ "genre": "nature",
+ "length": "long",
+ "paragraphs": [
+  "According to an old Irish legend, the giant Finn McCool built a stone road across the sea so that he could reach Scotland and confront a rival. In the most popular version of the tale, that rival, terrified by Finn’s cunning, fled back to Scotland and tore up the road behind him, leaving only fragments on either shore. The ⟦U 1|legends⟧ most persuasive “evidence” lies along the coast of County Antrim, in Northern Ireland, where roughly 40,000 columns of dark rock ⟦U 2|are kind of on⟧ the shoreline and step down into the waves. Most of the columns have six sides, though some have four, five, seven, or eight, and they fit together so tightly that ⟦U 3|visitors, often compare⟧ the site to an enormous honeycomb.",
+  "Geologists, ⟦U 4|however⟧, tell a different story. Roughly 50 to 60 million years ago, this region was the scene of intense volcanic activity, as molten rock welled up through fissures in the earth and spread across the landscape in thick sheets. As the lava cooled, it contracted and cracked. ⟦BOX 5⟧ The process resembles something far more familiar⟦U 6|: the⟧ network of cracks that forms in a mud puddle as it dries in the sun. Because the cracks ⟦U 7|spreads⟧ downward as cooling continued, the rock eventually split into long, nearly vertical columns, the tallest of which stand about twelve meters high.",
+  "Similar columns occur elsewhere, including on the Scottish island of Staffa, across the sea to the northeast. Storytellers ⟦U 8|naturally and of course⟧ took this as proof that Finn’s road had once spanned the entire channel. Today the causeway, which UNESCO named a World Heritage Site in ⟦U 9|1986 draws⟧ visitors who come to admire both explanations: the one written in rock and the one passed down in story."
+ ],
+ "questions": [
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "legend’s",
+    "legends’",
+    "legend"
+   ],
+   "answer": 1,
+   "category": "CSE",
+   "explanation": "The singular possessive “legend’s” shows that the evidence belongs to one legend."
+  },
+  {
+   "stem": "Which choice is clearest and most precise in context?",
+   "choices": [
+    "NO CHANGE",
+    "happen along",
+    "crowd together along",
+    "are sort of near"
+   ],
+   "answer": 2,
+   "category": "KLA",
+   "explanation": "“Crowd together along” precisely describes the densely packed columns lining the shore."
+  },
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "visitors often, compare",
+    "visitors often compare",
+    "visitors; often compare"
+   ],
+   "answer": 2,
+   "category": "CSE",
+   "explanation": "No punctuation should separate the subject “visitors” from its verb “compare.”"
+  },
+  {
+   "stem": "Which transition word or phrase is most logical in context?",
+   "choices": [
+    "NO CHANGE",
+    "therefore",
+    "for instance",
+    "in addition"
+   ],
+   "answer": 0,
+   "category": "POW",
+   "explanation": "“However” marks the contrast between the legend and the geologists’ scientific explanation."
+  },
+  {
+   "stem": "At this point, the writer is considering adding the following accurate sentence:",
+   "quote": "The nearby village of Bushmills is home to a well-known whiskey distillery.",
+   "stem_after": "Should the writer make this addition here?",
+   "choices": [
+    "Yes, because it helps readers locate the causeway on a map.",
+    "Yes, because it suggests why the region attracts so many visitors.",
+    "No, because it interrupts the paragraph’s explanation of how the columns formed.",
+    "No, because it contradicts the essay’s claim that the causeway is in County Antrim."
+   ],
+   "answer": 2,
+   "category": "POW",
+   "explanation": "A detail about a distillery is unrelated to the geological process the paragraph describes."
+  },
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "; the",
+    ", which the",
+    ". The"
+   ],
+   "answer": 0,
+   "category": "CSE",
+   "explanation": "A colon correctly introduces the phrase that identifies the familiar thing the process resembles."
+  },
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "spreading",
+    "has spread",
+    "spread"
+   ],
+   "answer": 3,
+   "category": "CSE",
+   "explanation": "The plural subject “cracks” and the past-tense context require the past-tense verb “spread.”"
+  },
+  {
+   "stem": "Which choice is least redundant in context?",
+   "choices": [
+    "NO CHANGE",
+    "naturally, as was obvious,",
+    "of course and naturally",
+    "naturally"
+   ],
+   "answer": 3,
+   "category": "KLA",
+   "explanation": "“Naturally” and “of course” mean the same thing here, so only one is needed."
+  },
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "1986, draws",
+    "1986; draws",
+    "1986: draws"
+   ],
+   "answer": 1,
+   "category": "CSE",
+   "explanation": "A comma is needed to close the nonessential clause that begins after “causeway.”"
+  },
+  {
+   "stem": "Suppose the writer’s primary purpose had been to explain how a well-known natural landmark was formed. Would this essay accomplish that purpose?",
+   "whole": true,
+   "choices": [
+    "No, because the essay focuses mainly on the legend of Finn McCool.",
+    "Yes, because it describes how cooling lava contracted and cracked into the columns visitors see today.",
+    "Yes, because it compares the causeway with every other column formation in the world.",
+    "No, because the essay never explains why the columns have the shapes they do."
+   ],
+   "answer": 1,
+   "category": "POW",
+   "explanation": "The second paragraph explains in detail how cooling and cracking lava produced the columns."
+  }
+ ]
+}

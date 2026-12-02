@@ -1,0 +1,136 @@
+{
+  "id": "eng-g-crossword-puzzle",
+  "title": "A Diamond of Empty Squares",
+  "genre": "history",
+  "length": "long",
+  "paragraphs": [
+    "On December 21, 1913, readers who opened Fun, the Sunday puzzle section of the New York World, found something they had never encountered before. Arthur Wynne, ⟦U 1|a journalist born in Liverpool, England⟧ had arranged a grid of empty squares in the shape of a diamond and supplied a list of numbered clues. Solvers wrote one letter in each square so that the answers, reading both across and down, interlocked with one another.",
+    "Wynne called his creation a “Word-Cross.” ⟦U 2|Within a few weeks,⟧ the two halves of the name had been reversed, and the word crossword descends from that switch. ⟦BOX 3⟧ The puzzle soon became a fixture of the paper, and readers began mailing in grids of their own.",
+    "For roughly a decade, though, the crossword remained ⟦U 4|something⟧. Then, in 1924, two young publishers, Richard Simon and Max Schuster, ⟦U 5|decided and resolved⟧ that their first book would be a collection of crosswords. The volume, ⟦U 6|which was sold with a pencil attached,⟧ ⟦U 7|were⟧ an enormous success, and within months the country was in the grip of a craze. Puzzle books crowded store windows, and newspapers that had ignored the crossword hurried to print puzzles of their own, eager to keep pace with readers who now expected a fresh grid to fill in every week.",
+    "⟦U 8|The New York Times was founded in 1851.⟧ For years the Times dismissed the fad as a frivolous waste of time, but in February 1942, only weeks after the United States entered World War II, it began publishing a Sunday crossword, reasoning that readers might welcome a diversion from grim news. Its first puzzle editor, Margaret Farrar, ⟦U 9|whom⟧ had helped compile the 1924 book, held the post until 1969 and ⟦U 10|establishing⟧ many of the conventions that American puzzle makers still observe."
+  ],
+  "questions": [
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "a journalist born in Liverpool, England,",
+        "a journalist, born in Liverpool, England",
+        "a journalist born in Liverpool England,"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The nonessential appositive describing Wynne must be closed with a comma after “England.”"
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "Consequently,",
+        "For instance,",
+        "In other words,"
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "“Within a few weeks” correctly places the name change in time; the other choices imply cause, example or restatement."
+    },
+    {
+      "stem": "At this point, the writer is considering adding the following accurate sentence:",
+      "quote": "The World had been owned since 1883 by Joseph Pulitzer, whose name is now attached to journalism’s best-known prizes.",
+      "stem_after": "Should the writer make this addition here?",
+      "choices": [
+        "Yes, because it explains why the World was willing to publish an experimental puzzle.",
+        "Yes, because it shows that the crossword was respected by serious journalists.",
+        "No, because it repeats information about the World given in the first paragraph.",
+        "No, because it shifts the focus from the puzzle to the newspaper’s owner."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The paragraph is about the puzzle’s name and early popularity, so a fact about Pulitzer is a distraction."
+    },
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "a feature found mainly in newspapers",
+        "a deal",
+        "an item of some kind"
+      ],
+      "answer": 1,
+      "category": "KLA",
+      "explanation": "Only this choice says specifically what the crossword was during that decade, setting up the contrast with the book craze."
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "made a decision and decided",
+        "decided",
+        "resolved in a decision"
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "“Decided” alone conveys the meaning; the other choices repeat the same idea twice."
+    },
+    {
+      "stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+      "choices": [
+        "a detail suggesting that the publishers expected buyers to start solving right away.",
+        "an explanation of why the publishers chose crosswords for their first book.",
+        "evidence that the book was more expensive than other books of the time.",
+        "a comparison between the book and the puzzles printed in the World."
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "Packaging a pencil with the book hints that buyers were meant to begin solving at once."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "are",
+        "have been",
+        "was"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The singular subject “volume” requires the singular past-tense verb “was.”"
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best introduces the paragraph’s main idea?",
+      "choices": [
+        "NO CHANGE",
+        "Newspapers in the 1940s printed many kinds of games.",
+        "Not every publication welcomed the new pastime.",
+        "Many crossword fans prefer to solve in pen."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The paragraph describes the Times’s long resistance before it finally adopted the crossword."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "who",
+        "whose",
+        "which"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The subject pronoun “who” is needed because it is the subject of “had helped.”"
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "establishes",
+        "established",
+        "having established"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "“Established” is parallel with the past-tense verb “held” in the compound predicate."
+    }
+  ]
+}

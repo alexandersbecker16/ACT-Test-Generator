@@ -1,0 +1,75 @@
+{
+ "id": "eng-e-arctic-tern",
+ "title": "Chasing Endless Summer",
+ "genre": "nature",
+ "length": "short",
+ "paragraphs": [
+  "Few animals pursue summer as relentlessly as the Arctic tern. Each year this slender gray-and-white seabird, which weighs only about a hundred ⟦U 1|grams flies⟧ from its breeding grounds in the Arctic to the waters surrounding Antarctica and back again. Because it arrives in each polar region during that region’s summer, when the sun barely sets, the tern probably experiences more daylight than any other animal on Earth.",
+  "For decades, however, scientists could only ⟦U 2|estimate and roughly guess at⟧ how far the birds actually traveled. Terns are far too small to carry the bulky satellite transmitters used to follow whales, seals, and large birds of prey. ⟦U 3|Similarly, in 2010⟧ a team of researchers fitted terns nesting in Greenland and Iceland with geolocators weighing less than a gram and a half, devices that record light levels from which a bird’s position can later be calculated. The results were ⟦U 4|astonishing: the⟧ birds averaged roughly 70,000 kilometers a year, and rather than flying in straight lines, they followed winding, S-shaped routes that took advantage of prevailing winds. ⟦BOX 5⟧",
+  "Such discoveries have transformed a familiar shorebird into one of the most celebrated travelers in the animal kingdom. Researchers continue to investigate how terns navigate across thousands of kilometers of featureless ocean."
+ ],
+ "questions": [
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "grams, flies",
+    "grams; flies",
+    "grams: flies"
+   ],
+   "answer": 1,
+   "category": "CSE",
+   "explanation": "A comma is needed to close the nonessential clause that begins after “seabird.”"
+  },
+  {
+   "stem": "Which choice is least redundant in context?",
+   "choices": [
+    "NO CHANGE",
+    "estimate and approximately guess",
+    "roughly estimate and guess at",
+    "estimate"
+   ],
+   "answer": 3,
+   "category": "KLA",
+   "explanation": "“Estimate” already means to make a rough guess, so no additional wording is needed."
+  },
+  {
+   "stem": "Which choice provides the most logical transition at this point in the essay?",
+   "choices": [
+    "NO CHANGE",
+    "For example, in 2010",
+    "In 2010, however,",
+    "In 2010, therefore,"
+   ],
+   "answer": 2,
+   "category": "POW",
+   "explanation": "“However” signals the contrast between the earlier difficulty of tracking terns and the 2010 breakthrough."
+  },
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "astonishing, the",
+    "astonishing the",
+    "astonishing, and, the"
+   ],
+   "answer": 0,
+   "category": "CSE",
+   "explanation": "A colon correctly joins the independent clause to the clause that explains what was astonishing."
+  },
+  {
+   "stem": "At this point, the writer is considering adding the following accurate sentence:",
+   "quote": "Because Arctic terns can live for more than thirty years, a single bird may fly well over two million kilometers in its lifetime.",
+   "stem_after": "Should the writer make this addition here?",
+   "choices": [
+    "Yes, because it illustrates the extraordinary scale of the tern’s travels over a lifetime.",
+    "Yes, because it explains how the geolocators recorded the birds’ positions.",
+    "No, because it contradicts the claim that terns fly about 70,000 kilometers a year.",
+    "No, because it shifts the focus from migration to the tern’s life span."
+   ],
+   "answer": 0,
+   "category": "POW",
+   "explanation": "The sentence builds on the yearly distance to show how vast the tern’s lifetime travels are."
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "eng-e-venus-flytrap",
+ "title": "A Plant That Counts",
+ "genre": "nature",
+ "length": "long",
+ "paragraphs": [
+  "⟦U 1|Charles Darwin wrote many books during his long career.⟧ He was describing the Venus flytrap, a modest-looking plant that grows wild only in a small region of the coastal Carolinas. There, in boggy soils ⟦U 2|that are poor and lacking in nitrogen⟧, the flytrap makes up for what the ground cannot supply by capturing insects and spiders. Each of its leaves ends in a trap fringed with stiff bristles, and sugary nectar secreted near the rim entices wandering insects to investigate.",
+  "Each trap consists of two hinged lobes, and on the inner surface of each lobe ⟦U 3|stand⟧ a few stiff trigger hairs. A single touch to one of these hairs accomplishes nothing. ⟦U 4|For example,⟧ a second touch within about twenty seconds causes the lobes to snap shut in a fraction of a second⟦U 5|, one of the quickest movements known in the plant kingdom⟧. This double-touch requirement ⟦U 6|keeps the plant from wasting energy on raindrops or drifting debris⟧.",
+  "Closing the trap, however, is only the first step. If the captured insect continues to struggle, ⟦U 7|it’s⟧ movements brush the hairs again and again, signaling the plant to seal the lobes tightly and ⟦U 8|releasing⟧ digestive enzymes. Glands lining the inner surfaces of the lobes gradually dissolve the insect’s soft tissues, and the plant absorbs the resulting nutrients, including the nitrogen that its waterlogged surroundings so conspicuously lack. ⟦BOX 9⟧",
+  "Such speed and precision come at a price. Snapping shut and then reopening demands a good deal of energy from a plant that already struggles to find nutrients. Each trap can close only a limited number of times before it ⟦U 10|withers. Which⟧ is why gardeners are urged not to set off the traps simply to watch them move."
+ ],
+ "questions": [
+  {
+   "stem": "Given that all the choices are accurate, which one best introduces the paragraph’s main idea?",
+   "choices": [
+    "NO CHANGE",
+    "Many visitors to North Carolina enjoy its long sandy beaches.",
+    "Charles Darwin once called it “one of the most wonderful plants in the world.”",
+    "Some plants are pollinated by insects rather than by the wind."
+   ],
+   "answer": 2,
+   "category": "POW",
+   "explanation": "Darwin’s praise sets up the next sentence, which identifies the plant he was describing."
+  },
+  {
+   "stem": "Which choice is least redundant in context?",
+   "choices": [
+    "NO CHANGE",
+    "poor in nitrogen",
+    "that lack and are poor in nitrogen",
+    "poorly lacking in nitrogen"
+   ],
+   "answer": 1,
+   "category": "KLA",
+   "explanation": "“Poor in nitrogen” expresses the idea once, without the repetition of “poor and lacking.”"
+  },
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "stands",
+    "is standing",
+    "has stood"
+   ],
+   "answer": 0,
+   "category": "CSE",
+   "explanation": "In this inverted clause the subject is the plural “hairs,” so the plural verb “stand” is correct."
+  },
+  {
+   "stem": "Which transition word or phrase is most logical in context?",
+   "choices": [
+    "NO CHANGE",
+    "Likewise,",
+    "As a result,",
+    "However,"
+   ],
+   "answer": 3,
+   "category": "POW",
+   "explanation": "“However” signals the contrast between a single touch, which does nothing, and a second touch, which closes the trap."
+  },
+  {
+   "stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+   "choices": [
+    "a detail emphasizing how remarkable the speed of the trap is.",
+    "an explanation of how the trigger hairs detect a touch.",
+    "evidence that the flytrap is closely related to other fast-moving plants.",
+    "a description of the insects the flytrap usually catches."
+   ],
+   "answer": 0,
+   "category": "POW",
+   "explanation": "The phrase stresses how unusually fast the trap’s motion is compared with other plant movements."
+  },
+  {
+   "stem": "The writer is considering revising the underlined portion to “is useful.” Should the writer make this revision?",
+   "choices": [
+    "Yes, because the revision is more concise.",
+    "Yes, because the original wording repeats information from the previous sentence.",
+    "No, because the original wording explains specifically how the requirement benefits the plant.",
+    "No, because the revision introduces a claim the essay does not support."
+   ],
+   "answer": 2,
+   "category": "KLA",
+   "explanation": "The original wording gives the specific benefit of the requirement, while “is useful” is vague."
+  },
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "their",
+    "its’",
+    "its"
+   ],
+   "answer": 3,
+   "category": "CSE",
+   "explanation": "The possessive pronoun “its,” without an apostrophe, refers to the singular “insect.”"
+  },
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "released",
+    "release",
+    "it releases"
+   ],
+   "answer": 2,
+   "category": "CSE",
+   "explanation": "“Release” parallels “seal” as the second verb governed by “to.”"
+  },
+  {
+   "stem": "At this point, the writer is considering adding the following accurate sentence:",
+   "quote": "This process can take a week or more, after which the trap reopens and the indigestible remains of the insect are blown or washed away.",
+   "stem_after": "Should the writer make this addition here?",
+   "choices": [
+    "Yes, because it explains why the plant’s soil lacks nitrogen.",
+    "Yes, because it completes the paragraph’s description of what happens to captured prey.",
+    "No, because it repeats information stated earlier in the paragraph.",
+    "No, because it distracts from the paragraph’s focus on how the trap closes."
+   ],
+   "answer": 1,
+   "category": "POW",
+   "explanation": "The paragraph traces what happens after capture, and the sentence finishes that sequence."
+  },
+  {
+   "stem": "Which choice makes the sentence most grammatically acceptable?",
+   "choices": [
+    "NO CHANGE",
+    "withers, which",
+    "withers; which",
+    "withers. This being"
+   ],
+   "answer": 1,
+   "category": "CSE",
+   "explanation": "A comma joins the relative clause to the main clause and avoids a sentence fragment."
+  }
+ ]
+}
