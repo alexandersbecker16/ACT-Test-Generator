@@ -1,0 +1,72 @@
+{
+  "id": "hum-c-hebrew-revival",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "topic": "hebrew revival",
+  "intro": "This passage, adapted from an essay on the revival of spoken Hebrew, was written for this practice test.",
+  "paragraphs": [
+    "When a boy named Ben-Zion was born in Jerusalem in 1882, his father made an unusual decision about the sounds the child would be permitted to hear. No Russian, no Yiddish, and no Arabic were to be spoken in his presence, and visitors who could not manage a sentence in Hebrew were sometimes asked to keep silent while they were in the house. The boy later wrote under the name Itamar Ben-Avi. He is often described as the first person in many centuries to grow up with Hebrew as his mother tongue, and his childhood was in a sense a laboratory experiment conducted on a single family.",
+    "The experimenter was Eliezer Ben-Yehuda, born Eliezer Perlman in 1858 in a small town in the Russian Empire and educated, like many Jewish boys of his generation, in religious schools where Hebrew was studied intensively but almost never spoken. For well over a thousand years, Hebrew had survived as a language of prayer, scholarship, poetry, and correspondence, yet nobody haggled over the price of bread in it or soothed a crying infant with it. Ben-Yehuda became convinced, while still a young man in Paris, that a people seeking to rebuild a national life would need a shared everyday language. In 1881 he settled in Jerusalem, determined to supply that language himself.",
+    "The obstacles he faced were practical rather than philosophical. A language preserved mainly in ancient texts possessed abundant words for sacrifices, vineyards, and kings but few for bicycles, newspapers, or the countless ordinary objects of nineteenth-century life, so speakers who tried to use it in the street constantly ran out of vocabulary in the middle of a thought. Ben-Yehuda responded by searching old writings for forgotten words that could be given new duties and, when the search failed, by building new words from ancient roots according to the established patterns of Hebrew grammar. The word he devised for dictionary, milon, is a modest example of the method, since it was formed from the familiar root for “word.”",
+    "Much of this labor flowed into a dictionary that occupied him for the rest of his life. He intended it to gather the entire vocabulary of the language, from its earliest texts to his own coinages. Its first volume appeared in 1908, although the project was so vast that it was completed only in 1959, decades after his death in 1922. In 1890 he and several colleagues also formed a Language Committee to judge which new words should be adopted, recognizing that a vocabulary invented by one enthusiast would never be accepted unless it carried some authority beyond his personal stubbornness.",
+    "Words on paper, however, do not make a living language, and the decisive work was done in classrooms. Teachers in the Jewish agricultural settlements began instructing children in Hebrew rather than merely about it, and those children, unlike their parents, came to regard the language as simply the one in which they quarreled, joked, and dreamed. The strength of this commitment became clear in 1913. That year a German organization establishing a technical college in Haifa announced that scientific subjects would be taught in German, and teachers and students responded with protests and strikes so determined that the plan was eventually abandoned.",
+    "I first encountered this history while trying, with limited success, to learn a few phrases of modern Hebrew from a patient neighbor. What struck me was how unremarkable the language sounded in her kitchen. She used words that had existed for less than a century as casually as words that appear in Genesis, and she seemed amused when I asked which was which. I realized that the revival’s real triumph is precisely this forgetfulness, because a language is fully alive only when its speakers no longer notice how recently it was rebuilt.",
+    "Historians now caution against crediting the revival to one determined man, since it depended on teachers, writers, and thousands of ordinary families whose names were never recorded. Ben-Yehuda’s dictionary, in this view, functioned like scaffolding around a building whose real construction was carried out by others, essential for a time and then hardly noticed. When the British Mandate made Hebrew an official language in 1922, and when the Academy of the Hebrew Language succeeded the old committee in 1953, they formalized a change that had already happened in the voices of children. Those children, after all, had never been told that their language was supposed to be dead, and so they simply went on speaking it."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "describe how Hebrew became an everyday spoken language again.",
+      "argue that Ben-Yehuda alone revived the Hebrew language.",
+      "compare Hebrew with the other languages spoken in Jerusalem.",
+      "explain the grammatical patterns used to form Hebrew words."
+    ]},
+    {"stem": "The main point of the third paragraph is that:", "choices": [
+      "Ben-Yehuda filled gaps in vocabulary by reviving and building words.",
+      "ancient Hebrew texts contained no words for farming or kings.",
+      "Ben-Yehuda refused to borrow any words from older Hebrew writings.",
+      "speakers of Hebrew preferred modern words over ancient ones."
+    ]},
+    {"stem": "It can reasonably be inferred from the passage that Ben-Yehuda formed the Language Committee partly because he:", "choices": [
+      "knew new words needed authority beyond his own.",
+      "wanted help finishing the dictionary’s final volume.",
+      "hoped to replace Hebrew teachers in the settlements.",
+      "planned to stop coining new words himself."
+    ]},
+    {"stem": "The information in paragraph 5 primarily functions to:", "choices": [
+      "show that schoolchildren and teachers made Hebrew a living language.",
+      "explain why Ben-Yehuda moved from Paris to Jerusalem.",
+      "describe the founding of the Academy of the Hebrew Language.",
+      "argue that German was better suited for teaching science."
+    ]},
+    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
+      "draws on the author’s own experience with the language.",
+      "presents the only dates given in the passage.",
+      "describes Ben-Yehuda’s childhood in the Russian Empire.",
+      "argues against the views of modern historians."
+    ]},
+    {"stem": "According to the passage, the first volume of Ben-Yehuda’s dictionary appeared in:", "fixed": true, "answer": 1, "choices": [
+      "1890.",
+      "1908.",
+      "1922.",
+      "1959."
+    ]},
+    {"stem": "In the passage, the author compares Ben-Yehuda’s dictionary to:", "choices": [
+      "scaffolding around a building under construction.",
+      "a laboratory experiment conducted on one family.",
+      "a patient neighbor teaching a few phrases.",
+      "a root from which new words grow."
+    ]},
+    {"stem": "The author most likely mentions the 1913 protests over the technical college in Haifa in order to:", "choices": [
+      "illustrate how deeply teachers and students valued Hebrew.",
+      "show that German was the main language of the settlements.",
+      "explain why Ben-Yehuda’s dictionary took so long.",
+      "prove that the British Mandate favored the Hebrew language."
+    ]},
+    {"stem": "As it is used in paragraph 3, the word *duties* most nearly means:", "choices": [
+      "functions.",
+      "taxes.",
+      "obligations of conscience.",
+      "military assignments."
+    ]}
+  ]
+}

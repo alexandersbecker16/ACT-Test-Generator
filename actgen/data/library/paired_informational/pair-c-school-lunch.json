@@ -1,0 +1,102 @@
+{
+  "id": "pair-c-school-lunch",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "topic": "school lunch",
+  "intro": "Passage A is adapted from an article about the history of school lunch programs in the United States. Passage B is adapted from an essay by a woman who volunteers in an elementary school cafeteria. Both passages were written for this practice test.",
+  "paragraphs": [
+    "Long before the federal government took any interest in what American children ate at midday, the problem of the hungry schoolchild had been taken up by private reformers. In the 1890s, charitable societies in cities such as Philadelphia and Boston began serving inexpensive meals in a handful of public schools, arguing that a child weakened by hunger could hardly be expected to master arithmetic or spelling. These early programs were scattered and poorly funded, and they depended heavily on the energy of volunteers, many of them women active in settlement houses and civic clubs.",
+    "The Great Depression changed the scale of the effort. As farm prices collapsed in the 1930s, federal agencies began buying surplus crops to support struggling farmers and distributing a portion of that food to schools, an arrangement that pleased two constituencies at once. Workers paid through New Deal relief programs often cooked and served the meals, so that a single lunch might represent assistance to a farmer, a cook, and a child simultaneously.",
+    "The Second World War supplied a further argument. Military officials reported that many young men called up for service had been rejected for conditions linked to poor nutrition in childhood, and that testimony helped persuade Congress that feeding schoolchildren was a matter of national security as well as charity. In 1946 President Harry Truman signed the National School Lunch Act, which made federal support permanent and required participating schools to meet nutritional standards and to offer free or reduced-price meals to children who could not pay. The law was later renamed for Senator Richard B. Russell of Georgia, one of its principal sponsors.",
+    "Since then, the program has been a recurring subject of political dispute, partly because its menus must satisfy nutritionists, farmers, budget officials, and children, whose preferences rarely align. In 1981 a Department of Agriculture proposal that would have let schools credit certain condiments toward vegetable requirements was ridiculed as an attempt to classify ketchup as a vegetable, and it was quickly withdrawn. Nearly three decades later, the Healthy, Hunger-Free Kids Act of 2010 required more fruits, vegetables, and whole grains, changes that improved the nutritional quality of the meals but provoked steady complaints about food left uneaten.",
+    "In the years just before the COVID-19 pandemic, the program was serving roughly thirty million children on a typical school day. For many of them, particularly in poorer districts, the school lunch is the most dependable meal they receive, a fact that gives an unglamorous tray of food unusual civic weight.",
+    "Three mornings a week I work the serving line at the elementary school two blocks from my apartment, and I have come to think of the cafeteria at a quarter past eleven as the most honest room in town. The children arrive in waves by grade, the kindergarteners first, holding their trays with both hands as though carrying something that might spill even when it is empty. Each child punches a lunch number into a keypad beside the register, and nothing on the screen tells anyone whether that child is paying full price, a reduced price, or nothing at all.",
+    "That keypad is the detail I would most like the program’s critics to see. When I was a girl, the children who received free lunches were handed colored tickets, and everyone in line understood exactly what the colors meant. Some of my classmates went hungry rather than be seen holding the wrong one. Today a boy whose mother works two jobs and a girl whose father is a dentist move through the line in precisely the same way, and the only thing anyone notices is whether they took the chocolate milk.",
+    "I will not pretend the food always succeeds. The whole-wheat rolls come back untouched more often than I would like, and I have watched a great many apple slices travel straight from the tray to the trash can. But I have also watched a third grader named Marcus, who arrives most Mondays looking pale and quiet, finish everything on his plate and then ask, very politely, whether there are any extra oranges. There usually are, and I have stopped asking anyone’s permission before handing them over.",
+    "People who argue about school lunch tend to argue about menus and budgets, which is reasonable enough. What they rarely mention is the hour itself: the noise, the spilled milk, and the small, ordinary dignity of being fed alongside everyone else. That part, I have come to believe, is what the program most truly serves."
+  ],
+  "pair_split": 5,
+  "questions": [
+    {
+      "stem": "According to Passage A, federal purchases of surplus crops in the 1930s helped schoolchildren and also helped:",
+      "choices": [
+        "farmers facing collapsing crop prices.",
+        "military officials seeking healthier recruits.",
+        "settlement houses run by volunteers.",
+        "nutritionists designing new school menus."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 5, the word *weight* most nearly means:",
+      "choices": [
+        "importance.",
+        "heaviness.",
+        "burden.",
+        "measurement."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures how World War II affected the school lunch program?",
+      "choices": [
+        "Draft rejections made child nutrition a security concern.",
+        "Wartime shortages forced most schools to stop serving lunch.",
+        "Returning soldiers volunteered as cafeteria cooks and servers.",
+        "The war ended federal purchases of surplus crops."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as an improvement over the lunch lines of her childhood?",
+      "choices": [
+        "A keypad that hides each child’s payment status",
+        "Chocolate milk offered to every student",
+        "Extra oranges set aside for hungry children",
+        "Whole-wheat rolls in place of white bread"
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that:",
+      "choices": [
+        "some food goes uneaten, but the meals still matter to hungry children.",
+        "the author was reprimanded for handing out extra food.",
+        "students reject healthy food mainly because it is poorly cooked.",
+        "Marcus is the only student who finishes his lunch."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the author gives Marcus extra oranges because she:",
+      "choices": [
+        "believes his hunger matters more than strict portion rules.",
+        "has been told to reduce the cafeteria’s food waste.",
+        "knows Marcus’s mother from her own neighborhood.",
+        "is paid extra to distribute leftover fruit."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "the daily experience of children in one cafeteria.",
+        "the legislation that made federal support permanent.",
+        "political disputes over national nutrition standards.",
+        "the program’s origins in urban charitable societies."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A system that conceals which children eat free",
+        "Complaints that healthier food often goes uneaten",
+        "Children who depend on school for reliable meals",
+        "Free or reduced-price lunches for children who cannot pay"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "school lunch matters more than its plain food might indicate.",
+        "the 2010 nutrition rules should be repealed.",
+        "volunteers should once again run school cafeterias.",
+        "most children dislike the meals they are served."
+      ]
+    }
+  ]
+}

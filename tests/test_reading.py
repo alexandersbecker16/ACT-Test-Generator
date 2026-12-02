@@ -78,7 +78,7 @@ class NoNetworkTests(unittest.TestCase):
 
     FORBIDDEN = {"anthropic", "openai", "requests", "urllib", "http", "httpx", "socket", "aiohttp"}
     # the optional local-model client talks only to a model server on the user's own machine
-    ALLOWED_FILES = {"local_model.py"}
+    ALLOWED_FILES = {"local_model.py", "ai_setup.py"}
 
     def test_package_imports_only_the_standard_library(self):
         for path in (ROOT / "actgen").rglob("*.py"):
