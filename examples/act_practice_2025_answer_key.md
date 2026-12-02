@@ -4,56 +4,56 @@
 
 | # | Answer | Category |
 | --- | --- | --- |
-| 1 | D | CSE |
-| 2 | F | POW |
+| 1 | C | POW |
+| 2 | G | CSE |
 | 3 | B | CSE |
-| 4 | G | KLA |
-| 5 | D | POW |
-| 6 | H | CSE |
-| 7 | A | KLA |
-| 8 | G | CSE |
-| 9 | C | POW |
-| 10 | J | POW |
-| 11 | A | CSE |
-| 12 | F | KLA |
-| 13 | B | POW |
-| 14 | G | CSE |
+| 4 | J | KLA |
+| 5 | C | POW |
+| 6 | J | CSE |
+| 7 | C | KLA |
+| 8 | F | CSE |
+| 9 | A | POW |
+| 10 | G | POW |
+| 11 | C | CSE |
+| 12 | J | KLA |
+| 13 | B | CSE |
+| 14 | F | POW |
 | 15 | C | POW |
-| 16 | J | CSE |
-| 17 | C | POW |
-| 18 | F | CSE |
-| 19 | B | CSE |
-| 20 | G | KLA |
-| 21 | C | CSE |
-| 22 | H | POW |
-| 23 | D | KLA |
-| 24 | F | POW |
-| 25 | B | POW |
-| 26 | G | CSE |
-| 27 | C | KLA |
-| 28 | H | KLA |
-| 29 | D | POW |
-| 30 | G | POW |
-| 31 | C | CSE |
-| 32 | F | CSE |
+| 16 | G | CSE |
+| 17 | C | CSE |
+| 18 | J | KLA |
+| 19 | B | KLA |
+| 20 | H | POW |
+| 21 | D | CSE |
+| 22 | F | POW |
+| 23 | A | CSE |
+| 24 | H | CSE |
+| 25 | D | POW |
+| 26 | J | CSE |
+| 27 | C | CSE |
+| 28 | J | CSE |
+| 29 | A | POW |
+| 30 | G | KLA |
+| 31 | A | POW |
+| 32 | H | KLA |
 | 33 | D | CSE |
 | 34 | G | POW |
-| 35 | A | POW |
-| 36 | H | CSE |
-| 37 | D | CSE |
-| 38 | F | POW |
-| 39 | A | KLA |
-| 40 | J | POW |
-| 41 | D | Not scored |
+| 35 | C | POW |
+| 36 | G | CSE |
+| 37 | A | POW |
+| 38 | H | KLA |
+| 39 | D | CSE |
+| 40 | G | POW |
+| 41 | C | Not scored |
 | 42 | J | Not scored |
-| 43 | C | Not scored |
-| 44 | F | Not scored |
-| 45 | B | Not scored |
-| 46 | J | Not scored |
+| 43 | B | Not scored |
+| 44 | J | Not scored |
+| 45 | A | Not scored |
+| 46 | H | Not scored |
 | 47 | A | Not scored |
 | 48 | J | Not scored |
-| 49 | A | Not scored |
-| 50 | G | Not scored |
+| 49 | B | Not scored |
+| 50 | H | Not scored |
 
 ## Mathematics
 

@@ -4,443 +4,439 @@
 
 **Directions:** In the passages that follow, certain words and phrases are underlined and numbered. In the right-hand column, you will find alternatives for the underlined part. In most cases, you are to choose the one that best expresses the idea, makes the statement appropriate for standard written English, or is worded most consistently with the style and tone of the passage as a whole. If you think the original version is best, choose "No Change." You will also find questions about a section of the passage, or about the passage as a whole. These questions do not refer to an underlined portion of the passage, but rather are identified by a number or numbers in a box. Read each passage through once before you begin to answer the questions that accompany it.
 
-### PASSAGE I: The Case for Cooking Classes
+### PASSAGE I: Movement Never Lies
 
-Across the country, many young adults leave home without knowing how to prepare a simple meal, and few communities have found an easy answer. The consequences are easy to overlook in any single **[1] year, their** combined effect over a decade is considerable. **[2] For this reason,** it is time for local leaders to take the idea of cooking classes seriously rather than treating it as a passing trend.
+**[1] Martha Graham was born in 1894 near Pittsburgh, Pennsylvania.** She had trained at Denishawn, the Los Angeles school run by Ruth St. Denis and Ted Shawn, but she left the company in 1923 **[2] convinced of one thing; American** dance needed a language of its own. Three years later she presented her first independent concert in New York, and with it she began building one of the most influential careers in the history of modern dance.
 
-A growing body of research **[3] being supported** this approach. For example, researchers have found that people who cook at home tend to eat more vegetables. Consider Millwood, where the high school converted an unused classroom into a teaching kitchen in 2016. Afterward, students in the course reported eating fewer fast-food meals, a change that officials **[4] clocked** with some surprise.
+The heart of the Graham technique is “contraction and release,” a sharp tightening of the torso followed by its expansion, an action rooted in the rhythm of breathing. Ballet tends to conceal effort, but Graham’s style displayed it openly; compared with classical dance, her movement was **[3] more earthier** and more percussive, with dancers often working close to the floor. Early critics **[4] totally trashed** such dances as ugly, yet Graham insisted that she wanted to reveal inner emotion rather than surface prettiness.
 
-Critics argue that schools already struggle to fit required subjects into the day, and that worry is not unreasonable. **[5] Afterward,** any new program requires an investment of money and time, and some of that investment will not pay off immediately. Over time, however, cooking lessons can reinforce math and science skills such as measuring and **[6] estimating, the** costs, in other words, are significant but manageable. Communities that **[7] planned** carefully report fewer difficulties than critics predicted.
+**[5] In contrast,** her 1930 solo “Lamentation” carried that idea to an extreme. In it, a single dancer sits on a bench, encased in a tube of stretch fabric, and **[6] pushes, twists, and is straining** against the cloth, so that grief itself seems to take on a physical shape. The costume does not merely decorate the body; it becomes part of the choreography, registering every strain in its shifting folds.
 
-Schools should teach students to cook, and the sooner they act, the sooner residents will benefit. The cities and towns that **[8] has acted** now will be the first to enjoy healthier habits that last a lifetime. **[9] Researchers continue to study many questions**.
+Graham’s most celebrated collaboration came in 1944 with “Appalachian Spring,” which was set to **[7] a score by Aaron Copland** that won the Pulitzer Prize for Music the following year. Graham herself danced the role of the young bride, and she remained **[8] capable of performing** well into her seventies. [9] By the time of her death in 1991, she had shaped the training of generations of modern dancers.
 
-**1.** Which choice makes the sentence most grammatically acceptable?
+**1.** Given that all the choices are accurate, which one best introduces the essay’s focus on Graham as the creator of a new style of dance?
 
-- A. No Change
-- B. year but, their
-- C. year their
-- D. year, but their
+- A. NO CHANGE
+- B. Martha Graham was the eldest of three daughters in her family.
+- C. In the 1920s, while most dancers still prized lightness and grace, Martha Graham set out to create movement that looked deliberately weighted, angular, and raw.
+- D. Martha Graham’s father was a doctor who was interested in how the body reveals emotion.
 
-**2.** Which choice provides the most logical transition at this point in the essay?
+**2.** Which choice makes the sentence most grammatically acceptable?
 
-- F. No Change
-- G. Similarly,
-- H. Also,
-- J. Afterward,
+- F. NO CHANGE
+- G. convinced of one thing: American
+- H. convinced of one thing, American
+- J. convinced, of one thing: American
 
 **3.** Which choice makes the sentence most grammatically acceptable?
 
-- A. No Change
-- B. supports
-- C. supporting
-- D. had supported
+- A. NO CHANGE
+- B. earthier
+- C. most earthy
+- D. more earthiest
 
-**4.** Which choice most effectively maintains the essay's tone?
+**4.** Which choice most effectively maintains the essay’s tone?
 
-- F. No Change
-- G. observed
-- H. spotted
-- J. caught a glimpse of
+- F. NO CHANGE
+- G. kind of dumped on
+- H. went off on
+- J. frequently dismissed
 
 **5.** Which transition word or phrase is most logical in context?
 
-- A. No Change
-- B. Consequently,
-- C. For example,
-- D. Admittedly,
+- A. NO CHANGE
+- B. Nevertheless,
+- C. For instance,
+- D. Even so,
 
 **6.** Which choice makes the sentence most grammatically acceptable?
 
-- F. No Change
-- G. estimating and, the
-- H. estimating; the
-- J. estimating the
+- F. NO CHANGE
+- G. pushing, twists, and strains
+- H. pushes, twisting, and strains
+- J. pushes, twists, and strains
 
-**7.** Which choice is least redundant in context?
+**7.** The writer is considering revising the underlined portion to “some music.” Should the writer make this revision?
 
-- A. No Change
-- B. planned in advance beforehand
-- C. planned ahead
-- D. planned ahead of time in advance
+- A. Yes, because the revision is more concise.
+- B. Yes, because the composer’s name is not relevant to the essay.
+- C. No, because the original identifies the composer and the kind of music, while the revision is vague.
+- D. No, because the revision would introduce a grammatical error.
 
 **8.** Which choice makes the sentence most grammatically acceptable?
 
-- F. No Change
-- G. act
-- H. being acted
-- J. acting
+- F. NO CHANGE
+- G. capable to perform
+- H. capable for performing
+- J. capable in performing
 
-**9.** Which choice best concludes the essay by restating its main claim?
+**9.** At this point, the writer is considering adding the following accurate sentence:
 
-- A. No Change
-- B. Some programs have been in place for many years
-- C. The rewards, measured in healthier habits that last a lifetime, are well worth the effort
-- D. Millwood is a mid-sized city
-
-*Question 10 asks about the preceding passage as a whole.*
-
-**10.** Suppose the writer's primary purpose had been to describe the history of cooking classes in other countries. Would this essay accomplish that purpose?
-
-- F. Yes, because it describes the subject's influence on later generations in detail.
-- G. Yes, because it presents statistics that support a broad argument.
-- H. No, because it presents only one side of a debate.
-- J. No, because it focuses instead on an argument in favor of cooking classes.
-
-### PASSAGE II: The Remarkable Beaver
-
-Across its range, the beaver**[11] , a rodent, lives** in rivers, streams, and ponds across North America. To a casual observer, it may not seem **[12] unusual**, but its broad, flat tail gives few hints of what it can do, and even experienced naturalists have overlooked it.
-
-Scientists have studied the beaver for many years because it builds dams of sticks, stones, and mud that turn streams into ponds. **[13] Even so,** its front teeth are orange because they contain iron. Researchers believe that the beaver **[14] achieving** this by cutting trees with teeth that never stop growing, but no one has yet worked out every step.
-
-A single beaver can live for about ten years in the wild; during those years, it displays an ability to reshape entire landscapes. **[15] Some people keep photographs of the beaver**.
-
-**11.** Which choice makes the sentence most grammatically acceptable?
-
-- A. No Change
-- B. a rodent, lives
-- C. —a rodent, lives
-- D. ; a rodent, lives
-
-**12.** Which choice is least redundant in context?
-
-- F. No Change
-- G. unusual and uncommon
-- H. unusual and out of the ordinary
-- J. rare and unusual
-
-**13.** Which choice provides the most logical transition at this point in the essay?
-
-- A. No Change
-- B. Additionally,
-- C. Admittedly,
-- D. For instance,
-
-**14.** Which choice makes the sentence most grammatically acceptable?
-
-- F. No Change
-- G. achieves
-- H. being achieved
-- J. achieve
-
-**15.** The writer wants to conclude the paragraph by emphasizing what makes the beaver remarkable. Which choice best accomplishes this goal?
-
-- A. No Change
-- B. The beaver is found in many field guides
-- C. Few creatures of its size accomplish so much
-- D. Scientists use many kinds of equipment
-
-### PASSAGE III: Lessons at the Hill Behind the Barn
-
-[1] The year I was ten, my older brother and I spent clear summer nights stargazing at the hill behind the barn, an arrangement neither of us ever planned but both of us kept. [A] He packed the same gear each **[16] time; a** folding chair, a star chart, and a pair of binoculars. [17] What stays with me is the chill of the grass and the hum of crickets, not our conversations, which were brief.
-
-[2] At first, I was a terrible **[18] student; I** wanted everything to happen immediately, and I complained whenever it did not. My older brother **[19] would be** patient with me, though, and explained each step as many times as I needed, never once raising his voice. [B] Most of the time, we simply waited and watched the faint band of the Milky Way stretching overhead, and slowly I **[20] first began** to notice things I had overlooked.
-
-[3] I still remember the moment Saturn's rings came into focus, which happened on an ordinary morning that gave no warning of anything remarkable. My older brother said **[21] nothing he** just smiled and nodded toward the next task. [C] **[22] For example,** that small gesture told me more than a speech would have.
-
-[4] I am seventeen now, and I still go stargazing on clear summer nights, though my older brother no longer comes along. Much of Northmont has changed beyond recognition, but I **[23] returned again back** to the hill behind the barn just last spring and found it almost exactly as I remembered. [D] **[24] Each time, I am reminded that the world is larger than it looks from my own street**.
-
-**16.** Which choice makes the sentence most grammatically acceptable?
-
-- F. No Change
-- G. time, such as: a
-- H. time such as: a
-- J. time: a
-
-**17.** At this point, the writer is considering adding the following accurate sentence:
-
-> Light pollution makes it hard to see stars from most cities.
+> Over her long career, she created more than 180 dances.
 
 Should the writer make this addition here?
 
-- A. Yes, because it introduces the main idea of the essay.
-- B. Yes, because it shows how the essay's subject compares with other examples.
-- C. No, because it shifts the focus away from the narrator's routine with an older brother.
-- D. No, because it repeats information already provided in the paragraph.
+- A. Yes, because it reinforces the paragraph’s emphasis on the length and productivity of Graham’s career.
+- B. Yes, because it explains why “Appalachian Spring” won a Pulitzer Prize.
+- C. No, because it contradicts the claim that Graham continued to perform.
+- D. No, because it shifts the focus from Graham to her students.
 
-**18.** Which choice makes the sentence most grammatically acceptable?
+*Question 10 asks about the preceding passage as a whole.*
 
-- F. No Change
-- G. student and, I
-- H. student, I
-- J. student I
+**10.** Suppose the writer’s primary purpose had been to describe how one artist changed the way an art form expressed emotion. Would this essay accomplish that purpose?
 
-**19.** Which choice makes the sentence most grammatically acceptable?
+- F. Yes, because it traces Graham’s training at Denishawn in detail.
+- G. Yes, because it explains how Graham’s technique and works such as “Lamentation” made inner feeling visible in movement.
+- H. No, because it focuses mainly on Graham’s collaborators rather than on her own work.
+- J. No, because it does not mention any specific dances.
 
-- A. No Change
-- B. was
-- C. have been
-- D. being
+### PASSAGE II: Three Hands for One Puppet
 
-**20.** Which choice is least redundant in context?
+Bunraku, the traditional puppet theater of Japan, took shape in Osaka during the seventeenth and eighteenth centuries. [A] **[11] Its greatest playwright Chikamatsu Monzaemon,** wrote dramas of love and duty, such as “The Love Suicides at Sonezaki,” that are still performed today. The form’s modern name comes from the Bunraku-za, an Osaka theater named for the puppeteer Uemura Bunrakuken.
 
-- F. No Change
-- G. began
-- H. initially began at first
-- J. began to start
+A performance joins three arts: the chanter voices every character and narrates the story, the shamisen player **[12] is someone who supplies the music**, and the puppeteers bring the figures to life. [B] Each principal puppet, roughly half the size of a person, **[13] are operated** by three people working in close coordination. The lead puppeteer controls the head and the right hand, a second moves the left hand, and a third works the feet. [C] Training is famously long; **[14] a traditional saying holds that a puppeteer spends ten years on the feet and ten more on the left hand before controlling the head**.
 
-**21.** Which choice makes the sentence most grammatically acceptable?
+[D] Audiences quickly stop noticing the puppeteers, so complete is the illusion of a single living figure. In 2008 Bunraku was inscribed on UNESCO’s list of the Intangible Cultural Heritage of Humanity, a recognition of an art that still depends on human hands moving as one.
 
-- A. No Change
-- B. nothing, he
-- C. nothing; he
-- D. nothing and, he
+**11.** Which choice makes the sentence most grammatically acceptable?
 
-**22.** Which choice provides the most logical transition at this point in the essay?
+- A. NO CHANGE
+- B. Its greatest playwright, Chikamatsu Monzaemon
+- C. Its greatest playwright, Chikamatsu Monzaemon,
+- D. Its greatest, playwright Chikamatsu Monzaemon,
 
-- F. No Change
-- G. In contrast,
-- H. In fact,
-- J. Soon after,
+**12.** Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?
 
-**23.** Which choice is least redundant in context?
+- F. NO CHANGE
+- G. supplying the music
+- H. who supplies the music
+- J. supplies the music
 
-- A. No Change
-- B. came back and returned
-- C. returned back
-- D. returned
+**13.** Which choice makes the sentence most grammatically acceptable?
 
-**24.** The writer wants to conclude the essay by reflecting on what the narrator learned. Which choice best accomplishes this goal?
+- A. NO CHANGE
+- B. is operated
+- C. were operated
+- D. have been operated
 
-- F. No Change
-- G. I have also tried several other hobbies
-- H. The gear we used is now stored in my closet
-- J. Many people in Northmont enjoy stargazing
+**14.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:
 
-*Question 25 asks about the preceding passage as a whole.*
+- F. a specific illustration of how long it takes to become a lead puppeteer.
+- G. an explanation of how the chanter and the musician work together.
+- H. a description of the size and weight of the puppets.
+- J. a comparison between Bunraku and other forms of theater.
 
-**25.** The writer wants to add the following sentence to the essay:
+*Question 15 asks about the preceding passage as a whole.*
 
-> He never once took the work out of my hands.
+**15.** The writer wants to add the following sentence to the essay:
+
+> The two assistants usually work dressed entirely in black, with hoods that make them seem nearly invisible to the audience.
 
 The sentence would most logically be placed at:
 
 - A. Point A in Paragraph 1.
 - B. Point B in Paragraph 2.
-- C. Point C in Paragraph 3.
-- D. Point D in Paragraph 4.
+- C. Point C in Paragraph 2.
+- D. Point D in Paragraph 3.
 
-### PASSAGE IV: Mei Delacroix: A Life in Astronomy
+### PASSAGE III: Lines in the Sand
 
-[1] Long before Mei Delacroix became one of the most respected astronomers in the country, she **[26] being** a twelve-year-old in Cedarwood who spent weekends tracking the phases of the moon from her bedroom window. Her parents, who ran a small hardware store on the town's main street, encouraged the habit by saving broken tools and leftover materials for her. [A] They gave her a workbench in the garage and plenty of room to experiment, asking only that she clean up before dinner.
+In 1948, Bernard Silver, a graduate student at the Drexel Institute of Technology in Philadelphia, overheard a supermarket executive asking a dean for help. The executive wanted a way to record each product automatically at the checkout **[16] counter, the dean, however, declined** to take on the project. Silver described the conversation to his friend and fellow student Joseph Woodland, and before long **[17] him and Silver** were trying to solve the problem themselves.
 
-[2] After high school, Mei studied astronomy at the University of Michigan, where she met Elena Petrov, a physicist known throughout the region for meticulous records of variable stars. Petrov insisted that students learn by checking every measurement against an independent source. Mei later called that lesson the most important of her entire career. Soon after, she took a job at a small observatory in Wilwood, where she spent several years processing images from the night's observations and learning how real projects **[27] began to start**. The work demanded long hours, careful calculations, and **[28] details, which needed attention**, yet Mei remembers them fondly. [B]
+The breakthrough came on a beach. Staying at his grandfather’s apartment in Miami Beach, Woodland sat in the sand and thought about the Morse code he had learned as a Boy Scout. He pressed his fingers into the sand as if drawing dots and dashes, then pulled them toward himself, stretching each mark into a line. Thick and thin lines, he realized, could **[18] totally do the same job as** long and short signals. He later bent the lines into concentric circles, a bull’s-eye that a machine could read from any **[19] direction or angle or orientation**.
 
-[3] Mei's breakthrough came in 1991, when she was hired to lead a survey of faint stars near the center of the galaxy, **[29] the largest undertaking of her career**. Many experts doubted the plan from the start; other researchers doubted that a modest telescope could detect such dim objects. **[30] Also,** her images revealed dozens of stars that larger observatories had missed. When the survey was completed, other astronomers praised its precise, carefully checked measurements, and requests for similar projects soon arrived from other cities. [C]
+Woodland and Silver applied for a patent in 1949 and received it in 1952. Their invention, **[20] therefore,** was far ahead of its time. Reading the code required a bright light and sensitive electronics, and the equipment of the day **[21] were** too bulky and costly for any grocery store to use. [22]
 
-[4] Decades later, Mei still follows Petrov's advice, even when deadlines are tight and clients are impatient. She believes that the habit forces her to slow down and notice details that a computer might hide, details that can determine whether a project succeeds or fails. [D] Colleagues describe her as careful but **[31] generous, she** often stays late to help younger astronomers with their work, answering questions long after the office has emptied. She and her team **[32] have completed** more than thirty projects since 1976, and she has planned each one with the same patience.
+By the early 1970s, **[23] lasers and computers had become affordable enough** to revive the idea. In 1973, a committee of grocers and manufacturers chose the Universal Product **[24] Code a rectangular pattern designed largely by IBM engineer George Laurer, as** its standard. On June 26, 1974, a cashier at a Marsh supermarket in Troy, Ohio, scanned a package of Wrigley’s Juicy Fruit gum, the first retail item sold with the help of the new code. **[25] Today, barcodes appear on nearly every product sold in stores.**
 
-[5] In 2003, Mei received a prestigious fellowship, which she insisted belonged to her whole team. She used the prize money to start a program that **[33] taught** amateur stargazers the basics of astronomy through hands-on projects. **[34] Many astronomers work long hours to meet deadlines**.
+**16.** Which choice makes the sentence most grammatically acceptable?
+
+- F. NO CHANGE
+- G. counter; the dean, however, declined
+- H. counter, the dean however declined
+- J. counter the dean, however, declined
+
+**17.** Which choice makes the sentence most grammatically acceptable?
+
+- A. NO CHANGE
+- B. Silver and him
+- C. he and Silver
+- D. himself and Silver
+
+**18.** Which choice most effectively maintains the essay’s tone?
+
+- F. NO CHANGE
+- G. be, like, the same as
+- H. pull off the gig of
+- J. carry information just as
+
+**19.** Which choice is least redundant in context?
+
+- A. NO CHANGE
+- B. direction
+- C. direction and from any angle and orientation
+- D. direction, whichever way it was turned or oriented
+
+**20.** Which transition word or phrase is most logical in context?
+
+- F. NO CHANGE
+- G. for instance,
+- H. however,
+- J. likewise,
+
+**21.** Which choice makes the sentence most grammatically acceptable?
+
+- A. NO CHANGE
+- B. being
+- C. have been
+- D. was
+
+**22.** At this point, the writer is considering adding the following accurate sentence:
+
+> Silver died in 1963, years before the code he had helped invent came into everyday use.
+
+Should the writer make this addition here?
+
+- F. Yes, because it underscores how long the invention had to wait before it became practical.
+- G. Yes, because it explains why the equipment of the day was so expensive.
+- H. No, because it introduces a person who has not been mentioned before.
+- J. No, because it contradicts the claim that the invention was ahead of its time.
+
+**23.** Which choice makes the sentence most grammatically acceptable?
+
+- A. NO CHANGE
+- B. lasers and computers having become affordable enough
+- C. with lasers and computers that had become affordable enough
+- D. lasers and computers, which had become affordable enough
+
+**24.** Which choice makes the sentence most grammatically acceptable?
+
+- F. NO CHANGE
+- G. Code, a rectangular pattern designed largely by IBM engineer George Laurer as
+- H. Code, a rectangular pattern designed largely by IBM engineer George Laurer, as
+- J. Code, a rectangular pattern, designed largely by IBM engineer, George Laurer, as
+
+**25.** Given that all the choices are accurate, which one best concludes the essay by connecting back to its opening?
+
+- A. NO CHANGE
+- B. Marsh supermarkets operated in several Midwestern states.
+- C. Juicy Fruit gum had been on the market since the 1890s.
+- D. The problem that a dean had once declined to take on had finally been solved at the checkout counter.
+
+### PASSAGE IV: Forty Feet of Gray
+
+The east wall of the old hardware store on Grand Avenue is forty feet of gray cinder block, interrupted only by a faded parking sign. [A] Thousands of people pass it every day, and almost none of them bother to look at it. The city council should change that by funding a program that pays local artists to paint murals on neglected walls like this **[26] one, it would be** a modest investment with an unusually generous return.
+
+To begin with, murals make a street more inviting. [B] A painted wall gives pedestrians a reason to slow down, and slower foot traffic tends to mean more people wandering into nearby shops and cafés. Philadelphia, whose public mural program has produced thousands of works since the 1980s, **[27] have become** known in part for the art on **[28] it’s** buildings.
+
+**[29] In addition**, a mural program gives artists paid, visible work close to home. A single season of projects could employ painters fresh out of art school, retirees rediscovering an abandoned hobby, and **[30] also there are teenagers, who need summer work**. Many cities pair experienced muralists with young apprentices, **[31] so that the difficult skill of scaling a small sketch onto an enormous wall passes from one generation to the next**. The money stays in the neighborhood, and so does the pride.
+
+Some residents worry that the city would be choosing the art they must look at every day. That concern deserves a serious answer, and the answer is public participation. Proposed designs could be displayed at the library for comment, and the neighbors living closest to a wall could **[32] have some kind of input** before any paint is mixed. [C] A mural chosen this way **[33] belong** to its neighborhood in a way that a blank wall never could.
+
+[D] **[34] Murals, after all, have been painted for thousands of years.**
 
 **26.** Which choice makes the sentence most grammatically acceptable?
 
-- F. No Change
-- G. was
-- H. are
-- J. have been
+- F. NO CHANGE
+- G. one it would be
+- H. one, it being
+- J. one, a choice that would be
 
-**27.** Which choice is least redundant in context?
+**27.** Which choice makes the sentence most grammatically acceptable?
 
-- A. No Change
-- B. initially began at first
-- C. began
-- D. first began
+- A. NO CHANGE
+- B. have became
+- C. has become
+- D. becoming
 
-**28.** Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?
+**28.** Which choice makes the sentence most grammatically acceptable?
 
-- F. No Change
-- G. being attentive to details all the time
-- H. constant attention to detail
-- J. a person who pays attention to detail
+- F. NO CHANGE
+- G. their
+- H. its’
+- J. its
 
-**29.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the sentence would primarily lose:
+**29.** Which transition word or phrase is most logical in context?
 
-- A. an example of one of Mei's projects
-- B. a comparison between Mei and her mentor
-- C. a detail that emphasizes how long Mei studied
-- D. a detail that emphasizes the scale of the project
+- A. NO CHANGE
+- B. Nevertheless
+- C. For instance
+- D. In contrast
 
-**30.** Which choice provides the most logical transition at this point in the essay?
+**30.** Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?
 
-- F. No Change
-- G. Nevertheless,
-- H. Likewise,
-- J. For instance,
+- F. NO CHANGE
+- G. teenagers looking for summer work
+- H. summer work is needed by teenagers
+- J. teenagers, and they need summer jobs
 
-**31.** Which choice makes the sentence most grammatically acceptable?
+**31.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:
 
-- A. No Change
-- B. generous she
-- C. generous; she
-- D. generous and, she
+- A. an explanation of why pairing experienced muralists with apprentices is valuable.
+- B. a statistic showing how many apprentices a typical mural program hires.
+- C. a description of the mural planned for the hardware store wall.
+- D. an acknowledgment that some residents oppose public art.
 
-**32.** Which choice makes the sentence most grammatically acceptable?
+**32.** Which choice is clearest and most precise in context?
 
-- F. No Change
-- G. had completed
-- H. completes
-- J. has completed
+- F. NO CHANGE
+- G. be involved in some way
+- H. vote on the final design
+- J. do something about it
 
 **33.** Which choice makes the sentence most grammatically acceptable?
 
-- A. No Change
-- B. being taught
-- C. teach
-- D. teaches
+- A. NO CHANGE
+- B. have belonged
+- C. are belonging
+- D. belongs
 
-**34.** Which choice best concludes the essay by connecting to an idea from its opening paragraph?
+**34.** Given that all the choices are accurate, which one best concludes the essay by returning to the image described in the first paragraph?
 
-- F. No Change
-- G. For Mei, the program offers young people what she once had: a dark backyard and a borrowed pair of binoculars
-- H. The program meets on weekday afternoons in a rented classroom
-- J. The University of Michigan has also expanded its astronomy department
+- F. NO CHANGE
+- G. The wall on Grand Avenue has waited long enough; the council should give it something worth seeing.
+- H. Several other cities in the region have started mural programs of their own.
+- J. Exterior paint has become more durable in recent decades.
 
 *Question 35 asks about the preceding passage as a whole.*
 
 **35.** The writer wants to add the following sentence to the essay:
 
-> They kept an entire shelf of spare parts set aside just for her.
-
-For the sake of logic and cohesion, the sentence should be placed at:
-
-- A. Point A in Paragraph 1.
-- B. Point B in Paragraph 2.
-- C. Point C in Paragraph 3.
-- D. Point D in Paragraph 4.
-
-### PASSAGE V: The Second Life of Linden River Ferry
-
-In 1903, two brothers who owned a lumber mill opened the Linden River Ferry to carry workers and timber across the river, a modest aim that nonetheless shaped the town for generations. For decades, the ferry, a flat wooden barge pulled along a steel cable, **[36] is** one of the busiest places in town, crowded from early morning until well after dark. Residents valued it for its convenience, its low prices, and its lively atmosphere, and they admired the way it made the town feel like a real community.
-
-That changed in the 1950s, when a highway bridge was built a few miles **[37] downstream and, by** 1969, the ferry had closed, and the building began, slowly, to fall apart. However, many residents refused to let it disappear, and a small group began meeting every week to look for a solution. In 2015, volunteers raised money to restore the barge and its landing, **[38] a project funded almost entirely by donations**. Today, the ferry carries several thousand passengers every summer, and the people who **[39] planned** the revival say the effort was worth every hour. [40]
-
-**36.** Which choice makes the sentence most grammatically acceptable?
-
-- F. No Change
-- G. has been
-- H. was
-- J. being
-
-**37.** Which choice makes the sentence most grammatically acceptable?
-
-- A. No Change
-- B. downstream, by
-- C. downstream by
-- D. downstream. By
-
-**38.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the essay would primarily lose:
-
-- F. a detail about how the revival was paid for
-- G. an explanation of why the ferry closed
-- H. a comparison with similar places in other towns
-- J. a detail that emphasizes how popular the ferry was
-
-**39.** Which choice is clearest and most concise in context?
-
-- A. No Change
-- B. planned ahead of time in advance
-- C. planned ahead
-- D. planned in advance beforehand
-
-**40.** At this point, the writer is considering adding the following accurate sentence:
-
-> Steel cable is made by twisting many thin wires together.
-
-Should the writer make this addition here?
-
-- F. Yes, because it shows how the essay's subject compares with other examples.
-- G. Yes, because it explains a term used earlier in the paragraph.
-- H. No, because it repeats information already provided in the paragraph.
-- J. No, because it shifts the focus away from the decline and revival of the ferry.
-
-### PASSAGE VI: The Patient Art of Stained Glass
-
-[1] In a sunny studio above a hardware store in Kingshaven, New Mexico, Wendell Okonkwo works at a glass cutter and a soldering iron, beneath a window that lets in the morning light. [A] He produces windows for churches, libraries, and **[41] homes and, every** piece is made entirely by hand, without the machines that most modern glass artists rely on. [42] The work is slow, and Wendell **[43] insisted** that it should be.
-
-[2] The process **[44] requires** cutting each piece by hand and joining the pieces with strips of lead, and each step must be completed in the proper order. A single project can take weeks; a mistake late in the process can mean starting over from the beginning. [B] Some stained glass windows in Europe have survived for more than eight hundred years. The work demands steady hands, sharp eyes, and **[45] a person who has patience**.
-
-[3] Customers admired the way light changes the colors throughout the day, a feature that machine-made products rarely match. He has been practicing stained glass for thirty **[46] years and, he** has never lost interest in it. [C] He says that even now he learns something **[47] new** with every piece.
-
-[4] Recently, Wendell began teaching small classes to apprentices, **[48] groups of no more than twenty people at a time**. **[49] For this reason,** a new generation of glass artists is learning the craft that Wendell has spent decades mastering. [D] For Wendell, each new student is proof that stained glass still has a future.
-
-**41.** Which choice makes the sentence most grammatically acceptable?
-
-- A. No Change
-- B. homes every
-- C. homes, every
-- D. homes, and every
-
-**42.** At this point, the writer is considering adding the following accurate sentence:
-
-> Glass is made mostly from sand.
-
-Should the writer make this addition here?
-
-- F. Yes, because it introduces the main idea of the essay.
-- G. Yes, because it explains a term used earlier in the paragraph.
-- H. No, because it contradicts information given earlier in the paragraph.
-- J. No, because it shifts the focus away from Wendell's work as a glass artist.
-
-**43.** Which choice makes the sentence most grammatically acceptable?
-
-- A. No Change
-- B. insisting
-- C. insists
-- D. had insisted
-
-**44.** Which choice makes the sentence most grammatically acceptable?
-
-- F. No Change
-- G. requiring
-- H. have required
-- J. require
-
-**45.** Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?
-
-- A. No Change
-- B. endless patience
-- C. being patient for a long time
-- D. patience, which is needed
-
-**46.** Which choice makes the sentence most grammatically acceptable?
-
-- F. No Change
-- G. years, he
-- H. years he
-- J. years; he
-
-**47.** Which choice is least redundant in context?
-
-- A. No Change
-- B. newly new
-- C. new and never seen before
-- D. brand-new and novel
-
-**48.** If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:
-
-- F. a description of Wendell's workshop
-- G. a detail that emphasizes how long Wendell has worked
-- H. an explanation of how Wendell learned the craft
-- J. a detail that indicates how small the classes are
-
-**49.** Which choice provides the most logical transition at this point in the essay?
-
-- A. No Change
-- B. Similarly,
-- C. Additionally,
-- D. Granted,
-
-*Question 50 asks about the preceding passage as a whole.*
-
-**50.** The writer wants to add the following sentence to the essay:
-
-> Wendell keeps a box of failed pieces under his workbench as a reminder.
+> Such a review would take only a few weeks, and it would give skeptics a real chance to shape the result.
 
 The sentence would most logically be placed at:
 
-- F. Point A in Paragraph 1.
-- G. Point B in Paragraph 2.
-- H. Point C in Paragraph 3.
-- J. Point D in Paragraph 4.
+- A. Point A in Paragraph 1.
+- B. Point B in Paragraph 2.
+- C. Point C in Paragraph 4.
+- D. Point D in Paragraph 5.
+
+### PASSAGE V: Bring Back the Benches
+
+Last spring, the city quietly removed the benches from the downtown bus shelters, apparently **[36] to discourage people, from lingering**. The results have been easy to predict. Older riders now stand for twenty minutes in the summer heat, parents balance restless toddlers on their hips, and commuters with injured knees lean awkwardly against the shelters’ glass walls while they watch for the next bus.
+
+A bench is one of the cheapest pieces of public infrastructure a city can provide, **[37] yet** it does a surprising amount of work. It allows people who cannot stand for long periods to use public transit at all, and it **[38] makes a street better** during an errand or a lunch break. Removing benches does not solve whatever problem the city had in mind; it simply **[39] move** that problem around the corner while making daily life harder for everyone else.
+
+The city council should restore the benches this year and ask riders where new ones are most needed. If particular shelters attract genuine problems, those can be handled directly, with better lighting, regular cleaning, or outreach workers, rather than by taking a seat away from a grandmother on her way to the pharmacy.Public space belongs to everyone who uses it, including the people who need to sit down.
+
+**36.** Which choice makes the sentence most grammatically acceptable?
+
+- F. NO CHANGE
+- G. to discourage people from lingering
+- H. to discourage, people from lingering
+- J. to discourage people from, lingering
+
+**37.** Which transition word or phrase is most logical in context?
+
+- A. NO CHANGE
+- B. so
+- C. because
+- D. for instance
+
+**38.** Which choice is clearest and most precise in context?
+
+- F. NO CHANGE
+- G. makes a street kind of nicer
+- H. gives shoppers and workers a place to pause
+- J. improves things
+
+**39.** Which choice makes the sentence most grammatically acceptable?
+
+- A. NO CHANGE
+- B. moving
+- C. have moved
+- D. moves
+
+*Question 40 asks about the preceding passage as a whole.*
+
+**40.** Suppose the writer’s primary purpose had been to argue that a small change to public spaces can significantly affect residents’ daily lives. Would this essay accomplish that purpose?
+
+- F. No, because it focuses on the cost of public infrastructure rather than on residents.
+- G. Yes, because it shows how removing inexpensive benches has made waiting for the bus harder for many riders.
+- H. Yes, because it explains in detail how the city decided to remove the benches.
+- J. No, because it does not recommend any action to the city council.
+
+### PASSAGE VI: The Old Man Mad About Drawing
+
+Many people who can name only one Japanese print can name “The Great Wave off Kanagawa.” In it, an enormous wave curls over three slender boats, its crest breaking into clawlike fingers of **[41] foam, in the distance** Mount Fuji appears tiny beneath the wave. The print, made around 1831, belongs to Katsushika Hokusai’s series “Thirty-Six Views of Mount Fuji.” **[42] As a result,** the artist was already past seventy when he made it.
+
+Hokusai was born in 1760 in Edo, the city now called Tokyo. As a teenager he worked in a woodblock carving shop, and at eighteen he entered the studio of the painter Katsukawa Shunshō, **[43] whom** specialized in prints of kabuki actors. Restless by temperament, Hokusai changed his artistic name more than thirty times **[44] over and over again**. In 1814 he began publishing the “Hokusai Manga,” a series of volumes crowded with sketches of people, animals, and plants, the figures caught in **[45] their** everyday motions.
+
+The Fuji series made bold use of Prussian blue, a synthetic pigment that had recently become widely available in Japan. **[46] Prized for its depth and durability, Hokusai used the pigment** to give the series a striking unity of color. Because each design was carved into wooden blocks that could be inked again and again, a single image could be printed in large numbers. The prints were inexpensive, and they **[47] proved popular** with ordinary buyers in Edo.
+
+In the years after Hokusai’s death in 1849, as Japan opened to foreign trade, his prints **[48] begun** to circulate in Europe, where they impressed painters such as Claude Monet and Vincent van Gogh. The composer Claude Debussy even chose an image of the Great Wave for the cover of his orchestral work “La Mer.” **[49] Monet’s house at Giverny is now a museum.**
+
+**41.** Which choice makes the sentence most grammatically acceptable?
+
+- A. NO CHANGE
+- B. foam in the distance
+- C. foam; in the distance,
+- D. foam, in the distance,
+
+**42.** Which choice provides the most logical transition at this point in the essay?
+
+- F. NO CHANGE
+- G. In other words,
+- H. Likewise,
+- J. Remarkably,
+
+**43.** Which choice makes the sentence most grammatically acceptable?
+
+- A. NO CHANGE
+- B. who
+- C. which
+- D. whose
+
+**44.** Which choice is least redundant in context?
+
+- F. NO CHANGE
+- G. repeatedly, again and again
+- H. many times over
+- J. DELETE the underlined portion and end the sentence with a period.
+
+**45.** Which choice makes the sentence most grammatically acceptable?
+
+- A. NO CHANGE
+- B. they’re
+- C. there
+- D. its
+
+**46.** Which choice makes the sentence most grammatically acceptable?
+
+- F. NO CHANGE
+- G. Hokusai, prized for its depth and durability, used the pigment
+- H. Prized for its depth and durability, the pigment allowed Hokusai
+- J. Prized for its depth and durability, Hokusai’s use of the pigment was
+
+**47.** Which choice is clearest and most precise in context?
+
+- A. NO CHANGE
+- B. proved something
+- C. turned out
+- D. were done
+
+**48.** Which choice makes the sentence most grammatically acceptable?
+
+- F. NO CHANGE
+- G. beginning
+- H. had began
+- J. began
+
+**49.** Given that all the choices are accurate, which one best concludes the essay by returning to the idea of Hokusai’s age introduced in the first paragraph?
+
+- A. NO CHANGE
+- B. Hokusai himself never thought of his work as finished: late in life he wrote that nothing he had produced before the age of seventy was worthy of notice, and that he hoped every dot and line he drew would seem alive by the time he was one hundred and ten.
+- C. Van Gogh, in turn, made his own copies of Japanese prints by other artists.
+- D. European collectors soon began buying Japanese fans and ceramics as well.
+
+*Question 50 asks about the preceding passage as a whole.*
+
+**50.** Suppose the writer’s primary purpose had been to explain in detail how Japanese woodblock prints were carved and printed. Would this essay accomplish that purpose?
+
+- F. Yes, because it describes Hokusai’s training in a woodblock carving shop.
+- G. Yes, because it explains why Prussian blue was used in the Fuji series.
+- H. No, because it focuses on Hokusai’s career and the reception of his prints, mentioning carving only in passing.
+- J. No, because it discusses Hokusai’s paintings but not his prints.
 
 *End of Test 1.*
 
