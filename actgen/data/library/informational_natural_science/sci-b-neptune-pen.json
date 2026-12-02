@@ -16,10 +16,10 @@
     {
       "stem": "In the context of the passage, how does Galle’s observation that the new object had shifted against the background stars by the following night relate to Le Verrier’s prediction of a planet beyond Uranus?",
       "choices": [
-        "It confirms the prediction, since a moving object had been found near the predicted position.",
-        "It suggests that the prediction may be accurate, though the object could still have been a star.",
-        "It supports the prediction in some ways but not others, since the object appeared far from the predicted position.",
-        "It does not support the prediction, since a planet should not move against the background stars."
+        "The observation confirms the prediction.",
+        "The observation suggests the prediction is accurate.",
+        "The observation supports the prediction in some ways but not others.",
+        "The observation does not support the prediction."
       ],
       "fixed": true,
       "answer": 0
@@ -27,37 +27,37 @@
     {
       "stem": "Which of the following statements best summarizes the inverse problem as it is presented in the third paragraph?",
       "choices": [
-        "Astronomers had to work backward from irregularities in the motion of Uranus to infer the mass, distance, and position of an unseen body.",
-        "Astronomers had to calculate a known planet’s influence on its neighbors from its mass and orbit.",
-        "Astronomers had to determine whether Newton’s law of gravitation weakened at enormous distances.",
-        "Astronomers had to compare new star charts with older ones to find objects that had not been recorded."
+        "Astronomers worked backward from Uranus’s motion to an unseen body.",
+        "Astronomers computed a known planet’s pull on its neighbors.",
+        "Astronomers tested whether gravity weakened at great distances.",
+        "Astronomers compared star charts to find unrecorded objects."
       ]
     },
     {
       "stem": "The main purpose of the sixth paragraph is to:",
       "choices": [
-        "weigh considerations that bear on how credit for the discovery should be assigned.",
-        "describe the night on which Galle located Neptune.",
-        "explain why Uranus strayed from its predicted path.",
-        "reveal that Galileo had recorded Neptune as a star."
+        "weigh how credit for the discovery should be assigned.",
+        "describe the night Galle located Neptune.",
+        "explain why Uranus strayed from its path.",
+        "reveal that Galileo recorded Neptune as a star."
       ]
     },
     {
       "stem": "According to the passage, Galle was able to locate the new object quickly partly because he had:",
       "choices": [
-        "a newly printed star chart of the relevant region of sky.",
-        "the calculations that Adams had sent him from Cambridge.",
-        "the observations Challis had recorded in early August.",
-        "Galileo’s notebooks showing where the planet had once been seen."
+        "a newly printed star chart of that region.",
+        "the calculations Adams had sent from Cambridge.",
+        "observations Challis had recorded in August.",
+        "Galileo’s notebooks showing the planet’s position."
       ]
     },
     {
       "stem": "In the context of the passage, the statement in paragraph 2 that a few scientists wondered whether Newton’s law of gravitation weakened at enormous distances mainly serves to:",
       "choices": [
-        "show that an unseen planet was not the only explanation proposed for the behavior of Uranus.",
-        "prove that Newton’s law could not account for the motions of the planets.",
-        "explain why French observers were reluctant to search for the planet.",
-        "introduce the inverse problem as a method Le Verrier invented."
+        "show that an unseen planet was not the only explanation.",
+        "prove that Newton’s law could not explain planetary motion.",
+        "explain why French observers were reluctant to search.",
+        "present the inverse problem as Le Verrier’s invention."
       ]
     },
     {
@@ -66,16 +66,16 @@
         "had not compared his observations promptly.",
         "was searching the wrong region of the sky.",
         "had not yet received any calculations from Adams.",
-        "lacked a newly printed star chart of the region."
+        "lacked a newly printed star chart."
       ]
     },
     {
       "stem": "In the context of the passage, the detail that Le Verrier and Adams both assumed the new planet orbited farther from the sun than Neptune actually does provides support for the claim that:",
       "choices": [
-        "part of the success of their predictions depended on fortunate timing.",
-        "Adams deserved equal credit for the discovery of Neptune.",
-        "Newton’s law of gravitation weakens at enormous distances.",
-        "Galle searched a region of the sky far from the one predicted."
+        "their success depended partly on fortunate timing.",
+        "Adams deserved equal credit for the discovery.",
+        "Newton’s law weakens at enormous distances.",
+        "Galle searched far from the predicted region."
       ]
     },
     {
@@ -92,10 +92,10 @@
     {
       "stem": "Based on the passage, the phrase “at the tip of his pen” (paragraph 1) is most likely meant to be read:",
       "choices": [
-        "figuratively; it emphasizes that Le Verrier located the planet through calculation rather than through a telescope.",
-        "figuratively; it implies that Le Verrier exaggerated his findings when he wrote about them.",
-        "literally; it refers to a mark Le Verrier drew on the star chart that Galle used.",
-        "literally; it describes the instrument Le Verrier used to sketch the planet’s appearance."
+        "figuratively; it stresses that calculation, not a telescope, found the planet.",
+        "figuratively; it implies Le Verrier exaggerated his findings.",
+        "literally; it refers to a mark drawn on Galle’s chart.",
+        "literally; it describes a pen used to sketch the planet."
       ]
     }
   ]

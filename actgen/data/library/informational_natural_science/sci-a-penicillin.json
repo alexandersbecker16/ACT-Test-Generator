@@ -16,10 +16,10 @@
     {
       "stem": "In the context of the passage, how does the outcome of the May 1940 mouse experiment relate to the idea that penicillin could cure infections in human patients?",
       "choices": [
-        "It confirms the idea.",
-        "It suggests the idea is accurate but does not confirm it.",
-        "It supports the idea in some ways but not in others.",
-        "It does not support the idea."
+        "The outcome confirms the idea.",
+        "The outcome suggests the idea is accurate.",
+        "The outcome supports the idea in some ways but not others.",
+        "The outcome does not support the idea."
       ],
       "fixed": true,
       "answer": 1
@@ -27,73 +27,73 @@
     {
       "stem": "Which of the following statements best summarizes Fleming’s difficulties with penicillin as they are presented in the third paragraph?",
       "choices": [
-        "He could not purify or stabilize the substance and doubted it would work in the body, so he used it chiefly as a laboratory tool.",
-        "He could not find a mold that produced penicillin, so he abandoned his research for a decade.",
-        "He purified penicillin successfully but could not persuade drug companies to manufacture it.",
-        "He found that penicillin harmed white blood cells, so he concluded it was too dangerous to give to patients."
+        "He could not purify it, so it stayed a lab tool.",
+        "He could find no mold that produced penicillin.",
+        "He purified it but found no company to make it.",
+        "He found it harmed white blood cells, so he stopped."
       ]
     },
     {
       "stem": "The main purpose of the sixth paragraph is to:",
       "choices": [
-        "explain how penicillin production was expanded to an industrial scale in the United States.",
-        "describe the first test of penicillin in a human patient.",
-        "explain how penicillin destroys bacteria without harming human tissue.",
-        "describe how Heatley’s extraction method made penicillin stable enough to study."
+        "explain how penicillin production reached an industrial scale.",
+        "describe the first test of penicillin in a patient.",
+        "explain how penicillin spares human tissue.",
+        "describe how Heatley’s method stabilized penicillin."
       ]
     },
     {
       "stem": "According to the passage, Florey and Chain came across Fleming’s work while they were:",
       "choices": [
-        "searching the scientific literature for natural substances that could fight bacteria.",
-        "treating soldiers wounded in the Normandy landings.",
-        "working alongside Fleming at St Mary’s Hospital in London.",
-        "testing molds sent to the laboratory in Peoria."
+        "searching the literature for natural antibacterial substances.",
+        "treating soldiers wounded at Normandy.",
+        "working with Fleming at St Mary’s Hospital.",
+        "testing molds sent to the lab in Peoria."
       ]
     },
     {
       "stem": "In the context of the passage, the statement in paragraph 1 that discovering a substance and delivering a medicine are two entirely different achievements mainly serves to:",
       "choices": [
-        "introduce a distinction that organizes the rest of the passage.",
-        "argue that Fleming deserves no credit for penicillin.",
-        "explain why Mary Hunt searched a Peoria market for mold.",
-        "contrast the methods of American and British drug companies."
+        "introduce a distinction that organizes the passage.",
+        "argue that Fleming deserves no credit.",
+        "explain why Mary Hunt searched a market for mold.",
+        "contrast American and British drug companies."
       ]
     },
     {
       "stem": "According to the passage, the Oxford researchers recovered penicillin from Albert Alexander’s urine because:",
       "choices": [
-        "their supply of the drug was too small to continue his treatment otherwise.",
-        "Fleming had shown that the drug became stronger after passing through the body.",
-        "Alexander’s infection had been cured and the leftover drug was needed for the mice.",
-        "the drug lost its strength within days if it was stored in broth."
+        "their drug supply was otherwise too small.",
+        "Fleming showed the drug grew stronger in the body.",
+        "the leftover drug was needed for the mice.",
+        "the drug weakened within days when stored in broth."
       ]
     },
     {
       "stem": "In the context of the passage, the detail that penicillin disrupts the building of a structure that animal cells do not possess provides support for the claim that:",
       "choices": [
-        "penicillin can kill bacteria while largely sparing a patient’s own cells.",
-        "bacteria exposed to too little penicillin can become resistant to it.",
-        "penicillin loses its strength within days of being produced.",
-        "corn steep liquor increases the amount of penicillin a mold produces."
+        "penicillin can kill bacteria while sparing human cells.",
+        "underdosed bacteria can become resistant to penicillin.",
+        "penicillin loses strength within days of production.",
+        "corn steep liquor boosts a mold’s penicillin output."
       ]
     },
     {
       "stem": "According to the passage, scientists in Peoria increased penicillin output by:",
       "choices": [
-        "adding corn steep liquor and growing the mold submerged in large aerated tanks.",
-        "growing the mold in hospital bedpans and other shallow vessels.",
-        "drawing penicillin out of broth with solvents and returning it to water.",
-        "growing the mold on plates of Staphylococcus bacteria."
+        "adding corn steep liquor and using aerated tanks.",
+        "growing the mold in hospital bedpans.",
+        "extracting penicillin from broth with solvents.",
+        "growing the mold on Staphylococcus plates."
       ]
     },
     {
       "stem": "Based on the passage, the phrase “a key no one had thought to try in a lock” (paragraph 3) is most likely meant to be read:",
       "choices": [
-        "literally; as a description of a locked cabinet in which Fleming stored his mold cultures.",
-        "literally; as a reference to a laboratory instrument Fleming used to open his culture plates.",
-        "figuratively; as a way of saying that penicillin’s potential as a medicine had gone untested.",
-        "figuratively; as a way of saying that Fleming deliberately hid his results from other scientists."
+        "literally; as a locked cabinet for Fleming’s cultures.",
+        "literally; as a tool for opening culture plates.",
+        "figuratively; as penicillin’s untested potential as a medicine.",
+        "figuratively; as Fleming hiding his results from others."
       ],
       "fixed": true,
       "answer": 2

@@ -16,10 +16,10 @@
     {
       "stem": "In the context of the passage, how does the presence of sturdy ribs in Tiktaalik relate to the idea that the animal could support its body out of water?",
       "choices": [
-        "It confirms the idea, proving that Tiktaalik lived mainly on land.",
-        "It suggests that the idea is accurate, since such ribs may have helped hold up the animal’s body.",
-        "It supports the idea in some ways but not others, since the ribs were fused to the skull.",
-        "It does not support the idea, since Tiktaalik had gills like a fish."
+        "The ribs confirm the idea.",
+        "The ribs suggest the idea is accurate.",
+        "The ribs support the idea in some ways but not others.",
+        "The ribs do not support the idea."
       ],
       "fixed": true,
       "answer": 1
@@ -27,19 +27,19 @@
     {
       "stem": "Which of the following statements best summarizes the team’s reasoning as it is presented in the second paragraph?",
       "choices": [
-        "The team sought exposed river sediments about 375 million years old, a search that led them to the Canadian Arctic.",
-        "The team searched where other paleontologists had already found a promising bone.",
-        "The team chose deep-ocean sediments because the earliest tetrapods lived in the open sea.",
-        "The team looked for rocks about 365 million years old because tetrapods of that age were poorly known."
+        "The team sought exposed river sediments about 375 million years old.",
+        "The team searched where others had found a promising bone.",
+        "The team chose deep-ocean sediments for the earliest tetrapods.",
+        "The team sought rocks about 365 million years old."
       ]
     },
     {
       "stem": "The main purpose of the third paragraph is to:",
       "choices": [
-        "describe the difficulties of Arctic fieldwork and the team’s early lack of success.",
-        "explain why the team chose rocks of a particular age.",
-        "describe the anatomy of the animal the team eventually found.",
-        "explain how the team chose a name for its discovery."
+        "describe hard Arctic fieldwork and the early lack of success.",
+        "explain why the team chose rocks of that age.",
+        "describe the anatomy of the animal found.",
+        "explain how the team named its discovery."
       ]
     },
     {
@@ -54,28 +54,28 @@
     {
       "stem": "In the context of the passage, the statement in paragraph 1 that the rocks were selected on paper mainly serves to:",
       "choices": [
-        "emphasize that the search was guided by reasoning rather than by an earlier lucky find.",
-        "indicate that the team relied on maps instead of doing any fieldwork.",
-        "explain why the team’s first expedition produced only fragments.",
-        "criticize earlier paleontologists for ignoring the Canadian Arctic."
+        "stress that reasoning, not a lucky find, guided the search.",
+        "show that the team relied on maps, not fieldwork.",
+        "explain why the first expedition found only fragments.",
+        "criticize others for ignoring the Canadian Arctic."
       ]
     },
     {
       "stem": "According to the passage, Tiktaalik had a genuine neck because:",
       "choices": [
-        "its skull was not fused to its shoulder bones.",
-        "its eyes were positioned on top of its head.",
-        "its front fins contained bones like those of a wrist.",
-        "its ribs were sturdy enough to support its body."
+        "its skull was not fused to its shoulders.",
+        "its eyes sat on top of its head.",
+        "its front fins contained wrist-like bones.",
+        "its ribs could support its body."
       ]
     },
     {
       "stem": "In the context of the passage, the detail that trackways in Poland were apparently made by limbed animals millions of years before Tiktaalik lived provides support for the claim that:",
       "choices": [
-        "the transition from fishes to tetrapods was more tangled than any single sequence.",
-        "Tiktaalik was the direct ancestor of all later land animals.",
-        "the Canadian Arctic is the only region holding fossils of the transition.",
-        "rocks about 375 million years old contain the oldest known tetrapods."
+        "the transition to tetrapods was more tangled than one sequence.",
+        "Tiktaalik was the ancestor of all later land animals.",
+        "only the Canadian Arctic holds fossils of the transition.",
+        "rocks about 375 million years old hold the oldest tetrapods."
       ]
     },
     {
@@ -90,10 +90,10 @@
     {
       "stem": "Based on the passage, the phrase “a calendar whose pages could be turned” (paragraph 7) is most likely meant to be read:",
       "choices": [
-        "figuratively; it conveys that rocks of a known age could be searched for creatures from a particular time.",
-        "figuratively; it implies that the team could work only during certain months of the year.",
-        "literally; it refers to a schedule the team kept during the short Arctic summer.",
-        "literally; it describes layers of rock that peel apart like sheets of paper."
+        "figuratively; it conveys that dated rocks reveal particular eras.",
+        "figuratively; it implies the team worked only certain months.",
+        "literally; it refers to the team’s Arctic summer schedule.",
+        "literally; it describes rock layers peeling apart like paper."
       ]
     }
   ]

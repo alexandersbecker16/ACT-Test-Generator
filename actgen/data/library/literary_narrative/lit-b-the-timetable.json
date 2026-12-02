@@ -24,22 +24,22 @@
   ],
   "questions": [
     {"stem": "The point of view from which the passage is told is best described as that of a:", "choices": [
-      "third-person narrator who follows Bea’s present experience and her memories of the past.",
-      "first-person narrator who is June, recalling a trip she took with Bea.",
-      "first-person narrator who is a passenger seated across the aisle from the two women.",
-      "third-person narrator who describes only events that took place in 1975."
+      "third-person narrator following Bea’s present experience and memories.",
+      "first-person narrator, June, recalling a trip with Bea.",
+      "first-person narrator seated across the aisle from the women.",
+      "third-person narrator describing only events of 1975."
     ]},
     {"stem": "The passage as a whole can best be described as an exploration of:", "choices": [
-      "a long friendship in which two women discover that a shared regret was based on a misunderstanding.",
-      "the history of passenger railroads in the western United States.",
-      "a bitter argument between two old friends about which of them ruined their plans.",
-      "a widow’s decision to sell her belongings and move to California."
+      "two friends discovering that a shared regret was a misunderstanding.",
+      "the history of western passenger railroads.",
+      "a bitter argument over who ruined their plans.",
+      "a widow’s decision to sell everything and move west."
     ]},
     {"stem": "It can reasonably be inferred from the passage that, in 1975, June and Bea each:", "choices": [
-      "felt responsible for the canceled trip and believed the other one was disappointed.",
-      "secretly took the train trip without the other.",
-      "wanted to cancel the trip because they had lost interest in traveling.",
-      "blamed Howard for preventing them from leaving in August."
+      "blamed herself for the trip’s cancellation.",
+      "secretly took the train trip alone.",
+      "lost interest in traveling altogether.",
+      "blamed Howard for stopping their August departure."
     ]},
     {"stem": "In paragraph 11, the women’s response to learning that each had blamed herself can best be described as:", "choices": [
       "helpless, shared laughter.",
@@ -48,9 +48,9 @@
       "tearful apology."
     ]},
     {"stem": "In the passage, Bea is characterized as someone who:", "choices": [
-      "has held on quietly and faithfully to the plan she and June once made.",
-      "has forgotten most of the details of the spring of 1975.",
-      "regrets ever having agreed to take a trip with June.",
+      "has quietly held on to their old plan.",
+      "has forgotten most details of spring 1975.",
+      "regrets agreeing to travel with June.",
       "is careless with old papers and keepsakes."
     ]},
     {"stem": "According to the passage, the original blue line on the timetable stopped:", "choices": [
@@ -60,10 +60,10 @@
       "at San Francisco."
     ]},
     {"stem": "One main point of the fifth paragraph is that:", "choices": [
-      "Bea vividly remembers the diner where she and June planned their trip and marked the route.",
-      "the waitress at the diner helped June and Bea choose the cities they would visit.",
-      "June and Bea argued about whether San Francisco deserved three stars.",
-      "Bea has forgotten nearly everything that happened during her college years."
+      "Bea vividly remembers the diner where they planned the route.",
+      "the waitress helped them choose their cities.",
+      "June and Bea argued over San Francisco’s three stars.",
+      "Bea has forgotten most of her college years."
     ]},
     {"stem": "In the passage, the knocking radiator in Bea’s apartment is directly compared to:", "choices": [
       "a neighbor with a complaint.",
@@ -72,10 +72,10 @@
       "a dog chewing on paper."
     ]},
     {"stem": "The last paragraph suggests that Bea:", "choices": [
-      "wants June to share in completing the journey they planned together.",
-      "has decided to get off the train in Salt Lake and return home.",
-      "has run out of ink before she could finish the line.",
-      "no longer believes the trip is worth finishing."
+      "wants June to share in completing their journey.",
+      "plans to leave the train at Salt Lake.",
+      "ran out of ink before finishing the line.",
+      "no longer thinks the trip is worth finishing."
     ]}
   ]
 }

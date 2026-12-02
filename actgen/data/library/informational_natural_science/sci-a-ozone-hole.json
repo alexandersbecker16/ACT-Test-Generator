@@ -16,10 +16,10 @@
     {
       "stem": "In the context of the passage, how does the 1987 aircraft finding that ozone was scarce wherever chlorine monoxide was abundant relate to the idea that chlorine caused the Antarctic ozone loss?",
       "choices": [
-        "It confirms the idea.",
-        "It suggests the idea is accurate but does not confirm it.",
-        "It supports the idea in some ways but not in others.",
-        "It does not support the idea."
+        "The finding confirms the idea.",
+        "The finding suggests the idea is accurate.",
+        "The finding supports the idea in some ways but not others.",
+        "The finding does not support the idea."
       ],
       "fixed": true,
       "answer": 0
@@ -27,25 +27,25 @@
     {
       "stem": "Which of the following statements best summarizes the process of ozone destruction as it is presented in the third paragraph?",
       "choices": [
-        "A chlorine atom breaks down ozone and is freed again after each cycle, so one atom can destroy thousands of ozone molecules.",
-        "Ultraviolet light splits ozone into chlorine and oxygen, which then recombine to form CFCs.",
-        "Chlorine monoxide combines with ozone to form the ice clouds that appear over Antarctica.",
-        "Each chlorine atom destroys a single ozone molecule and is then permanently locked away."
+        "One chlorine atom is recycled to destroy thousands of ozone molecules.",
+        "Ultraviolet light splits ozone into parts that form CFCs.",
+        "Chlorine monoxide and ozone combine to form ice clouds.",
+        "Each chlorine atom destroys one ozone molecule, then is locked away."
       ]
     },
     {
       "stem": "The main purpose of the sixth paragraph is to:",
       "choices": [
-        "explain why ozone loss is especially severe over Antarctica in the spring.",
-        "describe the instrument used to measure ozone at the Halley station.",
-        "explain how CFCs travel from the ground to the stratosphere.",
+        "explain why Antarctic ozone loss is severe in spring.",
+        "describe the instrument used at the Halley station.",
+        "explain how CFCs reach the stratosphere.",
         "describe the terms of the Montreal Protocol."
       ]
     },
     {
       "stem": "According to the passage, CFCs were attractive for industrial use because they:",
       "choices": [
-        "do not burn, do not corrode metal, and are not toxic to people.",
+        "do not burn, corrode metal, or poison people.",
         "absorb ultraviolet radiation before it reaches the ground.",
         "break down quickly in the lower atmosphere.",
         "help form protective clouds in the stratosphere."
@@ -64,7 +64,7 @@
       "stem": "According to the passage, the Dobson spectrophotometer measures ozone by:",
       "choices": [
         "comparing the intensities of different wavelengths of sunlight.",
-        "collecting air samples from aircraft flying into the polar vortex.",
+        "collecting air samples from aircraft in the polar vortex.",
         "counting the chlorine atoms released from CFCs.",
         "photographing polar clouds from high altitude."
       ]
@@ -90,10 +90,10 @@
     {
       "stem": "Based on the passage, the phrase “a passport to the stratosphere” (paragraph 2) is most likely meant to be read:",
       "choices": [
-        "literally; as a reference to documents required for high-altitude research flights.",
-        "literally; as a description of a permit manufacturers needed to sell CFCs.",
-        "figuratively; as a way of saying that the stability of CFCs let them survive long enough to reach the upper atmosphere.",
-        "figuratively; as a way of saying that CFCs had become a fashionable subject among atmospheric scientists."
+        "literally; as documents needed for research flights.",
+        "literally; as a permit needed to sell CFCs.",
+        "figuratively; as CFCs’ stability letting them reach the stratosphere.",
+        "figuratively; as CFCs becoming a fashionable research topic."
       ],
       "fixed": true,
       "answer": 2

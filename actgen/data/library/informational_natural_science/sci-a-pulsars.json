@@ -16,10 +16,10 @@
     {
       "stem": "In the context of the passage, how does Bell’s discovery of a second pulsing source in a different part of the sky relate to the idea that the signals came from an alien civilization?",
       "choices": [
-        "It confirms the idea.",
-        "It suggests the idea is accurate but does not confirm it.",
-        "It supports the idea in some ways but not in others.",
-        "It does not support the idea."
+        "The second source confirms the idea.",
+        "The second source suggests the idea is accurate.",
+        "The second source supports the idea in some ways but not others.",
+        "The second source does not support the idea."
       ],
       "fixed": true,
       "answer": 3
@@ -27,37 +27,37 @@
     {
       "stem": "Which of the following statements best summarizes the purpose of the telescope as it is presented in the second paragraph?",
       "choices": [
-        "It was built to learn how small quasars are by observing how their signals flicker in the solar wind.",
-        "It was built to search the sky for messages from alien civilizations.",
-        "It was built to locate neutron stars left behind by exploding stars.",
-        "It was built to measure radio interference from cars and machinery near Cambridge."
+        "It was built to gauge quasars’ size from their flickering.",
+        "It was built to search for alien messages.",
+        "It was built to locate neutron stars.",
+        "It was built to measure local radio interference."
       ]
     },
     {
       "stem": "The main purpose of the sixth paragraph is to:",
       "choices": [
-        "explain what pulsars are and describe a discovery that fit that explanation.",
-        "describe how Bell found additional pulsing sources shortly before Christmas.",
-        "explain why Bell was left out of the 1974 Nobel Prize.",
-        "describe how the telescope near Cambridge was constructed."
+        "explain pulsars and a discovery that fit that explanation.",
+        "describe Bell’s additional finds before Christmas.",
+        "explain why Bell was left out of the Nobel.",
+        "describe how the telescope was constructed."
       ]
     },
     {
       "stem": "According to the passage, Bell’s responsibilities on the telescope project included:",
       "choices": [
-        "reading the telescope’s chart paper by hand.",
-        "designing the telescope’s program for studying quasars.",
-        "writing the paper that explained pulsars as neutron stars.",
-        "observing the Crab Nebula with an optical telescope."
+        "reading the chart paper by hand.",
+        "designing the telescope’s quasar program.",
+        "writing the paper explaining pulsars as neutron stars.",
+        "observing the Crab Nebula optically."
       ]
     },
     {
       "stem": "In the context of the passage, the statement in paragraph 1 that the mark could easily have been dismissed as interference from a passing car or a faulty instrument mainly serves to:",
       "choices": [
-        "emphasize how unremarkable the signal first looked and thus how attentive Bell was to notice it.",
-        "explain why Hewish concluded that the signal was produced by a car.",
-        "show that the telescope near Cambridge frequently broke down.",
-        "introduce the reason the Nobel committee overlooked Bell’s work."
+        "stress how ordinary the signal looked and how attentive Bell was.",
+        "explain why Hewish blamed a car for the signal.",
+        "show that the telescope often broke down.",
+        "explain why the Nobel committee overlooked Bell."
       ]
     },
     {
@@ -65,35 +65,35 @@
       "choices": [
         "almost exactly one and a third seconds apart.",
         "about four minutes apart.",
-        "about a quarter of an inch apart on the original chart.",
+        "a quarter of an inch apart on the chart.",
         "irregularly, with long gaps between bursts."
       ]
     },
     {
       "stem": "In the context of the passage, the detail that the signal arrived about four minutes earlier each night provides support for the claim that:",
       "choices": [
-        "the source was fixed among the stars rather than located on Earth.",
-        "the source was spinning faster with each passing night.",
-        "the signal was produced by the solar wind.",
-        "the team needed a faster recorder to study the signal."
+        "the source was fixed among the stars, not on Earth.",
+        "the source spun faster each night.",
+        "the solar wind produced the signal.",
+        "the team needed a faster recorder."
       ]
     },
     {
       "stem": "According to the passage, Bell used the money from her 2018 Breakthrough Prize to:",
       "choices": [
-        "help fund graduate students from groups underrepresented in physics.",
+        "fund graduate students from underrepresented groups.",
         "build a new radio telescope near Cambridge.",
-        "pay for a search for signals from alien civilizations.",
-        "create an award for women who study neutron stars."
+        "pay for a search for alien signals.",
+        "create an award for women in physics."
       ]
     },
     {
       "stem": "Based on the passage, the phrase “a forest of wooden posts” (paragraph 2) is most likely meant to be read:",
       "choices": [
-        "literally; as an indication that the telescope was built inside a wooded area.",
-        "literally; as an explanation that the posts were cut from living trees on the site.",
-        "figuratively; as a way of conveying the great number of posts that made up the telescope.",
-        "figuratively; as a way of emphasizing how difficult the telescope was to operate."
+        "literally; as a telescope built in a wooded area.",
+        "literally; as posts cut from living trees on site.",
+        "figuratively; as conveying the huge number of posts.",
+        "figuratively; as conveying how hard the telescope was to run."
       ],
       "fixed": true,
       "answer": 2

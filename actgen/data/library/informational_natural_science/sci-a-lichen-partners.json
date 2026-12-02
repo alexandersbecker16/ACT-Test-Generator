@@ -16,10 +16,10 @@
     {
       "stem": "In the context of the passage, how does the 2016 discovery of yeasts in lichen cortexes relate to Schwendener’s dual hypothesis?",
       "choices": [
-        "It confirms the hypothesis.",
-        "It suggests the hypothesis is accurate but does not confirm it.",
-        "It supports the hypothesis in some ways but not in others.",
-        "It does not support the hypothesis."
+        "The discovery confirms the hypothesis.",
+        "The discovery suggests the hypothesis is accurate.",
+        "The discovery supports the hypothesis in some ways but not others.",
+        "The discovery does not support the hypothesis."
       ],
       "fixed": true,
       "answer": 2
@@ -27,19 +27,19 @@
     {
       "stem": "Which of the following statements best summarizes the response of lichen specialists to Schwendener’s proposal as it is presented in the third paragraph?",
       "choices": [
-        "Many rejected it, partly because it threatened the standing of lichenology as a separate science.",
-        "Most accepted it at once because it explained how lichens break down rock.",
-        "They welcomed it but argued that the algae, not the fungus, controlled the partnership.",
-        "They rejected it because they had already detected a third partner in lichens."
+        "Many rejected it, partly to protect lichenology’s standing.",
+        "Most accepted it because it explained rock weathering.",
+        "They welcomed it but said the algae were in control.",
+        "They rejected it, having already found a third partner."
       ]
     },
     {
       "stem": "The main purpose of the sixth paragraph is to:",
       "choices": [
-        "explain why the yeast went unnoticed and how widespread it turned out to be.",
-        "describe the chemical that gives one Montana lichen its yellow color.",
+        "explain why the yeast went unnoticed and how common it is.",
+        "describe the chemical that colors one Montana lichen.",
         "explain how the word symbiosis came into use.",
-        "argue that lichens should once again be classified as plants."
+        "argue that lichens should again be classed as plants."
       ]
     },
     {
@@ -54,9 +54,9 @@
     {
       "stem": "In the context of the passage, the statement in paragraph 5 that genetic studies had found the two Montana lichens shared the same fungus and the same alga mainly serves to:",
       "choices": [
-        "establish the puzzle that led researchers to a third partner.",
-        "prove that the two lichens belong to a single species.",
-        "show that Schwendener’s hypothesis had been mistaken.",
+        "establish the puzzle that led to a third partner.",
+        "prove that the two lichens are one species.",
+        "show that Schwendener’s hypothesis was mistaken.",
         "explain how vulpinic acid is produced."
       ]
     },
@@ -72,10 +72,10 @@
     {
       "stem": "In the context of the passage, the detail that related yeasts were found in lichens collected on six continents provides support for the claim that:",
       "choices": [
-        "the third partner is a widespread part of lichens rather than a local oddity.",
-        "the yeast is responsible for producing vulpinic acid.",
-        "lichens should be considered small ecosystems rather than plants.",
-        "standard genetic tests were designed to detect the yeast."
+        "the third partner is widespread, not a local oddity.",
+        "the yeast produces vulpinic acid.",
+        "lichens are small ecosystems rather than plants.",
+        "standard genetic tests were built to find the yeast."
       ]
     },
     {
@@ -90,10 +90,10 @@
     {
       "stem": "Based on the passage, the phrase “the very foundation of their discipline” (paragraph 3) is most likely meant to be read:",
       "choices": [
-        "literally; as a description of damage to the buildings where lichenologists worked.",
-        "literally; as a reference to the way lichens slowly crumble the stone they grow on.",
-        "figuratively; as a way of saying that the proposal undermined the basis for lichenology as an independent field.",
-        "figuratively; as a way of saying that lichenologists’ arguments were poorly constructed."
+        "literally; as damage to lichenologists’ buildings.",
+        "literally; as lichens crumbling the stone they grow on.",
+        "figuratively; as a threat to lichenology as a separate field.",
+        "figuratively; as a claim that lichenologists’ arguments were weak."
       ],
       "fixed": true,
       "answer": 2

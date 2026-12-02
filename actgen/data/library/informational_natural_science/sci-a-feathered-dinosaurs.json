@@ -16,10 +16,10 @@
     {
       "stem": "In the context of the passage, how does the agility of Deinonychus relate to Ostrom’s idea that the animal had a high, birdlike metabolism?",
       "choices": [
-        "It confirms the idea.",
-        "It suggests the idea is accurate but does not confirm it.",
-        "It supports the idea in some ways but not in others.",
-        "It does not support the idea."
+        "The agility confirms the idea.",
+        "The agility suggests the idea is accurate.",
+        "The agility supports the idea in some ways but not others.",
+        "The agility does not support the idea."
       ],
       "fixed": true,
       "answer": 1
@@ -27,36 +27,36 @@
     {
       "stem": "Which of the following statements best summarizes Heilmann’s argument as it is presented in the fourth paragraph?",
       "choices": [
-        "Because dinosaurs seemed to lack collarbones, and lost structures were thought unable to reappear, birds could not have descended from dinosaurs.",
-        "Because Archaeopteryx had teeth and a bony tail, it could not have been related to birds.",
-        "Because theropods possessed wishbones, birds must have descended from theropods.",
-        "Because dinosaurs were sluggish and cold-blooded, they could never have evolved flight."
+        "Dinosaurs lacked collarbones, so birds could not descend from them.",
+        "Archaeopteryx’s teeth showed it was unrelated to birds.",
+        "Theropod wishbones proved that birds descended from theropods.",
+        "Sluggish, cold-blooded dinosaurs could never have evolved flight."
       ]
     },
     {
       "stem": "The main purpose of the fifth paragraph is to:",
       "choices": [
-        "describe how Ostrom came to argue that birds descended from theropod dinosaurs.",
-        "describe the excavation of Deinonychus in southern Montana.",
-        "explain how the Solnhofen limestone preserved the feathers of Archaeopteryx.",
-        "explain why paleontologists abandoned Huxley’s idea in the twentieth century."
+        "describe how Ostrom linked birds to theropods.",
+        "describe the excavation of Deinonychus in Montana.",
+        "explain how Solnhofen limestone preserved feathers.",
+        "explain why scientists abandoned Huxley’s idea."
       ]
     },
     {
       "stem": "According to the passage, Archaeopteryx had which of the following reptile-like features?",
       "choices": [
-        "Teeth, clawed fingers, and a long, bony tail",
+        "Teeth, clawed fingers, and a bony tail",
         "Feathered wings and a wishbone",
-        "A sickle-shaped claw on the second toe of each foot",
-        "A fringe of hairlike filaments along its back"
+        "A sickle-shaped claw on each foot",
+        "Hairlike filaments along its back"
       ]
     },
     {
       "stem": "In the context of the passage, the statement in paragraph 4 that Heilmann’s objection rested on an absence of evidence mainly serves to:",
       "choices": [
-        "point out the weakness that later discoveries of theropod wishbones exposed.",
-        "show that Heilmann never examined any fossils himself.",
-        "explain why the Dutch fossil had been catalogued as a pterosaur.",
+        "note a weakness that later wishbone finds exposed.",
+        "show that Heilmann never examined fossils himself.",
+        "explain why the Dutch fossil was mislabeled.",
         "argue that Archaeopteryx was not truly a bird."
       ]
     },
@@ -72,28 +72,28 @@
     {
       "stem": "In the context of the passage, the detail that the tail of Deinonychus was stiffened by bundles of thin bony rods provides support for the claim that:",
       "choices": [
-        "the animal was agile and capable of sudden turns.",
-        "the animal used its tail as a weapon against prey.",
+        "the animal was agile and could turn suddenly.",
+        "the animal used its tail as a weapon.",
         "the animal could glide short distances.",
-        "the animal was closely related to pterosaurs."
+        "the animal was related to pterosaurs."
       ]
     },
     {
       "stem": "According to the passage, researchers determined the coloring of the tail of Sinosauropteryx by:",
       "choices": [
-        "identifying pigment-holding structures with an electron microscope.",
-        "comparing its filaments with the feathers of living birds.",
-        "studying the colors still visible on the surface of the slab.",
-        "examining the minerals in the rock that surrounded the fossil."
+        "identifying pigment structures with an electron microscope.",
+        "comparing its filaments with living birds’ feathers.",
+        "studying colors still visible on the slab.",
+        "examining minerals in the surrounding rock."
       ]
     },
     {
       "stem": "Based on the passage, the phrase “opened a door that has never closed” (paragraph 7) is most likely meant to be read:",
       "choices": [
-        "literally; as a description of the entrance to the quarry where Deinonychus was excavated.",
-        "literally; as a reference to a museum display case built to hold the Deinonychus claw.",
-        "figuratively; as a way of saying that Ostrom’s find began a line of research that continues today.",
-        "figuratively; as a way of saying that Ostrom found the Montana site purely by luck."
+        "literally; as the entrance to the Deinonychus quarry.",
+        "literally; as a display case for the Deinonychus claw.",
+        "figuratively; as research that Ostrom’s find began and that continues.",
+        "figuratively; as a claim that Ostrom’s find was pure luck."
       ],
       "fixed": true,
       "answer": 2

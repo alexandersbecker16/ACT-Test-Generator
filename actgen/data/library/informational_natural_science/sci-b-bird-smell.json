@@ -16,10 +16,10 @@
     {
       "stem": "In the context of the passage, how does Bang’s finding that turkey vultures have large olfactory bulbs relate to the idea that these birds use their sense of smell?",
       "choices": [
-        "It confirms the idea, proving that every bird with a large bulb finds food by smell.",
-        "It suggests that the idea is accurate, since such large bulbs very likely serve a purpose.",
-        "It supports the idea in some ways but not others, since songbirds have equally large bulbs.",
-        "It does not support the idea, since the size of the bulb has no connection to smell."
+        "The finding confirms the idea.",
+        "The finding suggests the idea is accurate.",
+        "The finding supports the idea in some ways but not others.",
+        "The finding does not support the idea."
       ],
       "fixed": true,
       "answer": 1
@@ -27,19 +27,19 @@
     {
       "stem": "Which of the following statements best summarizes Audubon’s experiments as they are presented in the second paragraph?",
       "choices": [
-        "Vultures ignored a hidden carcass but attacked a stuffed deer skin, which led to the conclusion that they hunt by sight.",
-        "Vultures gathered above gas leaks that had been scented with ethyl mercaptan.",
-        "Vultures located carcasses that had been hidden beneath a forest canopy.",
-        "Black vultures and turkey vultures responded in the same way to the smell of a carcass."
+        "Vultures ignored a hidden carcass but attacked a stuffed skin.",
+        "Vultures gathered above scented gas leaks.",
+        "Vultures found carcasses hidden beneath a forest canopy.",
+        "Black and turkey vultures responded alike to a carcass."
       ]
     },
     {
       "stem": "The main purpose of the fifth paragraph is to:",
       "choices": [
-        "explain why dimethyl sulfide could help seabirds locate food over the open ocean.",
-        "describe Bang’s measurements of the brains of tubenoses.",
-        "present evidence that floating plastic harms seabirds.",
-        "explain how kiwis locate earthworms at night."
+        "explain how dimethyl sulfide could guide seabirds to food.",
+        "describe Bang’s measurements of tubenose brains.",
+        "show that floating plastic harms seabirds.",
+        "explain how kiwis find earthworms at night."
       ]
     },
     {
@@ -47,24 +47,24 @@
       "choices": [
         "nostrils at the tip of their long bills.",
         "unusually large eyes for foraging at night.",
-        "an ability to sense dimethyl sulfide in the soil.",
-        "long bills that can feel vibrations in the leaf litter."
+        "an ability to sense dimethyl sulfide in soil.",
+        "long bills that sense vibrations in leaf litter."
       ]
     },
     {
       "stem": "In the context of the passage, the statement in paragraph 2 that Audubon’s birds may have been black vultures mainly serves to:",
       "choices": [
-        "point out a possible flaw in the experiments that shaped the textbook view.",
-        "show that black vultures have the largest olfactory bulbs of any bird.",
-        "explain why the oil company added ethyl mercaptan to its gas.",
-        "praise Audubon’s accuracy as a painter of American birds."
+        "note a possible flaw in experiments behind the textbook view.",
+        "show that black vultures have the largest olfactory bulbs.",
+        "explain why ethyl mercaptan was added to gas.",
+        "praise Audubon’s accuracy as a bird painter."
       ]
     },
     {
       "stem": "According to the passage, dimethyl sulfide is released when:",
       "choices": [
-        "phytoplankton are damaged, especially by grazing krill and other tiny animals.",
-        "seabirds feed on fish near the ocean surface.",
+        "phytoplankton are damaged, as by grazing krill.",
+        "seabirds feed on fish near the surface.",
         "natural gas escapes from leaking pipelines.",
         "carcasses decay beneath a forest canopy."
       ]
@@ -72,10 +72,10 @@
     {
       "stem": "In the context of the passage, the detail that floating plastic coated with algae emits DMS provides support for the claim that:",
       "choices": [
-        "the same cue that guides seabirds to food may also mislead them.",
-        "tubenoses have smaller olfactory bulbs than songbirds do.",
-        "seabirds rely mainly on eyesight to find food at sea.",
-        "DMS is released only by healthy, undamaged phytoplankton."
+        "the cue guiding seabirds to food may also mislead them.",
+        "tubenoses have smaller olfactory bulbs than songbirds.",
+        "seabirds find food at sea mainly by sight.",
+        "only healthy phytoplankton release DMS."
       ]
     },
     {
@@ -90,10 +90,10 @@
     {
       "stem": "Based on the passage, the phrase “a shifting landscape of smells” (paragraph 6) is most likely meant to be read:",
       "choices": [
-        "figuratively; it describes how odors give a seemingly featureless ocean a structure that birds can use to find food.",
-        "figuratively; it implies that seabirds are easily confused by the constantly changing ocean.",
-        "literally; it refers to the islands where petrels build their nests.",
-        "literally; it describes waves that carry floating plastic across the ocean."
+        "figuratively; it describes odors that give the ocean usable structure.",
+        "figuratively; it implies the changing ocean confuses seabirds.",
+        "literally; it refers to the islands where petrels nest.",
+        "literally; it describes waves carrying floating plastic."
       ]
     }
   ]

@@ -16,10 +16,10 @@
     {
       "stem": "In the context of the passage, how do the speckled kernels McClintock studied relate to the expectation that a kernel should be either uniformly colored or uniformly pale?",
       "choices": [
-        "They confirm the expectation, since each kernel’s color is controlled by its genes.",
-        "They suggest that the expectation is accurate for most kernels on an ear.",
-        "They support the expectation in some ways but not others, since only purple kernels were speckled.",
-        "They do not support the expectation, since individual kernels showed patches of color on a pale background."
+        "The kernels confirm the expectation.",
+        "The kernels suggest the expectation is accurate.",
+        "The kernels support the expectation in some ways but not others.",
+        "The kernels do not support the expectation."
       ],
       "fixed": true,
       "answer": 3
@@ -27,37 +27,37 @@
     {
       "stem": "Which of the following statements best summarizes McClintock’s 1931 work with Harriet Creighton as it is presented in the second paragraph?",
       "choices": [
-        "It showed that a visible exchange of chromosome segments matched a reshuffling of inherited traits.",
-        "It identified Ds as an element capable of breaking a chromosome.",
-        "It established that maize chromosomes are too small to be told apart.",
-        "It revealed that mobile elements make up roughly half of the human genome."
+        "It matched visible chromosome exchanges to reshuffled traits.",
+        "It identified Ds as a chromosome-breaking element.",
+        "It showed maize chromosomes cannot be told apart.",
+        "It showed mobile elements make up half the human genome."
       ]
     },
     {
       "stem": "The main purpose of the fifth paragraph is to:",
       "choices": [
-        "explain how the movement of Ds produces colored spots of different sizes.",
+        "explain how Ds movement produces spots of different sizes.",
         "describe how McClintock first identified Ds and Ac.",
-        "explain why other geneticists were reluctant to accept her ideas.",
-        "trace the discovery of mobile elements in other organisms."
+        "explain why geneticists resisted her ideas.",
+        "trace mobile elements in other organisms."
       ]
     },
     {
       "stem": "According to the passage, Ds moved only when:",
       "choices": [
-        "a second element, Activator, was present in the plant’s genetic material.",
+        "a second element, Activator, was also present.",
         "a pigment gene had been switched off.",
-        "the kernel was at an early stage of its development.",
-        "the chromosome had already been broken at that site."
+        "the kernel was at an early stage of development.",
+        "the chromosome was already broken at that site."
       ]
     },
     {
       "stem": "In the context of the passage, the statement in paragraph 6 that most geneticists pictured genes as fixed at stable addresses along a chromosome mainly serves to:",
       "choices": [
-        "identify a conceptual reason that McClintock’s findings were difficult to accept.",
-        "show that McClintock’s crosses contained errors that listeners noticed.",
+        "identify a conceptual obstacle to accepting her findings.",
+        "show that listeners noticed errors in her crosses.",
         "explain how Ds disrupts a pigment gene.",
-        "describe the method McClintock used to distinguish maize chromosomes."
+        "describe how she told maize chromosomes apart."
       ]
     },
     {
@@ -72,28 +72,28 @@
     {
       "stem": "In the context of the passage, the detail that mobile elements were found in fruit flies, yeast, and humans provides support for the claim that:",
       "choices": [
-        "the phenomenon McClintock described in maize is widespread among living things.",
+        "the phenomenon she found in maize is widespread.",
         "mobile elements exist only in plants and bacteria.",
-        "the size of a colored patch records when a jump occurred.",
-        "most listeners at the 1951 symposium understood her argument."
+        "a patch’s size records when a jump occurred.",
+        "most 1951 listeners understood her argument."
       ]
     },
     {
       "stem": "According to the passage, a broad streak of color on a kernel results when Ds:",
       "choices": [
-        "leaves a pigment gene early in the kernel’s development.",
-        "leaves a pigment gene late in the kernel’s development.",
+        "leaves a pigment gene early in development.",
+        "leaves a pigment gene late in development.",
         "inserts itself into a pigment gene.",
-        "breaks a chromosome in every cell of the kernel."
+        "breaks a chromosome in every cell."
       ]
     },
     {
       "stem": "Based on the passage, the phrase “a kind of diary” (paragraph 5) is most likely meant to be read:",
       "choices": [
-        "figuratively; it conveys that the pattern of spots preserves a record of when genetic changes occurred.",
-        "figuratively; it implies that McClintock kept her ideas private rather than publishing them.",
-        "literally; it refers to the notebooks in which McClintock logged each of her crosses.",
-        "literally; it describes dates that McClintock wrote on the kernels she studied."
+        "figuratively; it conveys that the spots record when changes occurred.",
+        "figuratively; it implies McClintock kept her ideas private.",
+        "literally; it refers to notebooks logging her crosses.",
+        "literally; it describes dates she wrote on kernels."
       ]
     }
   ]
