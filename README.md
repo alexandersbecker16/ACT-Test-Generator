@@ -45,14 +45,28 @@ reproducible and nothing is recorded.
 To use a local model (free, no account, runs offline after the download):
 
 ```
-# install Ollama from https://ollama.com, then:
-ollama pull llama3.1:8b
-python -m actgen --reading-source local
+bash tools/setup_local_model.sh          # installs Ollama if needed and downloads qwen2.5:7b (~4.7 GB)
+python -m actgen --reading-source local --sections reading
 ```
 
-A local model takes a few minutes per test on a typical laptop and writes less
-polished passages than the library; drafts that fail the checks are sent back
-for correction, and the library is used if the model keeps failing.
+On macOS or Windows, install the Ollama app from https://ollama.com first; the
+script then just runs `ollama pull qwen2.5:7b`. Any instruction-tuned model
+works (`--model llama3.1:8b`, or a larger one if your computer can run it).
+
+Small models can't write a whole ACT passage plus nine good questions in one
+reply, so the generator works in small steps (`actgen/reading/local_steps.py`):
+it plans the passage, writes it paragraph by paragraph, and writes each
+question in its own request. The code fixes each question's stem and
+paragraph reference, and every question is answered blind twice, with the
+choices shuffled, before it is kept. On a 4-core CPU without a GPU this
+takes about 8-10 minutes per passage; a recent Mac or a computer with a GPU
+is several times faster.
+
+**Quality:** model-written passages are clearly weaker than the hand-written
+library. Expect plainer prose, occasional factual errors in the nonfiction
+passages (a 7-billion-parameter model does not reliably know dates and
+figures), and now and then a question with two defensible answers. Use them
+for extra practice once the library is used up, not as a substitute for it.
 
 To add passages to the library, follow [`docs/LIBRARY_FORMAT.md`](docs/LIBRARY_FORMAT.md).
 

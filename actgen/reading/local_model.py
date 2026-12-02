@@ -4,7 +4,7 @@ This uses `Ollama <https://ollama.com>`_, a free program that runs open-source
 models locally, so no API key, account or usage tokens are involved:
 
     # one-time setup
-    ollama pull llama3.1:8b          # ~5 GB download; any instruction model works
+    ollama pull qwen2.5:7b           # ~4.7 GB download; any instruction model works
     # then
     python -m actgen --reading-source local
 
@@ -26,7 +26,7 @@ import urllib.request
 from .library import KINDS, LABELS, validate
 
 DEFAULT_URL = "http://localhost:11434"
-DEFAULT_MODEL = "llama3.1:8b"
+DEFAULT_MODEL = "qwen2.5:7b"
 
 STEMS = [
     ["The point of view from which the passage is told is best described as that of a:",
@@ -107,9 +107,11 @@ def _prompt(position: int, rng) -> str:
     )
 
 
-def _call(url: str, model: str, messages: list[dict], timeout: float) -> str:
-    body = json.dumps({"model": model, "messages": messages, "stream": False, "format": "json",
-                       "options": {"temperature": 0.9}}).encode()
+def _call(url: str, model: str, messages: list[dict], timeout: float, as_json: bool = True) -> str:
+    payload = {"model": model, "messages": messages, "stream": False, "options": {"temperature": 0.8}}
+    if as_json:
+        payload["format"] = "json"
+    body = json.dumps(payload).encode()
     req = urllib.request.Request(url.rstrip("/") + "/api/chat", data=body, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())["message"]["content"]
@@ -123,25 +125,72 @@ def available(url: str = DEFAULT_URL, timeout: float = 2.0) -> bool:
         return False
 
 
-def write_passage(position: int, rng, model: str = DEFAULT_MODEL, url: str = DEFAULT_URL, tries: int = 4,
-                  timeout: float = 600.0, log=print) -> dict | None:
-    """Ask the local model for a passage; return a validated library-format dict, or None."""
+def _questions_only(errs: list[str]) -> bool:
+    return all(e.startswith("Q") for e in errs)
+
+
+def write_passage(position: int, rng, model: str = DEFAULT_MODEL, url: str = DEFAULT_URL, tries: int = 2,
+                  timeout: float = 1800.0, log=print, steps: bool = True) -> dict | None:
+    """Write a passage with the local model.  By default this uses the step-by-step
+    method in :mod:`local_steps`, which small models handle far more reliably;
+    ``steps=False`` asks for the whole passage in one reply."""
+    if steps:
+        from . import local_steps
+        call = lambda msgs, as_json: _call(url, model, msgs, timeout, as_json)
+        for attempt in range(1, tries + 1):
+            try:
+                item = local_steps.write_passage(position, rng, call, log=log,
+                                                 topic=rng.choice(TOPIC_SEEDS[position]))
+            except (urllib.error.URLError, OSError, ValueError, KeyError) as e:
+                log(f"  local model: attempt {attempt} failed ({e})")
+                continue
+            if item:
+                return item
+            log(f"  local model: attempt {attempt} did not pass the checks; starting over")
+        return None
+    return _write_whole(position, rng, model, url, tries, timeout, log)
+
+
+def _write_whole(position: int, rng, model: str = DEFAULT_MODEL, url: str = DEFAULT_URL, tries: int = 5,
+                 timeout: float = 1800.0, log=print) -> dict | None:
+    """Ask the local model for a passage; return a validated library-format dict, or None.
+
+    A draft whose only problems are in its questions is repaired by asking for
+    the nine questions again (a short reply that cannot damage the passage);
+    otherwise the whole passage is requested again with the problems listed."""
     messages = [{"role": "user", "content": _prompt(position, rng)}]
+    item = None
     for attempt in range(1, tries + 1):
         try:
             text = _call(url, model, messages, timeout)
-            item = json.loads(text)
+            reply = json.loads(text)
         except (urllib.error.URLError, OSError, ValueError, KeyError) as e:
             log(f"  local model: attempt {attempt} failed ({e})")
             continue
-        item = {**item, "id": f"local-{rng.randrange(10**9)}", "kind": KINDS[position],
-                "label": LABELS.get(KINDS[position], "INFORMATIONAL"),
-                "intro": f"This passage, “{item.get('title', 'Untitled')},” was written for this practice test."}
+        if item is not None and "paragraphs" not in reply and "questions" in reply:
+            item = {**item, "questions": reply["questions"]}           # question-only repair
+        else:
+            item = {**reply, "id": f"local-{rng.randrange(10**9)}", "kind": KINDS[position],
+                    "label": LABELS.get(KINDS[position], "INFORMATIONAL"),
+                    "intro": f"This passage, \u201c{reply.get('title', 'Untitled')},\u201d was written for this practice test."}
         errs = validate(item, position)
         if not errs:
+            log(f"  local model: attempt {attempt} passed all checks")
             return item
-        log(f"  local model: attempt {attempt} had {len(errs)} problem(s); asking for a fix")
-        messages += [{"role": "assistant", "content": text},
-                     {"role": "user", "content": "Fix these problems and reply with the full corrected JSON only:\n- "
-                      + "\n- ".join(errs)}]
+        log(f"  local model: attempt {attempt} had {len(errs)} problem(s):")
+        for e in errs:
+            log(f"    - {e}")
+        if _questions_only(errs):
+            numbered = "\n".join(f"{i + 1}. {p}" for i, p in enumerate(item.get("paragraphs", [])))
+            stems = "\n".join(f"{i + 1}. {s}" for i, s in enumerate(STEMS[position]))
+            messages = [{"role": "user", "content":
+                         "Here is a reading passage with numbered paragraphs:\n\n" + numbered +
+                         "\n\nYour earlier questions about it had these problems:\n- " + "\n- ".join(errs) +
+                         "\n\nWrite all nine questions again, in this order, keeping each stem's key wording:\n" + stems +
+                         "\n\nList the correct choice first. Reply with JSON only: "
+                         "{\"questions\": [{\"stem\": \"...\", \"choices\": [\"correct\", \"wrong\", \"wrong\", \"wrong\"]}]}"}]
+        else:
+            messages += [{"role": "assistant", "content": text},
+                         {"role": "user", "content": "Fix these problems and reply with the full corrected JSON only:\n- "
+                          + "\n- ".join(errs)}]
     return None

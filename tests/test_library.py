@@ -79,7 +79,7 @@ class LocalModelTests(unittest.TestCase):
         url = f"http://127.0.0.1:{srv.server_port}"
         try:
             self.assertTrue(local_model.available(url))
-            item = local_model.write_passage(3, random.Random(0), url=url, log=lambda *a: None)
+            item = local_model.write_passage(3, random.Random(0), url=url, log=lambda *a: None, steps=False)
             self.assertIsNotNone(item)
             self.assertEqual(library.validate(item, 3), [])
             self.assertEqual(FakeOllama.replies, [])
