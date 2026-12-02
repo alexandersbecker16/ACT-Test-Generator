@@ -169,8 +169,12 @@ def _q(st: Step, paras, task: str, stem: str | None, style: str, cite=None, lo=1
             continue
         if cite and str(cite) not in s and ordinal_word(cite) not in s:
             continue
+        seen = getattr(st, "seen", set())
+        if s.lower() in seen or ch[0].lower() in seen:
+            continue                                   # same question or same answer as an earlier one
         if not _answer_check(st, paras, s, ch):
             continue
+        st.seen = seen | {s.lower(), ch[0].lower()}
         return {"stem": s, "choices": ch}
     return None
 
@@ -325,7 +329,7 @@ def write_questions(st: Step, pos: int, paras: list[str], rng) -> list[dict] | N
                             "\"the theory that stress causes ulcers\". Reply with JSON only: {\"finding\": \"...\", "
                             "\"idea\": \"...\", \"answer\": 0}")
                 ok = lambda t: isinstance(t, str) and 2 <= len(t.split()) <= 9 and not re.search(
-                    r"\b(is|are|was|were|impairs?|causes?|shows?)\b", t)          # short noun phrases only
+                    r"\b(is|are|was|were|has|had|have|did|does|impairs?|causes?|shows?|suggests?)\b", t)          # short noun phrases only
                 if d and d.get("answer") in (0, 1, 2, 3) and ok(d.get("finding")) and ok(d.get("idea")):
                     x, y = d["finding"].rstrip("."), d["idea"].rstrip(".")
                     q = {"stem": f"In the context of the passage, how does {x} relate to {y}?", "fixed": True,
