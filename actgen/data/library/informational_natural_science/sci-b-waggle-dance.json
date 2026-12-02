@@ -1,0 +1,101 @@
+{
+  "id": "sci-b-waggle-dance",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It describes research on how honeybees communicate the location of food.",
+  "paragraphs": [
+    "A honeybee that has found an abundant patch of flowers confronts a communication problem that would confound most other animals. She must inform thousands of her sisters, congregated inside a darkened hive, precisely where to travel, and she has no words, no pointing finger, and no light by which anyone could see her. Her solution, an elaborate and vibrating performance on the vertical face of the honeycomb, was decoded in the middle of the twentieth century by the Austrian zoologist Karl von Frisch.",
+    "Von Frisch’s method was straightforward to describe, though implementing it demanded years of meticulous repetition. He trained foragers to visit dishes of sugar water set at measured distances and compass directions from a hive. He dabbed each visitor with a spot of colored paint so that he could identify her individually, and then he observed through a glass-walled observation hive to see what the marked bee did after she returned home.",
+    "What he observed depended principally on the distance separating the food from the colony. When the dish sat close to the hive, within roughly fifty meters, a returning forager performed what he called the round dance, circling first one way and then the other. This dance stimulated her nestmates to investigate the vicinity, but it did not specify any particular direction. When the dish was relocated farther away, the dance became a figure eight whose straight middle segment, the waggle run, was performed while the bee shook her abdomen rapidly from side to side.",
+    "The waggle run, von Frisch realized, is a map drawn in the dark. Its orientation encodes the bearing of the food relative to the sun, so a run pointed straight up the comb means “fly toward the sun,” while a run pointed straight down means “fly directly away from it.” A run tilted forty degrees to the right of vertical, by the same logic, means that the food lies forty degrees to the right of the sun. Because the comb hangs vertically in darkness, the dancer is translating an angle measured against sunlight into one measured against gravity, and her followers must reverse that conversion once they emerge into daylight.",
+    "Distance is encoded separately, in the duration of each waggle run, so that a longer run signals a more distant source of food. Followers press close to the dancer and monitor her with their antennae, apparently interpreting the timing through touch and vibration rather than vision. The system even compensates for the passage of time. A bee that keeps dancing for many minutes gradually rotates the angle of her runs to keep pace with the sun as it moves across the sky.",
+    "Not every scientist accepted that a creature with a brain smaller than a grain of rice could convey such abstract information. In the 1960s the American biologist Adrian Wenner and his colleagues argued that recruits located food primarily by following floral odors carried on the dancer’s body. The dance itself, in their view, might be little more than excited motion that merely happened to correlate with location. The dispute remained difficult to resolve experimentally for years, because a bee that has followed a dance and a bee that has smelled a dancer end up at the same flowers.",
+    "Later researchers settled much of the controversy with technologies that von Frisch never had. In the early 1990s a Danish and German team built a small robotic bee that could perform a programmed waggle dance inside a living colony, and recruits flew toward the locations the machine indicated. In 2005 a British team fitted recruits with tiny radar transponders and found that bees carried to a different release point still flew roughly the direction and distance the dance had specified. Most biologists now consider the dance genuine communication, while acknowledging that odor helps recruits pinpoint a flower patch once they arrive nearby.",
+    "Von Frisch himself shared the 1973 Nobel Prize in Physiology or Medicine with Konrad Lorenz and Nikolaas Tinbergen, an award that marked the acceptance of animal behavior as a rigorous experimental science. His dishes of sugar water and dots of paint appear almost primitive beside robotics and radar. Yet the sophisticated later instruments largely confirmed what his careful eye had already read in the movements of a single insect."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the finding that odor helps recruits pinpoint a flower patch relate to Wenner’s claim about how recruits locate food?",
+      "choices": [
+        "It confirms the claim, showing that recruits locate food mainly by following floral odors.",
+        "It suggests that the claim is accurate, although more evidence would be needed to be certain.",
+        "It supports the claim in some ways, since odor does play a role, but not in others, since the dance still directs recruits toward the food.",
+        "It does not support the claim, since odor plays no part in how recruits find food."
+      ],
+      "fixed": true,
+      "answer": 2
+    },
+    {
+      "stem": "Which of the following statements best summarizes von Frisch’s experimental method as it is presented in the second paragraph?",
+      "choices": [
+        "He trained paint-marked bees to visit sugar-water dishes at known locations and then watched their behavior inside a glass-walled hive.",
+        "He followed individual foragers across the countryside to record which kinds of flowers they visited.",
+        "He fitted foragers with small transmitters and tracked their flights from the hive to the food.",
+        "He compared the dances of bees from many different hives that had all been fed at the same dish."
+      ]
+    },
+    {
+      "stem": "The main purpose of the fifth paragraph is to:",
+      "choices": [
+        "explain how the dance conveys distance and how a dancer adjusts for the sun’s movement.",
+        "describe how the round dance differs from the dance used for distant food.",
+        "explain how a dancer converts the sun’s direction into an angle relative to gravity.",
+        "present the argument that recruits locate food mainly by smell."
+      ]
+    },
+    {
+      "stem": "According to the passage, a waggle run pointed straight down the comb indicates that food is located:",
+      "choices": [
+        "directly away from the sun.",
+        "directly toward the sun.",
+        "forty degrees to the right of the sun.",
+        "within about fifty meters of the hive."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 6 that a bee that has followed a dance and a bee that has smelled a dancer end up at the same flowers mainly serves to:",
+      "choices": [
+        "explain why the disagreement between the two views was hard to resolve.",
+        "prove that odor matters more to recruits than the dance does.",
+        "show that Wenner had misread the results of von Frisch’s experiments.",
+        "indicate that recruits ignore dancers whose bodies carry no floral odor."
+      ]
+    },
+    {
+      "stem": "According to the passage, followers detect the timing of a waggle run mainly through:",
+      "choices": [
+        "touch and vibration.",
+        "sight of the dancer in the dim hive.",
+        "odors carried on the dancer’s body.",
+        "the position of the sun seen through the hive entrance."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that recruits flew toward locations indicated by a robotic bee provides support for the claim that:",
+      "choices": [
+        "the dance itself carries information about where food is located.",
+        "recruits rely mainly on floral odor to locate a food source.",
+        "bees can communicate only about food within fifty meters of the hive.",
+        "von Frisch’s paint marks changed the way foragers behaved."
+      ]
+    },
+    {
+      "stem": "According to the passage, von Frisch shared the 1973 Nobel Prize in Physiology or Medicine with:",
+      "choices": [
+        "Konrad Lorenz and Nikolaas Tinbergen.",
+        "Adrian Wenner and his colleagues.",
+        "the Danish and German designers of a robotic bee.",
+        "the British team that tracked bees by radar."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a map drawn in the dark” (paragraph 4) is most likely meant to be read:",
+      "choices": [
+        "figuratively; it describes how the dance conveys the location of food through movement inside the unlit hive.",
+        "figuratively; it implies that von Frisch’s findings were unclear and poorly understood at first.",
+        "literally; it refers to diagrams that von Frisch sketched while observing the hive at night.",
+        "literally; it describes patterns that bees carve into the wax of the comb."
+      ]
+    }
+  ]
+}

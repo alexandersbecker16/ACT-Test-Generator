@@ -1,0 +1,71 @@
+{
+  "id": "hum-a-penguin",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It discusses the British publisher Allen Lane and the founding of Penguin Books.",
+  "paragraphs": [
+    "It is tempting to describe the paperback revolution as a literary event, but the change that Allen Lane set in motion in 1935 was at bottom a revolution in distribution. It concerned where books were sold, to whom, and at what price, far more than what those books said. Cheap editions were nothing new in Britain, where Victorian travelers had bought inexpensive reprints at railway stalls for generations. Even the idea of a handsome, uniform paperback series had been tried with success by the Albatross firm, founded in Germany in 1932. What Lane grasped more clearly than his rivals was that serious books could be sold like ordinary goods, in places where people already shopped.",
+    "Lane had learned the trade from the inside. Born Allen Lane Williams in Bristol in 1902, he joined the London house of The Bodley Head, run by a distant relative named John Lane, and at the older man’s urging the family took the Lane surname as its own. There he learned the business from the warehouse floor upward, traveling the country to sell the firm’s books, and he came to know the habits of booksellers far better than the tastes of critics. By the early 1930s the firm was struggling, and its directors, wary of risk, had little appetite for the kind of experiment that their ambitious young colleague kept proposing. Although the first paperbacks would appear under the firm’s imprint, the real energy behind them came from Lane and his brothers, Richard and John, whose venture became a separate company within a year.",
+    "The experiment acquired its origin story in 1934, when Lane, returning to London after a weekend visiting Agatha Christie in Devon, found himself on the platform at Exeter with nothing worth reading. The station bookstall, he later recalled, offered only popular magazines and shabby reprints of old novels. Lane told the story often, and it may have grown tidier with each telling, but it captures the essential insight: a person with a train to catch and a few coins to spare was a customer whom the book trade had largely ignored.",
+    "The first ten Penguins appeared in the summer of 1935, priced at sixpence apiece, the cost of a packet of cigarettes. The list included Ernest Hemingway’s A Farewell to Arms, André Maurois’s Ariel, and Christie’s The Mysterious Affair at Styles, all reprints of books that had already proved themselves in hardcover. Each cover followed the same spare design, a horizontal band of color around a white panel bearing the title, with orange for fiction and green for crime. The small bird in the corner was drawn by a young employee, Edward Young, who was sent to the London Zoo to sketch the penguins there.",
+    "Booksellers were alarmed, and so were many authors, who feared that sixpenny editions would cheapen literature and shrink their royalties. George Orwell, reviewing some early titles, conceded that they were splendid value, then added that other publishers, if they had any sense, would band together to suppress them. What rescued the venture was not the approval of literary London but an order for tens of thousands of copies from the Woolworth’s chain of stores. Lane treated a novel much as a grocer treats a tin of biscuits, and in doing so he placed books on counters that had never held a book before.",
+    "I own a battered orange Penguin that I bought for almost nothing at a secondhand stall, its spine faded nearly white and its margins crowded with a stranger’s penciled notes. Whoever owned it before me read it carefully, arguing with the author in a small, slanted hand. Holding it, I find it hard to accept the claim that cheap books produce careless readers, since this one, so obviously inexpensive, was plainly treasured by someone who could not have afforded a costlier edition.",
+    "Within a few years Lane had expanded the enterprise, launching the Pelican imprint in 1937 to offer original works of nonfiction at the same low price. That decision confirmed that the revolution was never merely about reprinting familiar novels. It was about persuading a whole class of readers, many of them without university educations or private libraries, that history, science, and economics belonged to them as surely as detective stories did. Seen in this light, Lane’s achievement lay less in any particular title than in the conviction that the hunger for good books was widespread and that only the bookstall at Exeter had failed to notice it."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "argue that Allen Lane’s success with Penguin Books depended chiefly on new ways of pricing and selling books.",
+      "describe the friendship between Allen Lane and Agatha Christie.",
+      "explain how the Albatross firm influenced German literature in the 1930s.",
+      "show that authors in the 1930s welcomed inexpensive paperback editions."
+    ]},
+    {"stem": "The main point of the third paragraph is that:", "choices": [
+      "a frustrating moment at a train station, whatever its exact details, reflected Lane’s insight about an overlooked group of buyers.",
+      "Agatha Christie urged Lane to publish her novels in paperback during his visit to Devon.",
+      "station bookstalls in the 1930s sold more magazines than books.",
+      "Lane told the story of his journey only once, many years after it happened."
+    ]},
+    {"stem": "It can reasonably be inferred from the passage that the directors of The Bodley Head in the early 1930s:", "choices": [
+      "were reluctant to support Lane’s plans for an inexpensive series of books.",
+      "insisted that Lane change his name before he could become chairman.",
+      "had already published a successful series of sixpenny paperbacks.",
+      "encouraged Lane to visit station bookstalls to study the market."
+    ]},
+    {"stem": "The information in paragraph 4 primarily functions to:", "choices": [
+      "provide specific details about the books, price, and design of the first Penguin titles.",
+      "explain why booksellers opposed the launch of Penguin Books.",
+      "describe the history of cheap editions sold at Victorian railway stalls.",
+      "show how Lane later expanded into original works of nonfiction."
+    ]},
+    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
+      "describes the author’s own experience with a particular book.",
+      "quotes directly from a review of the earliest Penguin titles.",
+      "presents sales figures for Penguin’s first year of business.",
+      "traces the career of Allen Lane before he founded Penguin."
+    ]},
+    {"stem": "According to the passage, the first Penguin books were priced at:", "choices": [
+      "sixpence, the cost of a packet of cigarettes.",
+      "a shilling, the cost of a weekly magazine.",
+      "sixpence, the cost of a railway ticket to Exeter.",
+      "a few pennies, the cost of a newspaper."
+    ]},
+    {"stem": "In the passage, the author compares Lane’s treatment of a novel to:", "choices": [
+      "a grocer’s treatment of a tin of biscuits.",
+      "a zookeeper’s care for the penguins at the London Zoo.",
+      "a traveler’s choice of reading at a railway stall.",
+      "a reviewer’s judgment of a book’s literary value."
+    ]},
+    {"stem": "The author most likely mentions the Albatross firm in order to:", "choices": [
+      "show that the uniform paperback series was not an idea original to Lane.",
+      "explain why the first Penguin books were printed in Germany.",
+      "identify the publisher that Orwell believed should suppress Penguin.",
+      "illustrate how British booksellers reacted to foreign competition."
+    ]},
+    {"stem": "As it is used in paragraph 4, the word *spare* most nearly means:", "choices": [
+      "simple and unadorned.",
+      "kept in reserve.",
+      "left over and unused.",
+      "thin and bony."
+    ]}
+  ]
+}

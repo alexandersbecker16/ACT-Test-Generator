@@ -1,0 +1,100 @@
+{
+  "id": "pair-a-city-pools",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "intro": "These passages were written for this practice test. Passage A discusses the history of public swimming pools in American cities. Passage B is a personal essay by a lifeguard at a city pool.",
+  "paragraphs": [
+    "When American cities first built public swimming facilities in the late nineteenth century, their goal was not recreation but hygiene. Progressive reformers worried that crowded tenement neighborhoods offered working families almost nowhere to bathe, and they regarded dirt as both a threat to public health and a sign of moral neglect. Boston and New York opened bathhouses and wooden floating baths moored in their rivers, and these plain, practical structures were used mostly by boys and working-class men, with women admitted on separate days or at separate hours. Swimming in them was less a pastime than a weekly scrub, and reformers measured their success by the number of bodies washed rather than by the pleasure anyone took in the water.",
+    "That purpose changed dramatically in the 1920s and 1930s, when cities began to build large, handsome pools surrounded by lawns, sun decks, and bleachers, designed to draw entire families for a full day of leisure. The Great Depression accelerated the trend, because federal relief programs such as the Works Progress Administration paid unemployed laborers to construct hundreds of pools in towns and cities across the country. In the single summer of 1936, New York City opened eleven enormous outdoor pools, several of them able to hold thousands of swimmers at once, under the direction of its ambitious parks commissioner, Robert Moses.",
+    "As the historian Jeff Wiltse has documented, however, this new era of openness had sharp and deliberate limits. Once pools became places where men and women swam together and lounged side by side on the deck, many white officials and patrons insisted on separating swimmers by race, sometimes through formal policy and sometimes through intimidation and violence at the water’s edge. When courts and civil rights activists forced pools to desegregate in the 1950s and 1960s, some cities, including Montgomery, Alabama, closed their public pools rather than open them to everyone. At the same time, many white families who could afford alternatives withdrew to private swim clubs and backyard pools, which multiplied rapidly in the prosperous decades after World War II.",
+    "The consequences of that retreat remain visible today in cities across the country. Many urban pools that survived suffered from decades of reduced funding, shortened seasons, and deferred repairs, and public health researchers have linked unequal access to pools with lasting differences in swimming ability and with higher drowning rates among Black children. Wiltse and other scholars have argued that the loss mattered beyond swimming itself, because few other public institutions had ever placed so many strangers of different backgrounds in such close and informal contact with one another. Some cities have recently restored historic pools or extended their hours during heat waves, treating them again as essential public infrastructure rather than as an optional amenity.",
+    "From my lifeguard chair at the Fulton Avenue pool, which opened in the same decade as my grandmother was born and has needed nearly as much patching over the years, I can see almost everyone who comes through the gate on a July afternoon. By one o’clock the deck is crowded with toddlers in swim diapers, teenagers performing elaborate cannonballs for one another’s approval, and retirees who swim slow laps in the single roped lane as if the shrieking around them were happening in some other city.",
+    "What strikes me most, after four summers in the chair, is how little anyone here has chosen the company they keep. A nurse coming off a night shift shares a bench with a family that speaks three languages at once, and a skinny boy will splash my oldest regular, a seventy-eight-year-old retired mail carrier named Mr. Okafor, and then apologize in a mumble that Mr. Okafor finds hilarious. Nobody in that water was screened or invited; they simply paid two dollars, or nothing at all on Wednesdays, and walked in.",
+    "The pool itself shows its age. The blue paint on the bottom flakes away in patches the size of dinner plates, the diving board was removed years ago after an insurance review, and two summers back the city announced that budget shortfalls would keep the gates locked until August. I remember the petition that circulated that June, taped to the chain-link fence and signed by hundreds of neighbors, many of whom, I suspect, had never once thought of themselves as people who cared about a swimming pool until it was taken away from them.",
+    "I also notice who cannot swim. Every week I pull out at least one child, usually eleven or twelve, who jumped into the deep end because a friend did and discovered halfway down that confidence is not the same thing as skill. That is why I spend my mornings off teaching free lessons in the shallow end, where frightened kids learn to float on their backs, ears underwater, staring up with the astonished look of people who have just found out that the world will hold them up. When I lock the gate behind the last stragglers at seven, I always think that the city got itself a bargain."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, the earliest public swimming facilities in American cities were built primarily to:",
+      "choices": [
+        "give residents of crowded neighborhoods a place to bathe.",
+        "train young men for competitive swimming.",
+        "provide jobs for unemployed laborers.",
+        "attract families for a full day of leisure."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *retreat* most nearly means:",
+      "choices": [
+        "withdrawal.",
+        "quiet hideaway.",
+        "military defeat.",
+        "religious gathering."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures how the purpose of city pools changed in the 1920s and 1930s?",
+      "choices": [
+        "They shifted from places for washing to places for family recreation.",
+        "They shifted from privately owned clubs to publicly funded facilities.",
+        "They shifted from places where men and women swam together to places where they swam separately.",
+        "They shifted from outdoor river baths to indoor pools used mainly in winter."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as evidence that the pool’s visitors do not choose their company?",
+      "choices": [
+        "A nurse finishing a night shift shares a bench with a family speaking several languages.",
+        "Retirees swim slow laps in a single roped lane.",
+        "The pool has needed a great deal of patching since it opened.",
+        "Children learn to float during free morning lessons."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the last paragraph is that:",
+      "choices": [
+        "the narrator teaches swimming because many children lack the skill to be safe in deep water.",
+        "the narrator believes the pool should close earlier for safety reasons.",
+        "the narrator dislikes giving up mornings off to work at the pool.",
+        "children who jump into the deep end are usually strong swimmers."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the narrator regards Mr. Okafor’s reaction to the boy’s apology as:",
+      "choices": [
+        "a sign of the good-humored tolerance the pool encourages.",
+        "evidence that older swimmers resent children at the pool.",
+        "proof that the boy had splashed him on purpose.",
+        "a reason to enforce stricter rules on the deck."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "the everyday experience of people using a public pool in the present.",
+        "the role of federal relief programs in building pools.",
+        "the history of racial segregation at public pools.",
+        "the reasons cities first built public baths."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A description of free swimming lessons given to children",
+        "A reference to pools that opened in the 1930s",
+        "A mention of differences in people’s ability to swim",
+        "A claim that pools bring strangers into close contact"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that public pools:",
+      "choices": [
+        "can bring together people who might otherwise have little contact.",
+        "should be replaced by private swim clubs.",
+        "were originally designed mainly for recreation.",
+        "are too expensive for most cities to maintain."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "hum-b-daylight-saving",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, adapted from an essay on the history of timekeeping, was written for this practice test.",
+  "paragraphs": [
+    "Daylight saving time is best understood not as a single policy but as a solution that has spent more than a century searching for a problem. Each generation that has adopted it has offered a different justification, from saving candles to saving coal to saving electricity to encouraging evening shopping. The persistence of the practice owes at least as much to this flexibility of rationale as to any benefit that has ever been convincingly demonstrated, and its history reads less like a record of problems solved than like a record of arguments recycled to suit the anxieties of the moment.",
+    "The idea is usually traced to Benjamin Franklin, who in 1784 published a letter in a Paris journal calculating how many candles the city’s residents might save if they simply rose with the sun. Franklin was joking, however; his proposals to tax window shutters and to ring church bells and fire cannons at dawn were satire, and he never suggested changing the clocks. The serious proposals came more than a century later, first in 1895 from George Vernon Hudson, a New Zealand entomologist who proposed a seasonal two-hour shift that would give him more evening daylight for collecting insects. Then, in 1907, William Willett, a British builder, published a pamphlet titled The Waste of Daylight after noticing, during early-morning rides, how many houses still had their blinds drawn long after sunrise.",
+    "Willett lobbied Parliament tirelessly but died in 1915 without seeing his idea adopted. It was war that finally made the case, and the country that acted first was not Britain but Germany, which in 1916 advanced its clocks to reduce the coal consumed by artificial lighting. Britain followed within weeks, as did several other European nations, and the United States adopted the practice in 1918, only to repeal the national law the following year after strong opposition from farmers, whose working days were governed by the sun and by the habits of their animals rather than by the clock.",
+    "For the next several decades, American practice was something close to chaos. During the Second World War the country again observed daylight saving time throughout the year, calling it War Time, but after 1945 the decision reverted to states and cities. The results could be absurd, since travelers on certain short bus routes were said to pass through several time changes in a few dozen miles. Congress attempted to impose order with the Uniform Time Act of 1966, which standardized the dates of the change while allowing states to opt out. It lengthened the period of daylight saving time again in 2005, effective in 2007, partly on the theory that longer evenings would reduce the nation’s energy use.",
+    "That theory has proven difficult to confirm. Lighting accounts for a much smaller share of household energy than it did in Willett’s day, and longer evenings in hot weather can increase the use of air-conditioning. One widely cited study of Indiana, which adopted daylight saving time statewide only in 2006, found that the change slightly increased residential electricity consumption rather than reducing it. Meanwhile, the one American experiment with year-round daylight saving time, begun in January 1974 during an energy crisis, was abandoned before the year was out after parents objected to children walking to school in winter darkness.",
+    "I will admit that my own objection to the practice is less scientific than temperamental. Twice a year I spend several days feeling vaguely out of step with my own life, waking in darkness or lying awake in light, and I have noticed that the people around me grumble about the change with the weary familiarity of passengers complaining about a delayed train that they nonetheless board every morning. Yet I also confess to a guilty pleasure on the first long evening of spring, when the light lingers over the street and the whole neighborhood seems to have been granted an unexpected hour.",
+    "That pleasure may be the real explanation for the practice’s survival. Most of Arizona and all of Hawaii have long declined to observe it, the European Parliament voted in 2019 to end seasonal clock changes, and proposals to make daylight saving time permanent recur regularly in Congress, yet the twice-yearly ritual endures. Its justifications have shifted repeatedly, but the appeal of a bright summer evening has remained constant. A policy that people enjoy is rarely abolished merely because its original rationale has disappeared."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "argue that daylight saving time has survived through changing justifications rather than proven benefits.",
+      "demonstrate that daylight saving time significantly reduces the nation’s energy consumption.",
+      "establish that Benjamin Franklin was the true inventor of daylight saving time.",
+      "propose that the United States adopt permanent daylight saving time."]},
+    {"stem": "The main point of the second paragraph is that:", "choices": [
+      "although Franklin is often credited with the idea, the serious proposals came later from Hudson and Willett.",
+      "Franklin persuaded the residents of Paris to change their clocks in order to save candles.",
+      "Hudson and Willett worked together on a pamphlet about wasted daylight.",
+      "Willett’s proposal was adopted because it would help scientists who collected insects."]},
+    {"stem": "It can reasonably be inferred from the passage that the 1974 experiment with year-round daylight saving time ended chiefly because:", "choices": [
+      "winter mornings stayed dark too late for many people’s comfort.",
+      "the energy crisis ended before the experiment could begin.",
+      "farmers objected that it disrupted the care of their animals.",
+      "a study showed that it increased electricity use in Indiana."]},
+    {"stem": "The information in paragraph 5 primarily functions to:", "choices": [
+      "cast doubt on the claim that daylight saving time saves energy.",
+      "explain how Congress standardized the dates of the clock change.",
+      "describe the wartime origins of daylight saving time in Germany.",
+      "show that most states have chosen to opt out of daylight saving time."]},
+    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
+      "conveys the author’s personal feelings about the clock change rather than historical or statistical evidence.",
+      "presents the results of a study of electricity use in Indiana.",
+      "describes how war led governments to adopt the practice.",
+      "explains why Arizona and Hawaii decline to observe the practice."]},
+    {"stem": "According to the passage, the first country to adopt daylight saving time was:", "choices": [
+      "Germany.",
+      "Britain.",
+      "the United States.",
+      "New Zealand."]},
+    {"stem": "In the passage, the author compares people grumbling about the clock change to:", "choices": [
+      "passengers complaining about a delayed train they still board every morning.",
+      "farmers whose working days were governed by the sun.",
+      "travelers passing through several time changes on a short bus route.",
+      "residents of Paris rising with the sun to save candles."]},
+    {"stem": "The author most likely mentions the short bus routes with several time changes in order to:", "choices": [
+      "illustrate the confusion that resulted when states and cities set their own rules.",
+      "show that buses were exempted from the Uniform Time Act.",
+      "argue that daylight saving time saved fuel for travelers.",
+      "explain why farmers opposed daylight saving time."]},
+    {"stem": "As it is used in paragraph 2, the word *drawn* most nearly means:", "choices": [
+      "pulled closed.",
+      "sketched.",
+      "attracted.",
+      "withdrawn from an account."]}
+  ]
+}

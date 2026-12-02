@@ -1,0 +1,102 @@
+{
+  "id": "sci-b-neptune-pen",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It examines the prediction and discovery of the planet Neptune in 1846.",
+  "paragraphs": [
+    "In the autumn of 1846 the French astronomer François Arago declared that his younger colleague Urbain Le Verrier had found a new planet “at the tip of his pen,” and the remark has accompanied the story of Neptune ever since. It captures something genuinely remarkable, because Neptune was the first planet whose existence was deduced mathematically before anyone knowingly observed it. It also conceals a prolonged and occasionally bitter argument about who deserved the credit, and about what it actually means to discover something.",
+    "The puzzle that led to Neptune began with Uranus, which William Herschel had identified in 1781 and which stubbornly refused to behave. Astronomers could calculate where a planet ought to appear by adding up the gravitational influences of the sun and the other known planets. By the 1830s, however, Uranus was straying measurably from the tables computed for it, first running ahead of its predicted position and later lagging behind. A few scientists wondered whether Newton’s law of gravitation weakened at enormous distances, but a more conservative explanation proposed that an undiscovered planet beyond Uranus was tugging it off course.",
+    "Converting that suspicion into a location required solving what mathematicians call an inverse problem, which means reasoning backward from an observed effect to its unknown cause. Ordinarily an astronomer begins with a planet’s mass and orbit and then calculates its influence on its neighbors. Here the influence was known, in the form of small discrepancies in the path of Uranus, while the mass, distance, and position of the disturbing body all had to be inferred from them. Every step of this laborious calculation was performed by hand.",
+    "Le Verrier, working in Paris, published his solution in the summer of 1846, but French observers showed little enthusiasm for searching the sky. Frustrated, he wrote to Johann Galle at the Berlin Observatory, who received the letter on September 23. That same night, assisted by the student Heinrich d’Arrest and equipped with a newly printed star chart of the relevant region, Galle located an object missing from the chart within about one degree of the predicted position. The following night it had shifted slightly against the background stars, which is exactly what a planet, unlike a distant star, should do, and the identification was beyond doubt.",
+    "Within weeks, however, news from England complicated the triumph. A young Cambridge mathematician named John Couch Adams had independently attacked the same problem and had reached broadly similar conclusions. Meanwhile, James Challis at the Cambridge Observatory had been searching since July and had actually recorded Neptune twice in early August, failing to recognize it because he had not compared his observations promptly. When British astronomers insisted that Adams deserved equal credit, many French scientists regarded the claim as an attempt to appropriate a national achievement after the fact.",
+    "The controversy turned on a question that is subtler than it first appears. Le Verrier had published his prediction openly and had prompted a successful search, whereas Adams had communicated his results privately, in a form that the Astronomer Royal, George Airy, considered incomplete. Several historians have therefore argued that a prediction nobody acted upon cannot weigh as heavily as one that directed a telescope to the correct patch of sky. Others observe that both men assumed the new planet orbited considerably farther from the sun than Neptune actually does, so part of their success depended on fortunate timing.",
+    "Perhaps the most humbling detail emerged much later. Galileo’s notebooks reveal that in December 1612 and January 1613 he observed Neptune near Jupiter and recorded it as an ordinary star, so the planet had been seen more than two centuries before it was discovered. Seeing, the episode implies, is only one component of discovery. The other is understanding what one is looking at, and that understanding is precisely what Le Verrier’s calculations supplied."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does Galle’s observation that the new object had shifted against the background stars by the following night relate to Le Verrier’s prediction of a planet beyond Uranus?",
+      "choices": [
+        "It confirms the prediction, since a moving object had been found near the predicted position.",
+        "It suggests that the prediction may be accurate, though the object could still have been a star.",
+        "It supports the prediction in some ways but not others, since the object appeared far from the predicted position.",
+        "It does not support the prediction, since a planet should not move against the background stars."
+      ],
+      "fixed": true,
+      "answer": 0
+    },
+    {
+      "stem": "Which of the following statements best summarizes the inverse problem as it is presented in the third paragraph?",
+      "choices": [
+        "Astronomers had to work backward from irregularities in the motion of Uranus to infer the mass, distance, and position of an unseen body.",
+        "Astronomers had to calculate a known planet’s influence on its neighbors from its mass and orbit.",
+        "Astronomers had to determine whether Newton’s law of gravitation weakened at enormous distances.",
+        "Astronomers had to compare new star charts with older ones to find objects that had not been recorded."
+      ]
+    },
+    {
+      "stem": "The main purpose of the sixth paragraph is to:",
+      "choices": [
+        "weigh considerations that bear on how credit for the discovery should be assigned.",
+        "describe the night on which Galle located Neptune.",
+        "explain why Uranus strayed from its predicted path.",
+        "reveal that Galileo had recorded Neptune as a star."
+      ]
+    },
+    {
+      "stem": "According to the passage, Galle was able to locate the new object quickly partly because he had:",
+      "choices": [
+        "a newly printed star chart of the relevant region of sky.",
+        "the calculations that Adams had sent him from Cambridge.",
+        "the observations Challis had recorded in early August.",
+        "Galileo’s notebooks showing where the planet had once been seen."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 2 that a few scientists wondered whether Newton’s law of gravitation weakened at enormous distances mainly serves to:",
+      "choices": [
+        "show that an unseen planet was not the only explanation proposed for the behavior of Uranus.",
+        "prove that Newton’s law could not account for the motions of the planets.",
+        "explain why French observers were reluctant to search for the planet.",
+        "introduce the inverse problem as a method Le Verrier invented."
+      ]
+    },
+    {
+      "stem": "According to the passage, Challis failed to recognize Neptune in August 1846 because he:",
+      "choices": [
+        "had not compared his observations promptly.",
+        "was searching the wrong region of the sky.",
+        "had not yet received any calculations from Adams.",
+        "lacked a newly printed star chart of the region."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that Le Verrier and Adams both assumed the new planet orbited farther from the sun than Neptune actually does provides support for the claim that:",
+      "choices": [
+        "part of the success of their predictions depended on fortunate timing.",
+        "Adams deserved equal credit for the discovery of Neptune.",
+        "Newton’s law of gravitation weakens at enormous distances.",
+        "Galle searched a region of the sky far from the one predicted."
+      ]
+    },
+    {
+      "stem": "According to the passage, Galileo observed Neptune and recorded it as a star in:",
+      "choices": [
+        "1610 and 1611.",
+        "1612 and 1613.",
+        "1781.",
+        "1846."
+      ],
+      "fixed": true,
+      "answer": 1
+    },
+    {
+      "stem": "Based on the passage, the phrase “at the tip of his pen” (paragraph 1) is most likely meant to be read:",
+      "choices": [
+        "figuratively; it emphasizes that Le Verrier located the planet through calculation rather than through a telescope.",
+        "figuratively; it implies that Le Verrier exaggerated his findings when he wrote about them.",
+        "literally; it refers to a mark Le Verrier drew on the star chart that Galle used.",
+        "literally; it describes the instrument Le Verrier used to sketch the planet’s appearance."
+      ]
+    }
+  ]
+}

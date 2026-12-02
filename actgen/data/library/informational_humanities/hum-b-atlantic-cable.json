@@ -1,0 +1,62 @@
+{
+  "id": "hum-b-atlantic-cable",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, adapted from a history of nineteenth-century communication, was written for this practice test.",
+  "paragraphs": [
+    "In the middle of the nineteenth century, news traveled between Europe and North America only as fast as a steamship could carry it, which meant that a report written in London usually took more than a week to reach New York. The overland telegraph had already transformed communication within continents, and in 1851 a cable laid beneath the English Channel had connected Britain to France. The idea of spanning the Atlantic itself therefore began to seem less like a fantasy than like an engineering problem awaiting sufficient money and nerve.",
+    "The money came largely through the persistence of Cyrus Field, a wealthy American paper merchant who helped organize the Atlantic Telegraph Company with British investors in 1856. The cable was to run from Valentia Island, off the southwestern coast of Ireland, to Newfoundland, a distance of roughly two thousand miles across the floor of the ocean. Its copper core was insulated with gutta-percha, a rubbery substance obtained from the sap of Southeast Asian trees. The first attempt, in 1857, ended when the cable snapped and sank, and a second effort the following summer was interrupted by repeated breaks before it finally succeeded.",
+    "At the end of July 1858, the British warship Agamemnon and the American steam frigate Niagara met in the middle of the ocean, spliced their halves of the cable together, and steamed off in opposite directions. On August 5 the line was landed at both ends, and the public reaction on both sides of the Atlantic bordered on delirium. Queen Victoria sent a message of congratulation to President James Buchanan, although transmission was so slow that her brief text took roughly sixteen hours to get through. New York celebrated with parades and fireworks, and the festivities grew so exuberant that part of City Hall caught fire.",
+    "The triumph lasted only weeks. Signals through the cable were faint and slow, and the company’s chief electrician, Wildman Whitehouse, tried to force messages through by applying very high voltages, which probably damaged the already weak insulation. By early September the cable had fallen silent altogether, and the excitement of August gave way to embarrassment and, in some quarters, to suspicion that the whole affair had been a hoax. An official inquiry later criticized both the manufacture and the handling of the cable. The physicist William Thomson, who had argued that weak currents and sensitive instruments were the proper approach, emerged with his reputation enhanced, and the delicate receiving instruments he devised became standard equipment on the cables that followed.",
+    "The American Civil War and the difficulty of raising new capital delayed another attempt until 1865. That year the promoters chartered the Great Eastern, an iron steamship designed by Isambard Kingdom Brunel and so enormous that no other vessel afloat could carry an entire transatlantic cable in its hold. That expedition also failed when the cable parted more than halfway across, but the following year the giant ship tried again, and on July 27, 1866, the new cable was brought ashore at Heart’s Content, Newfoundland. The crew then returned to the place where the 1865 cable had been lost, grappled for it in water more than two miles deep, raised it, spliced on a new section, and completed a second working line.",
+    "When I visited Valentia Island some years ago, I stood near the spot where the cable once came ashore and found it difficult to connect that quiet, windswept coast with the frenzy of 1858. The ocean looked indifferent, as oceans do. I kept thinking of the cable lying out there in the dark, a thin cord of copper and tree sap stretched along the bottom like a single nerve running between two bodies that had long been out of touch. I came away less impressed by the moment of triumph than by the years of failure that had preceded it.",
+    "The cables of 1866 worked, and, unlike their predecessor, they kept working. Messages that had once required more than a week to cross the ocean now crossed in minutes, and within a few decades additional cables had wrapped the globe in a network that merchants, governments, and newspapers quickly came to regard as indispensable. The failure of 1858, painful as it was, had taught engineers how a long submarine cable actually behaved, and that knowledge, more than any single voyage, made the lasting connection possible."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "recount the failures and eventual success of efforts to lay a lasting telegraph cable across the Atlantic.",
+      "argue that Wildman Whitehouse alone was responsible for the failure of the 1858 cable.",
+      "explain the scientific principles by which telegraph signals travel through copper wire.",
+      "compare the careers of Cyrus Field and William Thomson."]},
+    {"stem": "The main point of the fourth paragraph is that:", "choices": [
+      "the 1858 cable soon failed, and its failure ultimately strengthened the standing of Thomson, who had favored a gentler approach.",
+      "the 1858 cable was proven to have been a hoax staged by its promoters.",
+      "Thomson’s use of high voltages destroyed the cable’s insulation.",
+      "the 1858 cable carried messages successfully for several years before it failed."]},
+    {"stem": "It can reasonably be inferred from the passage that the Great Eastern was used for the 1865 and 1866 expeditions mainly because:", "choices": [
+      "its great size allowed it to carry the entire length of cable at once.",
+      "it had already laid the successful cable beneath the English Channel.",
+      "Brunel was one of the Atlantic Telegraph Company’s original investors.",
+      "its iron hull protected the cable from damaging high voltages."]},
+    {"stem": "The information in paragraph 1 primarily functions to:", "choices": [
+      "establish how slow transatlantic communication was and why a cable came to seem achievable.",
+      "introduce Cyrus Field as the person who first imagined an Atlantic cable.",
+      "describe the technical design of the cable laid in 1858.",
+      "explain why the Atlantic cable of 1858 stopped working."]},
+    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
+      "reflects on the author’s own visit to a place connected with the cable.",
+      "provides the exact dates on which the cables were completed.",
+      "describes the public celebrations held in New York in 1858.",
+      "explains how the lost 1865 cable was recovered and completed."]},
+    {"stem": "According to the passage, after the 1866 cable was brought ashore, the crew of the Great Eastern:", "choices": [
+      "recovered and completed the cable that had been lost the year before.",
+      "returned to Ireland to repair the cable laid in 1858.",
+      "spliced their cable to a section carried by the Niagara.",
+      "sent a message from Queen Victoria to President Buchanan."]},
+    {"stem": "In the passage, the author compares the cable lying on the ocean floor to:", "choices": [
+      "a single nerve running between two bodies.",
+      "a quiet, windswept coast.",
+      "a hoax that embarrassed its promoters.",
+      "a parade through the streets of New York."]},
+    {"stem": "The author most likely mentions that part of New York’s City Hall caught fire in order to:", "choices": [
+      "illustrate how intense the public excitement over the 1858 cable was.",
+      "show that the cable created electrical hazards on land.",
+      "explain why the 1858 cable stopped carrying signals.",
+      "contrast the American reaction to the cable with the British reaction."]},
+    {"stem": "As it is used in paragraph 5, the word *parted* most nearly means:", "choices": [
+      "broke apart.",
+      "departed.",
+      "was divided among owners.",
+      "was combed to one side."]}
+  ]
+}

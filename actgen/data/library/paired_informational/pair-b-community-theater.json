@@ -1,0 +1,101 @@
+{
+  "id": "pair-b-community-theater",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "intro": "Passage A is adapted from an article about the history of amateur theater in the United States. Passage B is adapted from a memoir by a man who grew up in a small town. Both passages were written for this practice test.",
+  "paragraphs": [
+    "In the early twentieth century, most American audiences outside New York saw touring productions assembled by commercial managers, who generally preferred proven melodramas and star vehicles to anything resembling artistic experiment. Dissatisfied with this steady diet, scattered groups of amateurs, writers, and painters began founding small independent companies, a development that came to be called the Little Theatre movement. Their ambition was not merely to entertain but to make drama a local art once again, rooted in the life and voices of a particular community.",
+    "Among the earliest of these ventures was the Chicago Little Theatre, which Maurice Browne and Ellen Van Volkenburg opened in 1912 in a small studio space with fewer than a hundred seats. Four years later, a loose collective of writers and artists calling themselves the Provincetown Players staged a short sea play by an unknown Eugene O’Neill in a converted fish house on a Massachusetts wharf. O’Neill would go on to win the Nobel Prize in Literature, and the group’s willingness to gamble on untested work became a model for amateur companies across the country.",
+    "Other groups grew from modest beginnings into durable civic institutions with buildings, staffs, and loyal subscribers of their own. The Pasadena Playhouse, founded by local residents in 1917, became so central to the cultural life of Southern California that in 1937 the state legislature named it the State Theatre of California. By the middle of the century, thousands of community theaters were operating in towns of every size, staffed largely by volunteers who rehearsed in the evenings after their ordinary working days had ended.",
+    "The economics of these companies shaped what they performed, since few could afford elaborate sets, large casts of professionals, or the royalties demanded for the newest Broadway hits. Thornton Wilder’s Our Town, which won the Pulitzer Prize for Drama in 1938, became a lasting favorite partly for this reason. The play calls for almost no scenery, asking audiences to imagine a small New Hampshire village from little more than chairs and ladders, while its central figure, the Stage Manager, speaks directly to the audience as a kind of neighborly guide.",
+    "Professional critics have sometimes dismissed community theater as an indulgence for hobbyists, and its productions can certainly be uneven in quality. Its defenders reply that such judgments miss the point, because the form’s chief value lies less in polished performances than in the unusual social mixture it creates. In a single cast, a bank officer, a high school student, and a retired plumber may spend two months learning to depend on one another, an experience that few other institutions in a modern town reliably provide.",
+    "I was ten the winter my father played the Stage Manager in Our Town at the Methodist church hall, and I attended every one of the four performances, sitting in the same folding chair near the radiator. My father carried mail for a living and had never acted before, and he took the part, he told my mother, because the director had promised that the role required no singing and almost no movement. All through January he rehearsed at the kitchen table after supper, reciting from a script ringed with coffee stains. I held the book and corrected him with the severity of a child who had at last found something his father could not do easily.",
+    "What I remember most clearly is the Saturday performance, when, about halfway through the third act, he simply stopped speaking. He stood alone at the edge of the bare stage with one hand raised, as he had rehearsed, and the silence stretched until I could hear the radiator ticking and someone’s coat sliding off the back of a chair. I was certain that the whole evening, and perhaps our family’s reputation, was about to collapse in front of everyone we knew.",
+    "Then Ruth Hadley, who was eighty-one and lived on the last street of my father’s route, leaned forward from the front row and said the line out loud in a clear, unembarrassed voice. My father nodded to her, repeated the line, and went on to the end of the scene, and to my astonishment the audience did not laugh. A few people even murmured in approval, as if the play had always been written to include her, and afterward several of them shook her hand before they shook his.",
+    "For years I thought of that moment as a small disaster narrowly avoided, and I was ashamed on my father’s behalf. Only much later, after sitting through many technically flawless productions in large city theaters, did I understand what I had actually witnessed in that drafty hall. A town had been watching one of its own people try something difficult, and when he faltered, it had quietly stepped in to finish the sentence with him. I have seen better acting since then, but I have rarely seen a better audience."
+  ],
+  "pair_split": 5,
+  "questions": [
+    {
+      "stem": "According to Passage A, the Provincetown Players became a model for other amateur companies because of their:",
+      "choices": [
+        "willingness to take chances on new and untested plays.",
+        "success in persuading a state legislature to support them.",
+        "ability to attract famous actors from touring productions.",
+        "decision to perform only plays that required no scenery."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 1, the word *diet* most nearly means:",
+      "choices": [
+        "regular offering.",
+        "weight-loss plan.",
+        "legislative assembly.",
+        "daily meal."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures the reason Our Town became popular with community theaters?",
+      "choices": [
+        "Its simple staging made it affordable for companies with limited money.",
+        "Its large cast gave nearly every volunteer in a town a speaking role.",
+        "Its author wrote it specifically for amateur performers.",
+        "Its royalties were waived for companies that had no paid staff."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as a reason his father agreed to take the role?",
+      "choices": [
+        "The director promised that the part involved no singing and very little movement.",
+        "His father had acted in several earlier productions at the church hall.",
+        "Ruth Hadley had urged him to audition for the play.",
+        "The role would allow him to stand near the radiator."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that:",
+      "choices": [
+        "an audience member’s help allowed the performance to continue without ridicule.",
+        "the father lost his job after forgetting his line.",
+        "Ruth Hadley had once been a professional actress.",
+        "the audience laughed at the father’s mistake until the play resumed."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the author’s attitude toward the forgotten line changed as he:",
+      "choices": [
+        "gained experience of more polished theater and came to value what the town had done.",
+        "learned that his father had forgotten the line on purpose.",
+        "discovered that Ruth Hadley had been the play’s director.",
+        "began to act in community productions himself."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "a single performance as experienced by one family.",
+        "the origins of the Little Theatre movement.",
+        "the financial pressures that shape what companies perform.",
+        "the institutions that grew out of early amateur groups."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A spectator who supplies a forgotten line to a performer",
+        "A reference to the play Our Town",
+        "Performers who hold ordinary jobs outside the theater",
+        "A production staged with very little scenery"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "the worth of community theater is not fully measured by the polish of its performances.",
+        "community theater should hire professional actors for leading roles.",
+        "most amateur productions are too uneven to be worth attending.",
+        "Our Town is the finest play ever written for amateur performers."
+      ]
+    }
+  ]
+}
