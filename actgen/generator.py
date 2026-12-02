@@ -18,7 +18,8 @@ def generate(seed: int | None = None, sections=("english", "math", "reading", "s
         track = seed is None
     seed = random.randrange(1, 10**9) if seed is None else seed
     from functools import partial
-    builders = {"english": english.build_section, "math": math_.build_section,
+    builders = {"english": partial(english.build_section, source="procedural" if reading_source == "procedural"
+                                   else "library", track=track), "math": math_.build_section,
                 "reading": partial(reading.build_section, source=reading_source, track=track, model=model, url=url,
                                    log=log),
                 "science": science.build_section}

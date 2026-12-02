@@ -44,17 +44,17 @@ POLYSEMOUS = ["sound", "plain", "settled", "check", "drew", "fair", "spare", "ke
               "command", "cultivate", "exhaust", "foster", "harbor", "observe", "register", "sustain", "address"]
 
 PLAN = {
-    0: dict(n=11, words=78, brief="an original literary short story (fiction) for a high-school reading test: a single "
+    0: dict(n=11, words=62, brief="an original literary short story (fiction) for a high-school reading test: a single "
             "scene or short span of time, two or three characters with inner lives, dialogue, concrete sensory detail, "
             "at least one simile, and an ending that implies rather than states"),
-    1: dict(n=7, words=115, brief="an informational passage on a real, well-documented topic in history, the arts or the "
+    1: dict(n=7, words=95, brief="an informational passage on a real, well-documented topic in history, the arts or the "
             "social sciences, like an excerpt from a serious nonfiction book, with long, well-built sentences and only "
             "facts you are sure of. Paragraph 6 must be the author's own first-person personal reflection on the topic"),
-    2: dict(n=8, words=105, brief="a paired passage on one subject. Paragraphs 1-4 are Passage A, an informational "
+    2: dict(n=8, words=90, brief="a paired passage on one subject. Paragraphs 1-4 are Passage A, an informational "
             "article with real facts you are sure of. Paragraphs 5-8 are Passage B, a first-person personal essay by "
             "someone with direct experience of the subject, which shares some ideas with Passage A but includes "
             "something Passage A does not"),
-    3: dict(n=7, words=95, brief="a popular-science magazine passage about a real, well-documented discovery or "
+    3: dict(n=7, words=80, brief="a popular-science magazine passage about a real, well-documented discovery or "
             "phenomenon in the natural sciences, explaining technical terms in context and using only facts you are "
             "sure of. The final paragraph must contain one figurative expression (a metaphor)"),
 }
@@ -111,6 +111,10 @@ def write_text(st: Step, pos: int, seed_topic: str) -> dict | None:
             return None
         paras.append(t)
         st.log(f"    paragraph {k}/{cfg['n']}: {len(textstats.words(t))} words")
+    total = len(textstats.words(" ".join(paras)))
+    if not 500 <= total <= 1050:
+        st.log(f"    {total} words in all; outside 500-1050, starting over")
+        return None
     return {"title": plan.get("title", "Untitled"), "paragraphs": paras}
 
 
