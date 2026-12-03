@@ -94,6 +94,38 @@ def _blind(st, context: str, question: str, options: list[str], right: int) -> b
     return True
 
 
+def _third_person(phrase: str) -> str:
+    """'discuss the plan' -> 'discusses the plan'; '' if the phrase does not start with a lowercase verb."""
+    w, _, rest = phrase.partition(" ")
+    if not re.fullmatch(r"[a-z]+", w) or w in ("the", "a", "an", "it", "this", "its"):
+        return ""
+    if w.endswith(("ss", "sh", "ch", "x", "zz")):
+        w += "es"
+    elif re.search(r"[^aeiou]y$", w):
+        w = w[:-1] + "ies"
+    elif not w.endswith("s"):
+        w += "s"
+    return f"{w} {rest}".strip()
+
+
+def _add_checks(st, ctx, sent, new, relevant, does, nope) -> bool:
+    """Small models pick choice A whatever it says, so check the add-a-sentence item with simpler questions:
+    the add/don't-add decision (asked two ways) and which description fits the sentence (both orders)."""
+    q = f"{ctx}\n\nProposed sentence to add after \"{sent}\": {new}\n\n"
+    for ask, want in (("Should the writer add this sentence? A good addition stays on the paragraph's focus.",
+                       relevant),
+                      ("Would adding this sentence distract from the paragraph's focus?", not relevant)):
+        d = st.json(q + ask + " Reply with JSON only: {\"answer\": \"yes\"} or {\"answer\": \"no\"}")
+        if not d or str(d.get("answer", "")).strip().lower().startswith("y") != want:
+            return False
+    for a, b in ((does, nope), (nope, does)):
+        d = st.json(q + f"Which describes the proposed sentence?\nA. It {a}.\nB. It {b}.\n"
+                    "Reply with JSON only: {\"answer\": \"A\"}")
+        if not d or str(d.get("answer", "")).strip()[:1].upper() != ("A" if a == does else "B"):
+            return False
+    return True
+
+
 def _slots(mix):
     pow_, kla, cse = mix
     kla_kinds = ["redundancy", "precision", "tone"][:kla] if kla <= 3 else ["redundancy"] * kla
@@ -173,25 +205,43 @@ def write_passage(length: str, mix: tuple, rng, call, log=print) -> dict | None:
                 got = dict(kind=kind, span=sent, right=sent, wrong=alts)
             elif kind == "add":
                 relevant = rng.random() < 0.5
-                d = st.json(f"{ctx}\n\nWrite one accurate sentence that could be inserted right after this sentence: "
-                            f"\"{sent}\". The new sentence should be "
+                d = st.json(f"{ctx}\n\nWrite one TRUE sentence (no invented facts) that could be inserted right after "
+                            f"this sentence: \"{sent}\". The new sentence should be "
                             + ("clearly relevant: it adds a specific supporting detail." if relevant else
-                               "accurate but clearly off-topic for this paragraph (a distracting side detail).")
-                            + " Then give two reasons that begin 'Yes, because' and two that begin 'No, because'. "
-                              "In the list that matches the right decision, put the TRUE reason first and a "
-                              "plausible but wrong reason second. Reply with JSON only: {\"sentence\": \"...\", "
-                              "\"yes\": [\"Yes, because ...\", \"Yes, because ...\"], "
-                              "\"no\": [\"No, because ...\", \"No, because ...\"]}")
-                yes = [str(x).strip() for x in (d or {}).get("yes", [])][:2]
-                no = [str(x).strip() for x in (d or {}).get("no", [])][:2]
-                if (not d or not d.get("sentence") or len(yes) < 2 or len(no) < 2
-                        or not all(x.lower().startswith("yes") for x in yes)
-                        or not all(x.lower().startswith("no") for x in no) or len(set(yes + no)) < 4):
+                               "true but clearly off-topic for this paragraph (a distracting side detail).")
+                            + " Reply with JSON only: {\"sentence\": \"...\"}")
+                new = str((d or {}).get("sentence", "")).strip()
+                if not new:
                     continue
-                good, bad = (yes, no) if relevant else (no, yes)
-                right, wrong = good[0], [good[1]] + bad
-                if not _blind(st, ctx + f"\n\nProposed sentence to add after \"{sent}\": {d['sentence']}",
-                              "Should the writer add it?", [right] + wrong, 0):
+                d = st.json(f"{ctx}\n\nA writer is thinking about adding this sentence after \"{sent}\":\n{new}\n\n"
+                            "Answer three things. focus: the paragraph's main focus (3-10 words). does: "
+                            + ("what the new sentence adds to the paragraph" if relevant else
+                               "how the new sentence drifts away from the paragraph's focus")
+                            + " (start with a present-tense verb ending in -s, such as 'explains', 6-15 words). "
+                              "does_not: something the new sentence clearly does NOT do (start with a present-tense "
+                              "verb ending in -s, 6-15 words). Reply with JSON only: "
+                              "{\"focus\": \"...\", \"does\": \"...\", \"does_not\": \"...\"}")
+                if not d or not all(str(d.get(k, "")).strip() for k in ("focus", "does", "does_not")):
+                    continue
+                d["sentence"] = new
+                def low(x):
+                    t = str(x).strip().rstrip(".")
+                    return t[:1].lower() + t[1:] if re.match(r"[A-Z][a-z]+s\b", t) else t
+                focus, does, nope = str(d["focus"]).strip().rstrip("."), low(d["does"]), low(d["does_not"])
+                does, nope = _third_person(does), _third_person(nope)
+                if not does or not nope:
+                    continue
+                if focus[:1].isupper() and focus.split()[0].lower() in ("the", "a", "an", "how", "why", "what"):
+                    focus = focus[0].lower() + focus[1:]
+                if relevant:
+                    right = f"Yes, because it {does}."
+                    wrong = [f"Yes, because it {nope}.", f"No, because it strays from the paragraph's focus on {focus}.",
+                             "No, because it repeats information already given in the paragraph."]
+                else:
+                    right = f"No, because it {does}."
+                    wrong = [f"No, because it {nope}.", f"Yes, because it adds a relevant detail about {focus}.",
+                             "Yes, because it provides a smooth transition to the next sentence."]
+                if len(set([right] + wrong)) < 4 or not _add_checks(st, ctx, sent, d["sentence"], relevant, does, nope):
                     continue
                 got = dict(kind=kind, quote=str(d["sentence"]).strip(), right=right, wrong=wrong)
             if got:
