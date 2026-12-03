@@ -68,8 +68,18 @@ What the setup does, once:
 3. Downloads the model (`qwen2.5:7b`, about 4.7 GB) into `models/ollama/models/`,
    from the Ollama registry or, if that is blocked, from Hugging Face.
 
+Because AI passages take several minutes each on a typical computer, finished
+ones are saved in `models/ai_pool/` the moment they pass their checks. An
+interrupted run loses at most the passage in progress, and you can write
+passages ahead of time:
+
+```
+python -m actgen --pregenerate-ai 3     # write 3 tests' worth of AI passages now (resumable)
+python -m actgen --passages ai          # later: uses the saved passages instantly
+```
+
 No account, API key or usage tokens are involved, and once downloaded the model
-runs offline. `python -m actgen --ai-status` shows whether it is ready. To
+runs offline. `python -m actgen --ai-status` shows whether it is ready and how many AI passages are saved. To
 remove it, delete the `models/` folder. To use a different model:
 `--model llama3.1:8b` (any Ollama model works).
 
