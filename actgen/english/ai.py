@@ -48,7 +48,7 @@ TRANSITIONS = {"contrast": ["However", "Nevertheless", "Even so", "Still"],
 COMPATIBLE = {("addition", "example"), ("example", "addition"), ("time", "addition"), ("addition", "time"),
               ("cause", "time"), ("time", "cause")}       # pairs too close to serve as clearly wrong answers
 
-PLAN = {"long": dict(n=4, words=52), "short": dict(n=3, words=45)}   # the model overshoots ~40%
+PLAN = {"long": dict(n=4, words=72), "short": dict(n=3, words=62)}   # aim mid-range; the model lands within ~15%
 
 
 def _essay(st, length, rng):
@@ -177,18 +177,19 @@ def write_passage(length: str, mix: tuple, rng, call, log=print) -> dict | None:
                             f"\"{sent}\". The new sentence should be "
                             + ("clearly relevant: it adds a specific supporting detail." if relevant else
                                "accurate but clearly off-topic for this paragraph (a distracting side detail).")
-                            + " Also give two 'Yes, because ...' reasons and two 'No, because ...' reasons, of which "
-                              "only one is right. Reply with JSON only: {\"sentence\": \"...\", \"right_reason\": "
-                              "\"Yes/No, because ...\", \"wrong_reasons\": [\"...\", \"...\", \"...\"]}")
-                if not d or not d.get("sentence") or len(d.get("wrong_reasons", [])) < 3:
+                            + " Then give two reasons that begin 'Yes, because' and two that begin 'No, because'. "
+                              "In the list that matches the right decision, put the TRUE reason first and a "
+                              "plausible but wrong reason second. Reply with JSON only: {\"sentence\": \"...\", "
+                              "\"yes\": [\"Yes, because ...\", \"Yes, because ...\"], "
+                              "\"no\": [\"No, because ...\", \"No, because ...\"]}")
+                yes = [str(x).strip() for x in (d or {}).get("yes", [])][:2]
+                no = [str(x).strip() for x in (d or {}).get("no", [])][:2]
+                if (not d or not d.get("sentence") or len(yes) < 2 or len(no) < 2
+                        or not all(x.lower().startswith("yes") for x in yes)
+                        or not all(x.lower().startswith("no") for x in no) or len(set(yes + no)) < 4):
                     continue
-                right = str(d["right_reason"]).strip()
-                wrong = [str(x).strip() for x in d["wrong_reasons"][:3]]
-                if not right.lower().startswith("yes" if relevant else "no"):
-                    continue
-                ys = [c for c in [right] + wrong if c.lower().startswith("yes")]
-                if len(ys) != 2:
-                    continue
+                good, bad = (yes, no) if relevant else (no, yes)
+                right, wrong = good[0], [good[1]] + bad
                 if not _blind(st, ctx + f"\n\nProposed sentence to add after \"{sent}\": {d['sentence']}",
                               "Should the writer add it?", [right] + wrong, 0):
                     continue
