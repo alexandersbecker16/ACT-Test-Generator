@@ -28,47 +28,65 @@ style and difficulty were matched against an official practice form.
 | **Reading** | Literary narrative, informational (humanities), paired passages, informational (natural science) | Passages come from a library of complete, individually written passages (see below), each with nine questions in the reference form's question order for that passage (point of view, main idea, paragraph function, detail, inference, vocabulary in context, comparison, figurative language). Every library passage is checked by `python -m actgen.reading.check_library`. |
 | **Science** | 2 data-representation, 1 conflicting-viewpoints, 4 research-summary passages | Experiments are run on small models of real phenomena (enzyme activity, pendulums, seedling growth, brine-shrimp hatching, ...) with realistic noise to produce tables and SVG graphs. Questions are computed from the data (trends, interpolation, ratios, averages, controlled and dependent variables, predictions). Viewpoint questions are computed from a claim matrix. |
 
-## Where Reading passages come from
+## Choosing where passages come from: library or AI
 
-| `--reading-source` | What you get |
+English and Reading passages can come from two sources, and you can switch
+between them each time you generate a test:
+
+| `--passages` | What you get |
 |---|---|
-| `auto` (default) | Hand-written library passages you have not seen yet. Once a passage type is used up, a local model if one is running, otherwise the rule-based composer. |
-| `library` | Always the hand-written library (passages may repeat once it is used up). |
-| `local` | New passages written by a model on your own computer via [Ollama](https://ollama.com); each one must pass the same checks as the library before it is used. |
-| `procedural` | The rule-based composer (combines a plot, setting and narrator; curated facts for nonfiction). |
+| `library` (default) | Passages written by Claude and checked against the official form: 100 English essays and 73 Reading passages, enough for about 15 different tests. Instant. |
+| `ai` | New passages written on the spot by a free **open-weight model running on your own computer** (Qwen2.5-7B through [Ollama](https://ollama.com)). Unlimited, but several minutes per passage, and less polished than the library. |
+| `mixed` | Library passages you have not seen yet; once they run out, AI-written ones. |
+| `rules` | The original rule-based composer (fast, but passages are recombined from templates). |
+
+```
+python -m actgen --passages library
+python -m actgen --passages ai
+python -m actgen                    # in a terminal, asks which one you want
+```
 
 Without `--seed`, used library passages are remembered in `~/.actgen/used.json`
 so you do not see the same passage twice; `--library-status` shows what is left
-and `--reset-library` clears the history. With `--seed`, the form is
-reproducible and nothing is recorded.
+and `--reset-library` starts over.
 
-To use a local model (free, no account, runs offline after the download):
+### About the AI model (not stored in this repository)
 
-```
-bash tools/setup_local_model.sh          # installs Ollama if needed and downloads qwen2.5:7b (~4.7 GB)
-python -m actgen --reading-source local --sections reading
-```
+> **Note:** the AI model is **not** in this GitHub repository. Its files are
+> about 6 GB, far above GitHub's 100 MB file limit. The generator downloads
+> it automatically the first time you choose `--passages ai` (or run
+> `python -m actgen --setup-ai`) and keeps it in a `models/` folder next to the
+> code. That folder is listed in `.gitignore`, so it is never committed.
 
-On macOS or Windows, install the Ollama app from https://ollama.com first; the
-script then just runs `ollama pull qwen2.5:7b`. Any instruction-tuned model
-works (`--model llama3.1:8b`, or a larger one if your computer can run it).
+What the setup does, once:
 
-Small models can't write a whole ACT passage plus nine good questions in one
-reply, so the generator works in small steps (`actgen/reading/local_steps.py`):
-it plans the passage, writes it paragraph by paragraph, and writes each
-question in its own request. The code fixes each question's stem and
-paragraph reference, and every question is answered blind twice, with the
-choices shuffled, before it is kept. On a 4-core CPU without a GPU this
-takes about 8-10 minutes per passage; a recent Mac or a computer with a GPU
-is several times faster.
+1. Downloads [Ollama](https://github.com/ollama/ollama) (the free program that
+   runs open models locally) from GitHub into `models/ollama/`, unless Ollama
+   is already installed. Linux and macOS are automatic; on Windows, install
+   Ollama from https://ollama.com first.
+2. Starts the Ollama server in the background.
+3. Downloads the model (`qwen2.5:7b`, about 4.7 GB) into `models/ollama/models/`,
+   from the Ollama registry or, if that is blocked, from Hugging Face.
 
-**Quality:** model-written passages are clearly weaker than the hand-written
-library. Expect plainer prose, occasional factual errors in the nonfiction
-passages (a 7-billion-parameter model does not reliably know dates and
-figures), and now and then a question with two defensible answers. Use them
-for extra practice once the library is used up, not as a substitute for it.
+No account, API key or usage tokens are involved, and once downloaded the model
+runs offline. `python -m actgen --ai-status` shows whether it is ready. To
+remove it, delete the `models/` folder. To use a different model:
+`--model llama3.1:8b` (any Ollama model works).
 
-To add passages to the library, follow [`docs/LIBRARY_FORMAT.md`](docs/LIBRARY_FORMAT.md).
+**How AI passages are kept usable.** A 7-billion-parameter model cannot write
+an ACT passage and its questions in one go, so the generator works in small
+steps: it plans the passage, writes it paragraph by paragraph (rewriting any
+paragraph that repeats earlier text), and writes each question separately,
+with the code fixing the question type, wording and paragraph reference. Every
+answer key is confirmed by having the model answer the question blind, twice,
+with the choices shuffled, and the finished passage must pass the same
+validator as the library. If the model cannot finish a passage, a library
+passage is used for that slot. Expect plainer writing and the occasional
+factual slip in AI-written nonfiction.
+
+To add passages to the libraries, follow [`docs/LIBRARY_FORMAT.md`](docs/LIBRARY_FORMAT.md) (Reading) and
+[`docs/ENGLISH_LIBRARY_FORMAT.md`](docs/ENGLISH_LIBRARY_FORMAT.md) (English), then run
+`python -m actgen.reading.check_library`.
 
 ## Usage
 
@@ -104,16 +122,19 @@ Output files:
 ```
 actgen/
   generator.py          generate(seed) -> Test
+  ai_setup.py           downloads/starts the open-weight model into ./models (gitignored)
   model.py              Test / Section / Passage / Question / Figure
   lang/                 morphology (conjugation, pronouns, articles) and word banks
-  english/              slot grammar, genre templates, fact models, item engine
+  english/              passage library loader, AI passage writer (ai.py), rule-based composer
   math/                 parameterized item generators and the 45-slot plan
-  reading/              story engine, topic banks, passage/question builders
+  reading/              passage library loader, AI passage writer (local_steps.py), rule-based composer
   science/              experiment models, datasets, viewpoint claim matrices
   render/               HTML (with SVG charts) and Markdown renderers
   analysis/             readability, question-style classifier, reference comparison
   scoring.py            raw-to-scale conversion, composite and STEM scores
+  data/library/         the hand-written English and Reading passages (JSON, one file each)
   data/reference_profile.json   numbers derived from the reference form (no ACT text)
+models/                 the AI model, downloaded on first use (not in git)
 tools/build_reference_profile.py
 tests/                  structure, determinism, math-correctness and calibration tests
 ```
