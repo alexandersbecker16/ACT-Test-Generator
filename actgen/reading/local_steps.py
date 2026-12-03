@@ -130,6 +130,13 @@ def write_text(st: Step, pos, seed_topic: str, min_words: int = 500, max_words: 
         paras.append(t)
         st.log(f"    paragraph {k}/{cfg['n']}: {len(textstats.words(t))} words")
     total = len(textstats.words(" ".join(paras)))
+    while total > max_words:                      # too long: drop the last sentence of the longest paragraph
+        k = max(range(len(paras)), key=lambda i: len(textstats.words(paras[i])))
+        sents = re.split(r"(?<=[.!?][\"”’]?)\s+(?=[A-Z\"“])", paras[k])
+        if len(sents) < 3:
+            break
+        paras[k] = " ".join(sents[:-1])
+        total = len(textstats.words(" ".join(paras)))
     if not min_words <= total <= max_words:
         st.log(f"    {total} words in all; outside {min_words}-{max_words}, starting over")
         return None
