@@ -48,6 +48,10 @@ TRANSITIONS = {"contrast": ["However", "Nevertheless", "Even so", "Still"],
 COMPATIBLE = {("addition", "example"), ("example", "addition"), ("time", "addition"), ("addition", "time"),
               ("cause", "time"), ("time", "cause")}       # pairs too close to serve as clearly wrong answers
 
+CONNECTIVE = (r"^(However|Still|Yet|But|Thus|Therefore|Moreover|Furthermore|In addition|Additionally|Also|"
+              r"Meanwhile|Indeed|Nevertheless|Nonetheless|Consequently|As a result|For example|For instance|"
+              r"Similarly|Likewise|In fact|Then|Later|Eventually|Afterward|Soon|Instead|Finally|Ultimately|"
+              r"In contrast|On the other hand|Even so|Today|Now),\s+")
 PLAN = {"long": dict(n=4, words=72), "short": dict(n=3, words=62)}   # aim mid-range; the model lands within ~15%
 
 
@@ -77,6 +81,13 @@ def _span_item(st, sent, kind, rng):
         span, vers = str(d.get("span", "")).strip(), [str(v).strip() for v in d.get("versions", [])][:3]
         if (span and span in sent and len(span.split()) <= 10 and len(vers) == 3 and len(set(vers)) == 3
                 and span not in vers and all(v and "⟦" not in v and len(v.split()) <= 16 for v in vers)):
+            before, _, after = sent.partition(span)
+            nxt = (re.findall(r"[\w’']+", after) or [""])[0].lower()
+            prv = (re.findall(r"[\w’']+", before) or [""])[-1].lower()
+            ends = lambda v: ((re.findall(r"[\w’']+", v) or [""])[0].lower(), (re.findall(r"[\w’']+", v) or [""])[-1].lower())
+            if any((nxt and ends(v)[1] == nxt and ends(span)[1] != nxt) or (prv and ends(v)[0] == prv and ends(span)[0] != prv)
+                   for v in vers):
+                continue                       # a version spills past the span and would duplicate a word
             if kind == "redundancy" and not all(len(v.split()) >= len(span.split()) + 2 for v in vers):
                 continue                       # redundant versions must actually be wordier
             return span, vers
@@ -183,6 +194,11 @@ def write_passage(length: str, mix: tuple, rng, call, log=print) -> dict | None:
                 best = rng.choice(TRANSITIONS[rel])
                 pool = [w for r in TRANSITIONS if r != rel and (rel, r) not in COMPATIBLE for w in TRANSITIONS[r]]
                 bad = rng.sample(pool, 3)
+                body_ = re.sub(CONNECTIVE, "", sent, count=1)
+                if body_ == sent and re.search(r"\b(however|therefore|nevertheless|moreover|furthermore|thus|"
+                                               r"consequently|instead|also|still)\b", " ".join(sent.split()[:6]), re.I):
+                    continue                   # a connective already inside the sentence would double up
+                sent = body_[:1].upper() + body_[1:]
                 first = sent if re.match(r"(I\b|[A-Z][a-z]+ [A-Z]|[A-Z]{2})", sent) else sent[0].lower() + sent[1:]
                 # Small models judge transitions poorly in multiple-choice form, so instead check that
                 # the relationship is identified consistently when asked a second, differently worded way.
