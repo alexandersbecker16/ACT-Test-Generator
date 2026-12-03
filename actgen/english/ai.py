@@ -67,8 +67,8 @@ def _essay(st, length, rng, avoid_topics=()):
 
 # Errors made by code: each wrong version is wrong whatever the context, so no model check is needed.
 AGREE = {"is": "are", "are": "is", "was": "were", "were": "was", "has": "have", "have": "has", "does": "do"}
-NONFINITE = {"is": ["be", "being", "been"], "are": ["be", "being", "been"], "was": ["be", "being", "been"],
-             "were": ["be", "being", "been"], "has": ["having", "to have", "be having"],
+NONFINITE = {"is": ["be", "being", "been", "to be"], "are": ["be", "being", "been", "to be"],
+             "was": ["be", "being", "been", "to be"], "were": ["be", "being", "been", "to be"], "has": ["having", "to have", "be having"],
              "have": ["having", "to have", "be having"], "does": ["doing", "to do", "be doing"]}
 POSSESSIVE = {"its": ["it's", "its'", "their"], "their": ["there", "they're", "its"]}
 SINGULAR, PLURAL = {"it", "he", "she", "this", "that"}, {"they", "we", "these", "those"}
@@ -90,7 +90,7 @@ def _rule_grammar(sent: str, rng):
     if w in POSSESSIVE:
         subs = POSSESSIVE[w]
     else:
-        subs = list(NONFINITE[w])
+        subs = rng.sample(NONFINITE[w], 3)
         if (prev in SINGULAR and w in ("is", "was", "has", "does")) or (prev in PLURAL and w in ("are", "were", "have")):
             subs = [AGREE[w]] + rng.sample(subs, 2)
     vers = [" ".join(words[lo:i] + [v] + words[i + 1:hi]) for v in subs]
@@ -98,17 +98,55 @@ def _rule_grammar(sent: str, rng):
     return (span, vers) if len(set(vers)) == 3 and span not in vers else None
 
 
+def _rule_comma(sent: str, rng):
+    """A 3-4 word stretch inside a clause, with a comma or semicolon dropped where none can go."""
+    words = sent.split()
+    stop = {"and", "but", "or", "which", "who", "that", "because", "while", "although", "when", "however"}
+    starts = [i for i in range(1, len(words) - 4)
+              if all(re.fullmatch(r"[a-z’']+", w) and w not in stop and not w.endswith("ly") for w in words[i:i + 4])]
+    if not starts:
+        return None
+    i = rng.choice(starts)
+    a, b, c, d = words[i:i + 4]
+    span = f"{a} {b} {c} {d}"
+    vers = [f"{a}, {b} {c} {d}", f"{a} {b}, {c} {d}", f"{a} {b} {c}; {d}"]
+    return span, vers
+
+
+def _edit_distance(x: str, y: str) -> int:
+    prev = list(range(len(y) + 1))
+    for i, cx in enumerate(x, 1):
+        cur = [i]
+        for j, cy in enumerate(y, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (cx != cy)))
+        prev = cur
+    return prev[-1]
+
+
 def _spelling_only(span: str, v: str) -> bool:
-    """True when a version differs only in the spelling of a name (the ACT does not test spelling)."""
+    """True when a version just misspells a word (the ACT does not test spelling).  Changes of inflection
+    (fair/fairs, require/required, its/it's) are grammar and are kept."""
     a, b = span.split(), v.split()
-    diff = [(x, y) for x, y in zip(a, b) if x != y]
-    return len(a) == len(b) and len(diff) == 1 and diff[0][0][:1].isupper() and diff[0][1][:1].isupper()
+    if len(a) != len(b):
+        return False
+    for x, y in zip(a, b):
+        if x == y:
+            continue
+        xl, yl = x.lower().strip(".,;:"), y.lower().strip(".,;:")
+        if xl.replace("’", "'").replace("'", "") == yl.replace("’", "'").replace("'", ""):
+            continue                                          # apostrophe errors are grammar
+        stem = lambda t: re.sub(r"(ies|es|s|ed|ing|d)$", "", t)
+        if stem(xl) == stem(yl) or xl[:-1] == yl or yl[:-1] == xl:
+            continue                                          # inflection
+        if _edit_distance(xl, yl) <= 2 or (x[:1].isupper() and y[:1].isupper()):
+            return True
+    return False
 
 
 def _span_item(st, sent, kind, rng):
     """Return (span, faulty_versions) for a sentence, or None."""
-    if kind == "grammar" and rng.random() < 0.6:
-        r = _rule_grammar(sent, rng)
+    if kind == "grammar" and rng.random() < 0.45:
+        r = (_rule_grammar if rng.random() < 0.6 else _rule_comma)(sent, rng)
         if r:
             return r + (True,)
     if kind == "grammar":
