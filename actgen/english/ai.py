@@ -77,6 +77,8 @@ def _span_item(st, sent, kind, rng):
         span, vers = str(d.get("span", "")).strip(), [str(v).strip() for v in d.get("versions", [])][:3]
         if (span and span in sent and len(span.split()) <= 10 and len(vers) == 3 and len(set(vers)) == 3
                 and span not in vers and all(v and "⟦" not in v and len(v.split()) <= 16 for v in vers)):
+            if kind == "redundancy" and not all(len(v.split()) >= len(span.split()) + 2 for v in vers):
+                continue                       # redundant versions must actually be wordier
             return span, vers
     return None
 
@@ -150,8 +152,12 @@ def write_passage(length: str, mix: tuple, rng, call, log=print) -> dict | None:
                 pool = [w for r in TRANSITIONS if r != rel and (rel, r) not in COMPATIBLE for w in TRANSITIONS[r]]
                 bad = rng.sample(pool, 3)
                 first = sent if re.match(r"(I\b|[A-Z][a-z]+ [A-Z]|[A-Z]{2})", sent) else sent[0].lower() + sent[1:]
-                if not _blind(st, f"Previous sentence: {prev}", "Which sentence follows most logically?",
-                              [f"{t}, {first}" for t in [best] + bad], 0):
+                # Small models judge transitions poorly in multiple-choice form, so instead check that
+                # the relationship is identified consistently when asked a second, differently worded way.
+                d2 = st.json(f"First: {prev}\nThen: {sent}\n\nWhich word best names the connection from the first "
+                             "sentence to the second: contrast, cause, addition, example, or time? Reply with JSON "
+                             "only: {\"connection\": \"...\"}")
+                if str((d2 or {}).get("connection", "")).strip().lower() != rel:
                     continue
                 sents[pi][si] = f"{best}, {first}"
                 got = dict(kind=kind, span=best + ",", right=best + ",", wrong=[b + "," for b in bad])
