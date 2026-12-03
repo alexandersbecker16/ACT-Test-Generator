@@ -1,0 +1,102 @@
+{
+  "id": "sci-a-feathered-dinosaurs",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, “The Claw on the Hillside,” was written for this practice test.",
+  "paragraphs": [
+    "In August 1964, near the end of a fossil-collecting season in southern Montana, the Yale paleontologist John Ostrom and his assistant Grant Meyer were walking along an eroded slope when they spotted bones weathering out of the crumbling rock. Among them was a clawed hand. Over the following summers Ostrom’s crews excavated hundreds of bones from the site, representing several individuals of an animal no one had described before. In 1969 Ostrom named it Deinonychus, meaning “terrible claw,” after the curved, sickle-shaped weapon on the second toe of each foot.",
+    "The animal was a lightly built predator roughly ten feet long, and its anatomy contradicted the prevailing image of dinosaurs as sluggish, cold-blooded reptiles dragging their tails through swamps. To strike with that enlarged toe claw, Deinonychus would have had to balance on one leg or leap. Its tail was stiffened by bundles of thin bony rods that would have held it out as a rigid counterweight during sudden turns. Such an animal, Ostrom argued, must have been agile and energetic, and he went further, proposing that it may have had a high metabolism more like a bird’s than a lizard’s; agility alone could not prove the point, but it made the idea plausible.",
+    "The comparison with birds was not idle. In 1861 quarry workers in the fine-grained limestone of Solnhofen, in Bavaria, had uncovered Archaeopteryx, a creature roughly 150 million years old with feathered wings like a bird’s. It also had teeth, clawed fingers, and a long, bony tail like a reptile’s. Within a few years Thomas Henry Huxley, the English biologist famous for defending Darwin, had pointed out how closely it resembled certain small dinosaurs and argued that birds and dinosaurs were related.",
+    "By the twentieth century, however, that idea had fallen out of favor, largely because of an influential 1926 book by the Danish artist and amateur anatomist Gerhard Heilmann. Heilmann acknowledged the many resemblances, but he noted that dinosaurs appeared to lack collarbones, which in birds are fused into the wishbone. Reasoning that a structure once lost in evolution could not reappear, he concluded that birds must descend from some older group of reptiles. The objection was logical, yet it rested on an absence of evidence, and later discoveries showed that many theropods, the group of meat-eating dinosaurs that includes Deinonychus, did possess wishbones.",
+    "Ostrom reopened the question partly by accident. In 1970, while studying a fossil in a Dutch museum that had long been catalogued as a pterosaur, or flying reptile, he noticed faint impressions of feathers and recognized it as an overlooked specimen of Archaeopteryx. Comparing it with Deinonychus, he was struck by detailed similarities in the wrist, hand, shoulder, and hip. Through the 1970s he published a series of papers arguing that birds had descended from small theropod dinosaurs, and a growing number of paleontologists found his case persuasive.",
+    "The most dramatic field evidence came from northeastern China. In 1996 a farmer in Liaoning Province split open a slab containing a small, long-tailed dinosaur about 125 million years old, with a fringe of short, hairlike filaments running along its back and tail. Named Sinosauropteryx, it was no bird and showed no sign of being able to fly, yet most paleontologists interpret those filaments as simple feathers. In 2010 researchers examining the fossil with an electron microscope identified melanosomes, tiny structures that hold pigment, and concluded that the tail had been banded in reddish brown and white.",
+    "Since then, Liaoning and other sites have yielded dozens of feathered dinosaur species, and the overall pattern is now clear. Feathers appeared long before flight, probably serving first as insulation or display, and were only later adapted for gliding and flapping. Birds, in this view, are not merely descendants of dinosaurs but living members of the theropod lineage, which means that a sparrow at a backyard feeder is as much a dinosaur as Deinonychus was. Ostrom’s hillside discovery, in other words, opened a door that has never closed."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the agility of Deinonychus relate to Ostrom’s idea that the animal had a high, birdlike metabolism?",
+      "choices": [
+        "The agility confirms the idea.",
+        "The agility suggests the idea is accurate.",
+        "The agility supports the idea in some ways but not others.",
+        "The agility does not support the idea."
+      ],
+      "fixed": true,
+      "answer": 1
+    },
+    {
+      "stem": "Which of the following statements best summarizes Heilmann’s argument as it is presented in the fourth paragraph?",
+      "choices": [
+        "Dinosaurs lacked collarbones, so birds could not descend from them.",
+        "Archaeopteryx’s teeth showed it was unrelated to birds.",
+        "Theropod wishbones proved that birds descended from theropods.",
+        "Sluggish, cold-blooded dinosaurs could never have evolved flight."
+      ]
+    },
+    {
+      "stem": "The main purpose of the fifth paragraph is to:",
+      "choices": [
+        "describe how Ostrom linked birds to theropods.",
+        "describe the excavation of Deinonychus in Montana.",
+        "explain how Solnhofen limestone preserved feathers.",
+        "explain why scientists abandoned Huxley’s idea."
+      ]
+    },
+    {
+      "stem": "According to the passage, Archaeopteryx had which of the following reptile-like features?",
+      "choices": [
+        "Teeth, clawed fingers, and a bony tail",
+        "Feathered wings and a wishbone",
+        "A sickle-shaped claw on each foot",
+        "Hairlike filaments along its back"
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 4 that Heilmann’s objection rested on an absence of evidence mainly serves to:",
+      "choices": [
+        "note a weakness that later wishbone finds exposed.",
+        "show that Heilmann never examined fossils himself.",
+        "explain why the Dutch fossil was mislabeled.",
+        "argue that Archaeopteryx was not truly a bird."
+      ]
+    },
+    {
+      "stem": "According to the passage, before 1970 the fossil Ostrom studied in a Dutch museum had been identified as:",
+      "choices": [
+        "a pterosaur.",
+        "a specimen of Deinonychus.",
+        "a specimen of Sinosauropteryx.",
+        "an early theropod from Bavaria."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that the tail of Deinonychus was stiffened by bundles of thin bony rods provides support for the claim that:",
+      "choices": [
+        "the animal was agile and could turn suddenly.",
+        "the animal used its tail as a weapon.",
+        "the animal could glide short distances.",
+        "the animal was related to pterosaurs."
+      ]
+    },
+    {
+      "stem": "According to the passage, researchers determined the coloring of the tail of Sinosauropteryx by:",
+      "choices": [
+        "identifying pigment structures with an electron microscope.",
+        "comparing its filaments with living birds’ feathers.",
+        "studying colors still visible on the slab.",
+        "examining minerals in the surrounding rock."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “opened a door that has never closed” (paragraph 7) is most likely meant to be read:",
+      "choices": [
+        "literally; as the entrance to the Deinonychus quarry.",
+        "literally; as a display case for the Deinonychus claw.",
+        "figuratively; as research that Ostrom’s find began and that continues.",
+        "figuratively; as a claim that Ostrom’s find was pure luck."
+      ],
+      "fixed": true,
+      "answer": 2
+    }
+  ]
+}

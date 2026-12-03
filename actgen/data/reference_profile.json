@@ -1,0 +1,491 @@
+{
+  "source": "d2e0bafd-25MC1_Enhanced_ACT_Just_Questions.pdf",
+  "sections": {
+    "english": {
+      "questions_parsed": 50,
+      "stem_words_mean": 13.06,
+      "option_words_mean": 5.0,
+      "styles": {
+        "grammar": 20,
+        "goal": 4,
+        "transition": 5,
+        "tone": 2,
+        "redundancy": 4,
+        "precision": 2,
+        "delete": 4,
+        "add": 3,
+        "placement": 3,
+        "pattern": 2,
+        "revise": 1
+      },
+      "passages": [
+        {
+          "words": 306,
+          "sentences": 16,
+          "avg_sentence_len": 19.12,
+          "fk_grade": 12.89,
+          "long_word_pct": 34.31,
+          "polysyllable_pct": 23.86,
+          "ttr_300": 0.667
+        },
+        {
+          "words": 193,
+          "sentences": 10,
+          "avg_sentence_len": 19.3,
+          "fk_grade": 11.62,
+          "long_word_pct": 26.94,
+          "polysyllable_pct": 18.65,
+          "ttr_300": 0.632
+        },
+        {
+          "words": 355,
+          "sentences": 17,
+          "avg_sentence_len": 20.88,
+          "fk_grade": 9.04,
+          "long_word_pct": 19.72,
+          "polysyllable_pct": 8.73,
+          "ttr_300": 0.66
+        },
+        {
+          "words": 308,
+          "sentences": 9,
+          "avg_sentence_len": 34.22,
+          "fk_grade": 18.14,
+          "long_word_pct": 33.12,
+          "polysyllable_pct": 18.18,
+          "ttr_300": 0.567
+        },
+        {
+          "words": 197,
+          "sentences": 10,
+          "avg_sentence_len": 19.7,
+          "fk_grade": 10.18,
+          "long_word_pct": 27.92,
+          "polysyllable_pct": 13.71,
+          "ttr_300": 0.629
+        },
+        {
+          "words": 325,
+          "sentences": 15,
+          "avg_sentence_len": 21.67,
+          "fk_grade": 10.83,
+          "long_word_pct": 27.69,
+          "polysyllable_pct": 13.23,
+          "ttr_300": 0.627
+        }
+      ]
+    },
+    "math": {
+      "questions_parsed": 45,
+      "stem_words_mean": 33.27,
+      "option_words_mean": 1.4,
+      "styles": {
+        "math": 45
+      }
+    },
+    "reading": {
+      "questions_parsed": 36,
+      "stem_words_mean": 17.58,
+      "option_words_mean": 7.8,
+      "styles": {
+        "point_of_view": 1,
+        "main_idea": 2,
+        "inference": 4,
+        "other": 4,
+        "characterization": 1,
+        "detail": 7,
+        "paragraph_main": 4,
+        "function": 4,
+        "vocab": 2,
+        "summary": 2,
+        "comparison": 3,
+        "relationship": 1,
+        "literal": 1
+      },
+      "passages": [
+        {
+          "words": 856,
+          "sentences": 42,
+          "avg_sentence_len": 20.38,
+          "fk_grade": 7.63,
+          "long_word_pct": 13.67,
+          "polysyllable_pct": 6.07,
+          "ttr_300": 0.553
+        },
+        {
+          "words": 813,
+          "sentences": 28,
+          "avg_sentence_len": 29.04,
+          "fk_grade": 13.59,
+          "long_word_pct": 22.51,
+          "polysyllable_pct": 10.82,
+          "ttr_300": 0.553
+        },
+        {
+          "words": 844,
+          "sentences": 28,
+          "avg_sentence_len": 30.14,
+          "fk_grade": 13.26,
+          "long_word_pct": 21.09,
+          "polysyllable_pct": 9.36,
+          "ttr_300": 0.573
+        },
+        {
+          "words": 635,
+          "sentences": 28,
+          "avg_sentence_len": 22.68,
+          "fk_grade": 13.1,
+          "long_word_pct": 31.34,
+          "polysyllable_pct": 19.06,
+          "ttr_300": 0.597
+        }
+      ]
+    },
+    "science": {
+      "questions_parsed": 40,
+      "stem_words_mean": 28.9,
+      "option_words_mean": 4.57,
+      "styles": {
+        "calculate": 11,
+        "interpolate": 3,
+        "claim": 5,
+        "viewpoint": 5,
+        "outside": 4,
+        "design": 4,
+        "trend": 2,
+        "other": 5,
+        "read_data": 1
+      }
+    }
+  },
+  "structure": {
+    "english": {
+      "time_min": 35,
+      "questions": 50,
+      "scored": 40,
+      "unscored": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "questions_per_passage": [
+        10,
+        5,
+        10,
+        10,
+        5,
+        10
+      ],
+      "categories": {
+        "POW": 15,
+        "KLA": 8,
+        "CSE": 17
+      }
+    },
+    "math": {
+      "time_min": 50,
+      "questions": 45,
+      "scored": 41,
+      "unscored": [
+        7,
+        16,
+        29,
+        40
+      ],
+      "categories": {
+        "PHM": 25,
+        "IES": 16
+      },
+      "topics": [
+        [
+          "mean_missing_value",
+          1
+        ],
+        [
+          "venn_count",
+          1
+        ],
+        [
+          "probability_interpretation",
+          2
+        ],
+        [
+          "isosceles_angle",
+          1
+        ],
+        [
+          "factor_quadratic",
+          1
+        ],
+        [
+          "matrix_scalar",
+          1
+        ],
+        [
+          "common_divisor_groups",
+          2
+        ],
+        [
+          "radical_simplify",
+          2
+        ],
+        [
+          "literal_equation",
+          2
+        ],
+        [
+          "unit_rate_conversion",
+          2
+        ],
+        [
+          "evaluate_quadratic_model",
+          2
+        ],
+        [
+          "probability_primes",
+          2
+        ],
+        [
+          "trig_ratio",
+          2
+        ],
+        [
+          "system_special_case",
+          3
+        ],
+        [
+          "binomial_cube",
+          3
+        ],
+        [
+          "ratio_partition",
+          2
+        ],
+        [
+          "polynomial_subtract",
+          2
+        ],
+        [
+          "complex_roots",
+          3
+        ],
+        [
+          "arithmetic_nth_term",
+          2
+        ],
+        [
+          "similar_shadows",
+          2
+        ],
+        [
+          "rectangle_pythagorean",
+          3
+        ],
+        [
+          "ratio_unit_conversion",
+          3
+        ],
+        [
+          "exponential_estimate",
+          3
+        ],
+        [
+          "degrees_to_radians",
+          2
+        ],
+        [
+          "function_transformation",
+          2
+        ],
+        [
+          "solve_for_variable_root",
+          3
+        ],
+        [
+          "conditional_probability_table",
+          3
+        ],
+        [
+          "inscribed_hexagon",
+          3
+        ],
+        [
+          "arithmetic_series_salary",
+          3
+        ],
+        [
+          "circle_line_points",
+          4
+        ],
+        [
+          "triangle_side_order",
+          3
+        ],
+        [
+          "fraction_whole",
+          3
+        ],
+        [
+          "quadrilateral_angles",
+          3
+        ],
+        [
+          "recursive_sequence",
+          3
+        ],
+        [
+          "integers_between",
+          4
+        ],
+        [
+          "probability_rules",
+          3
+        ],
+        [
+          "polynomial_zeros",
+          4
+        ],
+        [
+          "median_frequency",
+          3
+        ],
+        [
+          "mean_frequency_sample",
+          3
+        ],
+        [
+          "root_domain",
+          4
+        ],
+        [
+          "max_expression_bounds",
+          4
+        ],
+        [
+          "std_dev_compare",
+          3
+        ],
+        [
+          "cylinder_displacement",
+          4
+        ],
+        [
+          "composition_table",
+          4
+        ],
+        [
+          "expected_value",
+          4
+        ]
+      ]
+    },
+    "reading": {
+      "time_min": 40,
+      "questions": 36,
+      "scored": 27,
+      "unscored": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "passage_types": [
+        "literary_narrative",
+        "informational_humanities",
+        "paired_informational",
+        "informational_natural_science"
+      ],
+      "categories": {
+        "KID": 13,
+        "CS": 9,
+        "IKI": 5
+      }
+    },
+    "science": {
+      "time_min": 40,
+      "questions": 40,
+      "scored": 34,
+      "unscored": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "passages": [
+        {
+          "type": "data_representation",
+          "questions": 5,
+          "tables": 3,
+          "figures": 1
+        },
+        {
+          "type": "conflicting_viewpoints",
+          "questions": 6,
+          "viewpoints": 4,
+          "figures": 0
+        },
+        {
+          "type": "research_summaries",
+          "questions": 6,
+          "experiments": 2,
+          "tables": 2
+        },
+        {
+          "type": "research_summaries",
+          "questions": 6,
+          "experiments": 2,
+          "tables": 1,
+          "figures": 2
+        },
+        {
+          "type": "data_representation",
+          "questions": 5,
+          "tables": 1,
+          "figures": 1
+        },
+        {
+          "type": "research_summaries",
+          "questions": 6,
+          "experiments": 3,
+          "figures": 3
+        },
+        {
+          "type": "research_summaries",
+          "questions": 6,
+          "experiments": 2,
+          "tables": 2,
+          "figures": 1
+        }
+      ],
+      "categories": {
+        "IOD": 16,
+        "SIN": 9,
+        "EMI": 9
+      }
+    }
+  },
+  "answer_letter_distribution": {
+    "A": 19,
+    "B": 18,
+    "C": 23,
+    "D": 22,
+    "F": 18,
+    "G": 14,
+    "H": 16,
+    "J": 27
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "eng-j-sibling-rivalry",
+  "title": "The Crooked Hoop",
+  "genre": "narrative",
+  "topic": "sibling rivalry",
+  "length": "short",
+  "paragraphs": [
+    "For most of our childhood, my younger brother, Eli, and I competed over everything: who could hold a breath longest underwater, who finished dinner first, who earned the higher score on a weekly spelling test. Because I was three years older, I usually ⟦U 1|won, I⟧ assumed that this arrangement was simply the natural order of things.",
+    "⟦U 2|Similarly,⟧ the summer I turned fifteen, Eli grew four inches and began defeating me at basketball in our driveway, a game I had dominated for as long as either of us could remember. At first I responded by ⟦U 3|being kind of not nice⟧, refusing to play for days at a time and insisting to anyone who would listen that the hoop was crooked. Our parents, wisely, declined to measure it.",
+    "Eventually, though, boredom drove me back onto the driveway, and I noticed something unexpected. Our games had become ⟦U 4|better⟧ than they had ever been when I always won: longer, closer, and punctuated by the kind of laughter that comes only from genuine uncertainty about the outcome. We kept a running tally in chalk on the garage door, and neither of us ever led by more than a handful of games. ⟦U 5|Eli now plays basketball for his high school team.⟧"
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "won I", "won, and I", "won and, I"],
+     "answer": 2, "category": "CSE",
+     "explanation": "Two independent clauses joined by only a comma form a comma splice; adding “and” after the comma corrects it."},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "Then,", "For example,", "Therefore,"],
+     "answer": 1, "category": "POW",
+     "explanation": "The sentence marks a turning point that interrupts the old pattern, so a simple time transition fits; it is not a similarity, an example, or a result."},
+    {"stem": "Which choice is clearest and most precise in context?",
+     "choices": ["NO CHANGE", "doing stuff", "acting in certain ways", "sulking"],
+     "answer": 3, "category": "KLA",
+     "explanation": "“Sulking” precisely names the narrator’s behavior, which the rest of the sentence illustrates."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "more better", "best", "more good"],
+     "answer": 0, "category": "CSE",
+     "explanation": "A comparison between two situations with “than” requires the comparative “better.”"},
+    {"stem": "Given that all the choices are accurate, which one best concludes the essay by explaining what the narrator learned from losing?",
+     "choices": ["NO CHANGE",
+                 "Our parents eventually replaced the old hoop with a new one.",
+                 "Basketball was invented in Massachusetts in the late nineteenth century.",
+                 "Losing to Eli, I realized, had given me something that winning never had: a brother who was finally my equal."],
+     "answer": 3, "category": "POW",
+     "explanation": "Only this choice states the narrator’s realization, drawing on the contrast between winning and the better games that followed."}
+  ]
+}

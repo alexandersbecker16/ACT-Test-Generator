@@ -1,0 +1,101 @@
+{
+  "id": "lit-c-advance-copy",
+  "kind": "literary_narrative",
+  "label": "LITERARY NARRATIVE",
+  "intro": "This story, “Advance Copy,” was written for this practice test.",
+  "paragraphs": [
+    "My first assignment at the Ridgeford Courier, the summer after my junior year of college, was to bring the dead up to date. That was how Mr. Okafor, the metro editor, described it as he walked me to a desk beside the copier. Every newspaper keeps obituaries written in advance for prominent people who are still alive, he explained, so that nobody has to squeeze eighty years into forty minutes before deadline. My job was to check the old drafts and make sure that no one we had buried on paper had since won an election or married a fourth time.",
+    "I took the work seriously, the way you take anything seriously at twenty in a borrowed tie. Most of the people in the folder were retired judges and bankers whose lives needed only a sentence or two of revision. Then I opened the file labeled FONTAINE, DELLA, and found a four-page draft that had been revised by eleven different reporters over thirty years.",
+    "Della Fontaine had been the weekend weather forecaster on Channel 6 from 1971 until 1994. According to the file, she had also founded the county’s first animal shelter, swum the length of Lake Ridgeford at sixty, and run for mayor twice on a promise to fix the potholes on Canal Street. The most recent note, from 2009, read simply, “Still alive and still impossible.” I decided to call her and confirm a few dates, and only after she answered did I realize I had no idea how to explain why I was asking.",
+    "“You’re writing my obituary,” she said before I had finished my second sentence, in the bright voice of someone who had spent twenty-three years telling a whole county to bring an umbrella. She asked whether the draft mentioned the lake, and then how many miles it claimed she had swum. When I told her it said three, she made a noise like a kettle reaching a boil. The correct figure was four point two, she said, and I was to come to her house at two o’clock with the whole thing.",
+    "Mr. Okafor laughed so hard when I told him that he had to take off his glasses, but he did not tell me to stay at the office. Her house was a yellow bungalow on Canal Street, where, I could not help noticing, the pavement was perfectly smooth. She was eighty-three and wore a tracksuit the color of a traffic cone. She met me at the door with a red pen already uncapped, the way a fencer greets an opponent with the point of a sword.",
+    "We sat at her kitchen table for three hours while she went through the draft line by line. She struck out a whole paragraph about a 1987 broadcast in which she had predicted sunshine on the afternoon of the worst hailstorm in county history. When I pointed out that the hailstorm was a matter of public record, she studied me over her glasses for a long moment. Then she wrote the paragraph back in herself, adding that even the National Weather Service had been fooled.",
+    "Around four o’clock she grew quieter, and the red pen slowed down. She had reached the last page, where the survivors are listed, and the list in our file was short: a nephew in Arizona and “many friends.” She read it twice, then set the pen down and looked at the page the way a person looks at an unexpectedly large bill.",
+    "“Put down the shelter,” she said finally, tapping the page with one finger. Hundreds of volunteers had come through its doors over thirty-one years, she explained, and a dozen still came every Sunday morning to walk the dogs. They were not exactly family, but they would be the ones who showed up.",
+    "I wrote it down, and then, because I did not yet know which questions were rude, I asked whether it was strange to read about her life in the past tense. She considered this seriously, turning her coffee cup a quarter turn on its saucer. “It’s like reading an old forecast,” she said at last, “interesting enough, but you already know how the weekend turned out.”",
+    "I typed every one of her changes into the file before I went home that night. The next morning there was a voicemail on my desk phone from Della, left at 6:12, informing me that she had remembered the name of the dog who swam the last mile of the lake beside her. Over the rest of that summer she called eleven more times, and by August the file was six pages long. I have worked at three newspapers since then and written a great many obituaries, but hers is the only one that I still, every spring or so, find a reason to call and check."
+  ],
+  "questions": [
+    {
+      "stem": "The point of view from which the passage is told is best described as that of a:",
+      "choices": [
+        "narrator recalling a summer job he once held.",
+        "narrator outside the story describing a newsroom.",
+        "retired forecaster looking back on her career.",
+        "narrator who reports Mr. Okafor’s private thoughts."
+      ]
+    },
+    {
+      "stem": "The passage as a whole can best be described as an exploration of:",
+      "choices": [
+        "an unlikely bond formed over a living woman’s obituary.",
+        "the history of weather forecasting on local television.",
+        "a young reporter’s effort to expose a public figure.",
+        "the decline of small-town newspapers."
+      ]
+    },
+    {
+      "stem": "It can reasonably be inferred from the passage that the 2009 note “Still alive and still impossible” indicates that Della:",
+      "choices": [
+        "had been hard for earlier reporters to manage.",
+        "had refused to speak to the newspaper at all.",
+        "had recently recovered from a serious illness.",
+        "had just lost her second race for mayor."
+      ]
+    },
+    {
+      "stem": "In paragraph 4, Della’s response to learning that the draft said three miles can best be described as:",
+      "choices": [
+        "indignant and quick to take charge.",
+        "amused and willing to let it go.",
+        "confused and unsure of the facts.",
+        "grateful and relieved to be asked."
+      ]
+    },
+    {
+      "stem": "In the passage, Della is characterized as someone who is:",
+      "choices": [
+        "forceful and proud but aware of being alone.",
+        "shy and reluctant to discuss her past.",
+        "indifferent to how she will be remembered.",
+        "bitter toward the people of the county."
+      ]
+    },
+    {
+      "stem": "According to the passage, Della was the weekend weather forecaster on Channel 6 from:",
+      "choices": [
+        "1971 until 1994.",
+        "1987 until 2009.",
+        "1994 until 2009.",
+        "1960 until 1971."
+      ]
+    },
+    {
+      "stem": "One main point of the seventh paragraph is that:",
+      "choices": [
+        "the short list of survivors troubles Della.",
+        "Della’s nephew is moving home from Arizona.",
+        "the narrator forgot to bring the last page.",
+        "Della is tired of correcting small errors."
+      ]
+    },
+    {
+      "stem": "In the passage, reading about one’s own life in the past tense is directly compared to:",
+      "choices": [
+        "reading an old weather forecast.",
+        "a kettle reaching a boil.",
+        "a fencer greeting an opponent.",
+        "looking at an unexpected bill."
+      ]
+    },
+    {
+      "stem": "The last paragraph most strongly suggests that the narrator:",
+      "choices": [
+        "has stayed in touch with Della for years.",
+        "regrets having taken the summer job.",
+        "finished revising the file by August.",
+        "no longer writes obituaries for newspapers."
+      ]
+    }
+  ]
+}

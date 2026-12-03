@@ -1,0 +1,136 @@
+{
+  "id": "eng-h-traffic-light",
+  "title": "Red, Green, and a Gas Leak",
+  "genre": "history",
+  "length": "long",
+  "paragraphs": [
+    "In December 1868, an odd-looking pillar appeared beside the Houses of Parliament in London. Its designer, John Peake Knight⟦U 1|, a railway engineer, had⟧ borrowed the idea from the semaphore signals that ⟦U 2|dealt with⟧ trains on British tracks. By day, a policeman raised or lowered the pillar’s arms to halt or release carriages and ⟦U 3|pedestrians, by night,⟧ red and green gas lamps performed the same task.",
+    "At first, the device drew curious crowds and seemed to work as intended. ⟦U 4|For example,⟧ in January 1869 a leak in the gas supply caused one of the lamps to explode, and the policeman operating the signal ⟦U 5|were⟧ badly burned. The experiment was abandoned, and London’s intersections returned to the shouts and hand gestures of officers on foot.",
+    "⟦U 6|Automobiles soon became popular in many countries.⟧ By the early twentieth century, cars, streetcars, wagons, and pedestrians all competed for space on American streets, and busy crossings had become genuinely dangerous. In August 1914, Cleveland, Ohio, installed an electric signal at the corner of Euclid Avenue and East 105th Street; a policeman seated in a nearby booth switched its red and green lights. Within a decade, similar signals were appearing in ⟦U 7|cities’ across⟧ the country.",
+    "One of the most important refinements also came from Cleveland. Garrett Morgan⟦U 8|, an inventor who had already patented a breathing hood for firefighters and rescuers,⟧ received a patent in 1923 for a signal with a third position that stopped traffic in every direction at once. That pause gave pedestrians ⟦U 9|a moment⟧ to cross safely and gave drivers time to clear the intersection, an idea later echoed by the amber interval of modern signals. Today’s signals are timed by computers and coordinated across whole districts, yet they still speak the language of red and green that Knight’s gas lamps introduced more than 150 years ago."
+  ],
+  "questions": [
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        ", a railway engineer had",
+        " a railway engineer, had",
+        ", a railway engineer; had"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "The nonessential appositive “a railway engineer” must be set off by a pair of commas."
+    },
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "controlled",
+        "had to do with",
+        "went alongside"
+      ],
+      "answer": 1,
+      "category": "KLA",
+      "explanation": "“Controlled” states exactly what the railway semaphores did to trains."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "pedestrians by night,",
+        "pedestrians; by night,",
+        "pedestrians, by night;"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "A semicolon is needed to join the two independent clauses and avoid a comma splice."
+    },
+    {
+      "stem": "Which choice provides the most logical transition at this point in the essay?",
+      "choices": [
+        "NO CHANGE",
+        "Therefore,",
+        "Similarly,",
+        "Within weeks, however,"
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The explosion contrasts with the signal’s early success and happened soon after installation, so “Within weeks, however,” fits."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "was",
+        "being",
+        "have been"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The singular subject “policeman” requires the singular verb “was.”"
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best introduces the paragraph’s main idea?",
+      "choices": [
+        "Automobiles soon became popular in many countries.",
+        "Gas lamps were still common in many cities at the time.",
+        "Cleveland lies on the southern shore of Lake Erie.",
+        "Nearly half a century passed before the traffic signal found a second, more lasting home."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The paragraph describes the signal’s revival in the United States decades after the London failure."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "city’s across",
+        "cities across",
+        "citys’ across"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "“Cities” is a simple plural here, not a possessive, so it takes no apostrophe."
+    },
+    {
+      "stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+      "choices": [
+        "a detail suggesting that Morgan had little experience with inventions.",
+        "an explanation of how the 1923 signal was operated.",
+        "a comparison between Morgan’s signal and Knight’s.",
+        "information establishing that Morgan was already an accomplished inventor."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The phrase tells readers that Morgan had a previous patented invention, establishing his experience."
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "a brief, momentary moment",
+        "a short moment of brief time",
+        "a moment, which was short in duration,"
+      ],
+      "answer": 0,
+      "category": "KLA",
+      "explanation": "“A moment” already conveys brevity, so the other choices repeat the idea needlessly."
+    },
+    {
+      "stem": "Suppose the writer’s primary purpose had been to trace how the traffic signal developed from an early experiment into a widely used device. Would this essay accomplish that purpose?",
+      "choices": [
+        "No, because the essay focuses mainly on the dangers of gas lighting.",
+        "Yes, because it follows the signal from Knight’s 1868 design through the electric signals of the early twentieth century.",
+        "Yes, because it explains in detail how modern computers time traffic lights.",
+        "No, because it discusses only signals in the United States."
+      ],
+      "answer": 1,
+      "category": "POW",
+      "whole": true,
+      "explanation": "The essay moves chronologically from the London signal to Cleveland’s electric signal and Morgan’s refinement."
+    }
+  ],
+  "topic": "traffic signal"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "eng-g-landlords-game",
+  "title": "The Game Before Monopoly",
+  "genre": "argument",
+  "length": "long",
+  "paragraphs": [
+    "⟦U 1|Few board games are as familiar as Monopoly.⟧ Yet the woman who designed its ancestor intended her game to teach a very different lesson: that an economic system rewarding landlords at everyone else’s expense was unjust. ⟦PT A⟧ Her name was Elizabeth Magie, and her invention predates Monopoly by roughly three decades.",
+    "Magie, who worked as a stenographer in Washington, D.C., was a devoted follower of Henry George, a political economist ⟦U 2|who’s⟧ book Progress and Poverty argued that rising land values enriched owners who had done nothing to earn them. In 1904 she received a patent for The Landlord’s Game. Its players circled a square board, bought properties, and ⟦U 3|they would be collecting⟧ rent from anyone unlucky enough to land on them. ⟦PT B⟧ Magie regarded the board as a classroom in miniature.",
+    "The game never became a commercial success, but it spread in a quieter way. ⟦PT C⟧ Over the following decades, it passed from household to household and from campus to campus as players taught it to their friends, who in turn taught others. Enthusiasts drew their own boards on cloth or cardboard and renamed the properties after streets in their own towns. A circle of friends in Atlantic City, New Jersey, gave the ⟦U 5|board’s⟧ properties the names of local avenues, including Boardwalk and Park Place.",
+    "⟦U 6|For example,⟧ during the Great Depression, Charles Darrow, an unemployed salesman struggling to support his family, began ⟦U 7|selling⟧ copies of a version he had learned from acquaintances, and in 1935 Parker Brothers bought the rights. ⟦PT D⟧ The company also ⟦U 8|purchased Magie’s patent for five hundred dollars⟧. Monopoly became a best seller ⟦U 9|, for decades⟧ the company’s official history named Darrow as the game’s sole inventor. ⟦U 10|Parker Brothers went on to publish many other popular games.⟧"
+  ],
+  "questions": [
+    {
+      "stem": "Given that all the choices are accurate, which one best introduces the paragraph’s main idea?",
+      "choices": [
+        "NO CHANGE",
+        "In Monopoly, players win by driving every rival into bankruptcy, an aim that seems to celebrate ruthless accumulation.",
+        "Monopoly boards are now printed in dozens of languages and editions.",
+        "Board games became especially popular in the United States during the twentieth century."
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "Describing Monopoly’s goal of bankrupting rivals sets up the contrast with the “very different lesson” its ancestor was meant to teach."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "who",
+        "whom",
+        "whose"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The possessive relative pronoun “whose” is needed; “who’s” means “who is.”"
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "to collect",
+        "were collecting",
+        "collected"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "“Collected” keeps the series parallel with “circled” and “bought.”"
+    },
+    {
+      "stem": "The writer wants to add the following sentence to the essay:",
+      "quote": "By paying rent again and again, Magie hoped, players would feel firsthand how landlords drained the earnings of anyone who owned no land.",
+      "stem_after": "The sentence would most logically be placed at:",
+      "choices": [
+        "Point A in Paragraph 1.",
+        "Point B in Paragraph 2.",
+        "Point C in Paragraph 3.",
+        "Point D in Paragraph 4."
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "The sentence follows naturally from the description of players collecting rent and leads into the idea of the board as a classroom."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "boards",
+        "boards’",
+        "boards’s"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "The singular possessive “board’s” correctly shows that the properties belong to one board."
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "Similarly,",
+        "In contrast,",
+        "Then,"
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "Darrow’s sales are the next event in the game’s history, so a time transition like “Then” fits; they are not an example of what came before."
+    },
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "dealing",
+        "handling",
+        "getting out"
+      ],
+      "answer": 0,
+      "category": "KLA",
+      "explanation": "“Selling” states exactly what Darrow did with the copies, while the other choices are vague."
+    },
+    {
+      "stem": "The writer is considering revising the underlined portion to “purchased Magie’s patent.” Should the writer make this revision?",
+      "choices": [
+        "Yes, because the price is irrelevant to the history of the game.",
+        "Yes, because the amount of money is stated elsewhere in the essay.",
+        "No, because the amount underscores how little Magie earned from a game that made others wealthy.",
+        "No, because without the phrase the sentence would be a fragment."
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "The modest sum supports the essay’s point that Magie went largely unrewarded and uncredited."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "; for decades",
+        " for decades",
+        ", decades"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "A semicolon correctly joins two independent clauses that a comma alone would splice together."
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best concludes the essay by returning to an idea introduced in the first paragraph?",
+      "choices": [
+        "NO CHANGE",
+        "Monopoly has since been licensed for sale in many countries.",
+        "Today, a player who gleefully bankrupts a sibling on Boardwalk is acting out the very behavior Magie designed her game to condemn.",
+        "Darrow eventually became wealthy from the royalties."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "This sentence returns to the opening contrast between Monopoly’s celebration of accumulation and Magie’s critical purpose."
+    }
+  ]
+}

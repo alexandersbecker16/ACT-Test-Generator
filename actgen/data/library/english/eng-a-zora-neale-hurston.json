@@ -1,0 +1,33 @@
+{
+  "id": "eng-a-zora-neale-hurston",
+  "title": "The Storyteller of Eatonville",
+  "genre": "profile",
+  "length": "short",
+  "paragraphs": [
+    "Zora Neale Hurston was born in Alabama in 1891, but she grew up in ⟦U 1|Eatonville, Florida one⟧ of the first incorporated all-Black towns in the United States. The porch of the town’s general store, where residents gathered to trade stories, jokes, and boasts, gave her an early education in the art of talk.",
+    "⟦U 2|Years later,⟧ she studied anthropology at Barnard College under Franz Boas, who encouraged her to return to the South to collect folklore. Traveling through Florida and Louisiana, she recorded tales, songs, and sayings that scholars had largely ignored. The material she gathered on those journeys ⟦U 3|were published⟧ in 1935 as “Mules and Men.” Two years later came her novel “Their Eyes Were Watching God,” which follows a woman named Janie Crawford ⟦U 4|in her search, her quest,⟧ for a life of her own choosing. Its dialogue captures the rhythms of the speech Hurston had heard on that Eatonville porch.",
+    "Hurston’s fortunes declined in her later years. Her books fell out of print, and by the 1950s she was supporting herself with odd jobs, including work as a maid and as a substitute teacher. When she died in Fort Pierce, Florida, in 1960, she was buried in an unmarked grave. ⟦U 5|Fort Pierce lies on Florida’s Atlantic coast.⟧"
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "Eatonville Florida, one", "Eatonville, Florida; one", "Eatonville, Florida, one"],
+     "answer": 3, "category": "CSE",
+     "explanation": "The state name is set off by commas, and the comma after “Florida” also introduces the appositive describing Eatonville."},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "Consequently,", "For instance,", "In contrast,"],
+     "answer": 0, "category": "POW",
+     "explanation": "The paragraph moves forward in time from Hurston’s childhood, so “Years later” is the logical transition."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "were publishing", "was published", "had been publishing"],
+     "answer": 2, "category": "CSE",
+     "explanation": "The singular subject “material” takes the singular past-tense passive verb “was published.”"},
+    {"stem": "Which choice is least redundant in context?",
+     "choices": ["NO CHANGE", "in her search", "in her searching quest", "searching in her quest"],
+     "answer": 1, "category": "KLA",
+     "explanation": "“Search” and “quest” mean the same thing, so one word is enough."},
+    {"stem": "Given that all the choices are accurate, which one best concludes the essay by showing how Hurston’s reputation was later restored?",
+     "choices": ["NO CHANGE", "In 1973 the novelist Alice Walker located the site and placed a marker there, helping to lead a revival of interest that returned Hurston’s books to print.", "Hurston also wrote an autobiography, “Dust Tracks on a Road,” published in 1942.", "Alice Walker is best known for her novel “The Color Purple.”"],
+     "answer": 1, "category": "POW",
+     "explanation": "Only this choice describes the renewed attention that rescued Hurston’s work from neglect."}
+  ]
+}

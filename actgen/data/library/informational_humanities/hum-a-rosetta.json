@@ -1,0 +1,71 @@
+{
+  "id": "hum-a-rosetta",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It concerns the decipherment of ancient Egyptian writing in the early nineteenth century.",
+  "paragraphs": [
+    "Consider a riddle that baffled Europe’s learned societies for centuries. A system of writing had been used continuously for more than three thousand years, carved on temple walls and obelisks so numerous that travelers could hardly avoid them, and yet by the early modern era not a single person alive could read a word of it. The last securely dated hieroglyphic inscription was carved at the temple of Philae in 394 CE, and within a few generations the knowledge needed to understand it had disappeared. How could so durable a script become so completely silent, and how, once silent, could it ever be made to speak again?",
+    "Part of the answer to the first question lies in a mistaken assumption. Greek and Roman writers, who had watched the script fall out of everyday use, described hieroglyphs as symbolic pictures concealing sacred wisdom, and later European scholars accepted that description without question. The seventeenth-century Jesuit Athanasius Kircher produced elaborate translations that read mystical meanings into every sign, and his confident errors were taken seriously for generations. As long as investigators believed that each sign expressed an idea rather than a sound, no amount of ingenuity could unlock the inscriptions.",
+    "The means of escape appeared in 1799, when French soldiers rebuilding a fort near the town of Rashid, which Europeans called Rosetta, during Napoleon’s campaign in Egypt uncovered a broken slab of dark stone. It bore a single decree, issued at Memphis in 196 BCE on behalf of the young king Ptolemy V, written three times: in hieroglyphs, in the cursive Egyptian script known as Demotic, and in ancient Greek. Because scholars could read the Greek, the stone offered something like the answer key at the back of a textbook, a known text against which the unknown ones could be checked. After the French surrender in Egypt, the stone passed to the British and was placed in the British Museum in 1802, but copies of its inscriptions circulated widely.",
+    "The English physician Thomas Young, already celebrated for his work on the wave theory of light, took up the problem around 1814. Young recognized that the oval rings known as cartouches enclosed royal names, and he correctly assigned phonetic values to several signs in the name of Ptolemy. Yet he remained convinced that such phonetic spelling was reserved for foreign names like those of the Greek-speaking Ptolemies, while native Egyptian words were still written in symbols. The French scholar Jean-François Champollion, who had studied ancient languages since boyhood, brought to the problem a sound knowledge of Coptic, the late form of the Egyptian language that survived in the liturgy of Egypt’s Christians. Comparing the names Ptolemy and Cleopatra and then reading the names of native pharaohs such as Ramesses in copies of temple inscriptions, he showed in 1822 that the phonetic principle ran throughout the entire system.",
+    "Champollion announced his findings that year in a letter to the French Academy of Inscriptions, and over the following years he demonstrated that hieroglyphic writing combined signs standing for sounds, signs standing for whole words, and silent signs that clarified meaning. According to a family story, when he first grasped the solution he ran to his brother’s office, shouted that he had found it, and collapsed. He died in 1832, only forty-one years old, and the rivalry between his admirers and Young’s, sharpened by national pride, persisted long after both men were gone.",
+    "When I finally saw the stone in London, I had to wait several minutes behind a crowd of schoolchildren pressing their phones against the glass, and my first reaction was disappointment at how ordinary it looked. It is smaller than its fame suggests, a gray fragment with a cracked edge. Standing there, though, I realized that what moved me was not the object at all but the patient labor it represented, years of comparison and false starts that no display case could show.",
+    "The solution to the riddle, then, was less a single flash of insight than the slow abandonment of an error. The Rosetta Stone did not decipher itself, and Young, for all his brilliance, could not fully use it while he clung to the old belief that hieroglyphs were essentially pictures of ideas. Champollion’s triumph depended on his willingness to treat the signs as the writing of a living language, spoken by ordinary people, rather than as the riddles of a priesthood."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "explain why hieroglyphs long resisted decipherment and how they were read.",
+      "argue that Young deserves sole credit for the decipherment.",
+      "describe the military history of Napoleon’s Egyptian campaign.",
+      "compare the stone’s Greek and Demotic texts line by line."
+    ]},
+    {"stem": "The main point of the second paragraph is that:", "choices": [
+      "a shared belief that hieroglyphs were purely symbolic blocked scholars.",
+      "Kircher correctly translated many hieroglyphic inscriptions.",
+      "Greek and Roman writers were the first to read hieroglyphs.",
+      "hieroglyphs were used only for sacred temple texts."
+    ]},
+    {"stem": "It can reasonably be inferred from the passage that Champollion’s knowledge of Coptic was valuable to him because:", "choices": [
+      "it preserved a late form of the hieroglyphs’ language.",
+      "it was the language of the stone’s Greek portion.",
+      "it was the script of the stone’s Demotic text.",
+      "Thomas Young had taught it to him."
+    ]},
+    {"stem": "The information in paragraph 3 primarily functions to:", "choices": [
+      "describe the stone’s discovery and why its inscriptions were useful.",
+      "explain Kircher’s mistaken theories about hieroglyphs.",
+      "show that the British Museum kept French scholars from the stone.",
+      "describe Champollion’s announcement of his decipherment."
+    ]},
+    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
+      "describes the author’s response to seeing the stone.",
+      "translates part of the decree on the stone.",
+      "explains how Demotic differs from hieroglyphic writing.",
+      "argues against Champollion’s methods."
+    ]},
+    {"stem": "According to the passage, Thomas Young believed that phonetic signs in hieroglyphic writing were used:", "choices": [
+      "only to spell foreign names, such as the Ptolemies’.",
+      "throughout the system for all kinds of words.",
+      "only in Demotic script, never in hieroglyphs.",
+      "mainly for native pharaohs’ names, such as Ramesses."
+    ]},
+    {"stem": "In the passage, the author compares the Rosetta Stone’s Greek text to:", "choices": [
+      "the answer key at the back of a textbook.",
+      "the riddles of an ancient priesthood.",
+      "the oval rings that enclosed royal names.",
+      "a letter sent to a learned academy."
+    ]},
+    {"stem": "The author most likely mentions that the last securely dated hieroglyphic inscription was carved in 394 CE in order to:", "choices": [
+      "emphasize how long hieroglyphs had been unreadable.",
+      "identify the year the Rosetta Stone was carved.",
+      "explain why the temple of Philae was abandoned.",
+      "show that Greek replaced hieroglyphs under Ptolemy V."
+    ]},
+    {"stem": "As it is used in paragraph 4, the word *sound* most nearly means:", "choices": [
+      "thorough and reliable.",
+      "audible and loud.",
+      "physically healthy.",
+      "deeply asleep."
+    ]}
+  ]
+}

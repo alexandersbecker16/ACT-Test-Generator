@@ -1,0 +1,102 @@
+{
+  "id": "sci-c-octopus-color",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "topic": "octopus color change",
+  "intro": "This passage was written for this practice test. It explains how octopuses change the color and texture of their skin.",
+  "paragraphs": [
+    "Divers who have watched an octopus cross a coral reef often describe something closer to a moving film than to a single fixed animal. Within a fraction of a second, a common octopus can shift from mottled brown to pale cream, raise spiky bumps along its arms that resemble clumps of algae, and then flush a deep reddish color when it feels threatened. For centuries such transformations were simply admired. Over the past several decades, however, biologists have taken the responsible machinery apart layer by layer, and in doing so they have uncovered a puzzle that remains unsolved.",
+    "The outermost layer of that machinery consists of chromatophores, tiny elastic sacs of pigment scattered by the thousands across the skin of a large octopus. Each sac holds yellow, red, or brown pigment and is encircled by a ring of radial muscles arranged much like the spokes around the hub of a wheel. When nerves running directly from the brain signal those muscles to contract, they stretch the sac open into a broad colored disk. When the muscles relax, the sac shrinks back into a nearly invisible dot.",
+    "Because the chromatophores are controlled by nerves rather than by chemical messengers, the system operates with a speed that few other creatures can approach. Many animals that change color depend on hormones carried slowly through the blood, a process that can take minutes or even hours to complete. An octopus, in contrast, can send dark bands rippling across its body in less time than a person needs to blink, a display that researchers have nicknamed the passing cloud and that may startle hidden prey into moving.",
+    "Beneath the chromatophores lie two further layers of cells that create color without any pigment at all. Iridophores contain stacks of thin reflective plates that produce shimmering blues and greens through interference, the same physical effect that colors a soap bubble or an oil film on a puddle. Deeper still, leucophores scatter all wavelengths of incoming light about equally, so they appear white and tend to take on whatever color dominates the surrounding water. Working together, the three layers allow an octopus to match not only the hue of its background but also its brightness and its sheen.",
+    "Color, however, is only half of the disguise that these animals have perfected over millions of years of evolution. Octopuses can also reshape the surface of their skin by raising small projections called papillae, which turn a smooth arm into something resembling a branch of coral or a frond of seaweed. The mimic octopus, first noticed by divers off the coast of Indonesia in 1998, extends the strategy further by imitating the shapes and movements of other animals, including venomous lionfish and banded sea snakes.",
+    "The deepest mystery concerns how an animal so skilled at matching colors perceives color in the first place. Most octopuses possess only one kind of light-sensitive pigment in their eyes, and in laboratory tests they fail to distinguish between colors that differ in hue but not in brightness. Yet in the wild they routinely produce camouflage whose colors closely resemble their surroundings, a contradiction that has frustrated researchers since it was first recognized.",
+    "Several explanations have been proposed, and none has yet won general agreement among specialists. In 2015 a team studying the California two-spot octopus reported that its skin contains opsins, the same light-sensing proteins found in eyes, and that isolated patches of skin expanded their chromatophores when exposed to light. Other researchers have proposed that the oddly shaped pupils of octopuses might let them extract color information from the way different wavelengths come into focus at slightly different depths. It is also possible that octopuses never need to see color at all. Matching brightness and pattern may be enough to deceive the predators that hunt them.",
+    "The octopus thus remains a living riddle, an animal whose skin seems to know more about its surroundings than its eyes can tell it. Each answer that researchers have found, from muscle-ringed sacs of pigment to skin that responds to light, has only deepened their respect for a soft-bodied invertebrate whose closest relatives include clams and snails."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the finding that octopuses fail to distinguish colors of equal brightness in laboratory tests relate to the idea that octopuses match their surroundings by seeing colors with their eyes?",
+      "choices": [
+        "The finding confirms the idea.",
+        "The finding suggests the idea is accurate.",
+        "The finding supports the idea in some ways but not others.",
+        "The finding does not support the idea."
+      ],
+      "fixed": true,
+      "answer": 3
+    },
+    {
+      "stem": "Which of the following statements best summarizes how chromatophores work as it is presented in the second paragraph?",
+      "choices": [
+        "Nerve-controlled muscles stretch pigment sacs open and closed.",
+        "Hormones in the blood slowly darken pigment sacs.",
+        "Stacked plates reflect light to create blues and greens.",
+        "Raised bumps of skin imitate coral and seaweed."
+      ]
+    },
+    {
+      "stem": "The main purpose of the fourth paragraph is to:",
+      "choices": [
+        "describe skin layers that create color without pigment.",
+        "explain why octopuses cannot see most colors.",
+        "compare octopus camouflage with that of chameleons.",
+        "show how octopuses imitate other sea animals."
+      ]
+    },
+    {
+      "stem": "According to the passage, the mimic octopus imitates the shapes and movements of:",
+      "choices": [
+        "lionfish and banded sea snakes.",
+        "clams and snails.",
+        "coral branches and fronds of seaweed.",
+        "California two-spot octopuses."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 3 that many animals depend on hormones carried slowly through the blood mainly serves to:",
+      "choices": [
+        "emphasize how fast the octopus’s nerve-based system is.",
+        "explain how the passing cloud display startles prey.",
+        "show that octopus skin contains light-sensing proteins.",
+        "argue that hormones control the octopus’s iridophores."
+      ]
+    },
+    {
+      "stem": "According to the passage, leucophores appear white because they:",
+      "choices": [
+        "scatter all wavelengths of light about equally.",
+        "contain yellow, red, and brown pigments.",
+        "reflect light through stacks of thin plates.",
+        "shrink into nearly invisible dots when relaxed."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that isolated patches of octopus skin expanded their chromatophores when exposed to light provides support for the claim that:",
+      "choices": [
+        "octopus skin may detect light on its own.",
+        "octopuses see color through oddly shaped pupils.",
+        "octopuses fool predators by matching brightness alone.",
+        "chromatophores respond to hormones in the blood."
+      ]
+    },
+    {
+      "stem": "According to the passage, the eyes of most octopuses contain:",
+      "choices": [
+        "only one kind of light-sensitive pigment.",
+        "several kinds of light-sensitive pigment.",
+        "stacks of thin reflective plates.",
+        "rings of radial muscles around each lens."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a living riddle” (paragraph 8) is most likely meant to be read:",
+      "choices": [
+        "figuratively; it stresses that octopus color vision is still unexplained.",
+        "figuratively; it implies octopuses deliberately confuse the divers watching them.",
+        "literally; it describes a puzzle game scientists play with octopuses.",
+        "literally; it refers to patterns that spell words on octopus skin."
+      ]
+    }
+  ]
+}

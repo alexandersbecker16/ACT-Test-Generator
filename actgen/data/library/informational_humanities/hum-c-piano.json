@@ -1,0 +1,99 @@
+{
+  "id": "hum-c-piano",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "topic": "piano",
+  "intro": "This passage, adapted from a book about the history of musical instruments, was written for this practice test.",
+  "paragraphs": [
+    "Every instrument is an answer to a question, and the question that produced the piano was deceptively simple: how could a keyboard player make one note louder than the next merely by pressing harder? At the end of the seventeenth century, the most respected keyboard instrument in Europe was the harpsichord, whose strings were plucked by small quills. A quill plucks a string in roughly the same way no matter how forcefully the key is struck. Harpsichord players could add or remove sets of strings to change the overall volume, but they could not shape a melody by swelling gently toward one note and retreating from another.",
+    "Another instrument, the clavichord, offered a partial solution, since its strings were struck by small metal blades that responded to the pressure of the finger. Its weakness was that the sound was so faint that it could barely be heard across a room, let alone in a hall where an audience had gathered. Musicians therefore faced an uncomfortable bargain, choosing either an instrument that was loud but inflexible or one that was expressive but nearly inaudible, and for generations nobody found a way to combine the advantages of both. Builders understood the problem perfectly well. What they lacked was a mechanism precise enough to solve it.",
+    "The craftsman who broke this deadlock was Bartolomeo Cristofori, a maker from Padua who served as keeper of instruments to Prince Ferdinando de’ Medici in Florence. Around 1700 he completed an instrument he called a gravicembalo col piano e forte, a harpsichord with soft and loud, in which leather-covered hammers struck the strings instead of quills plucking them. An inventory of the Medici instruments from that year already lists one of these new keyboards, and three of Cristofori’s later pianos survive in museums today. The difficulty with hammers is that one which stays pressed against a string immediately silences it, so Cristofori devised an escapement, a mechanism that allowed each hammer to strike and then fall away at once, much as a fingertip might tap a drum and lift before the sound is smothered.",
+    "Cristofori’s invention spread slowly, partly because his instruments were expensive and partly because few musicians yet wrote music that demanded what they could do. A description of the new instrument published by the Italian writer Scipione Maffei in 1711 was later translated into German and helped inspire the organ builder Gottfried Silbermann, who constructed pianos of his own. Johann Sebastian Bach is reported to have criticized one of Silbermann’s early instruments for its heavy action and weak upper notes, although he is also said to have approved of an improved model years later. The story, whatever its precise accuracy, suggests how long the new instrument took to earn the trust of serious musicians.",
+    "Over the following century the piano grew louder, larger, and more durable, largely because composers and performers kept asking more of it. Thicker strings stretched at higher tension produced a bigger tone, but they also strained the wooden frames that held them, and instruments sometimes warped or went out of tune under the pressure. In 1825 the Boston maker Alpheus Babcock patented a single cast-iron frame designed to bear this load, and iron frames eventually became standard in the instruments built by firms such as Steinway & Sons, founded in New York in 1853.",
+    "I once spent an afternoon at a reproduction of an early piano in a small museum, and I was surprised by how fragile and intimate it sounded compared with the concert instruments I had practiced on as a child. The keys were shallow, the tone faded quickly, and a passage I had always pounded out with confidence suddenly sounded clumsy and crude. I came away suspecting that I had never really understood the music of that era, because I had always heard it through a machine its composers could not have imagined.",
+    "The name of the instrument records its history more faithfully than most people realize. The long Italian title was shortened to pianoforte and then simply to piano, a word meaning soft, which is an odd label for a device whose modern descendants can fill a concert hall. Yet the name preserves the original insight, since the piano’s distinctive achievement was never sheer volume but the ability to move, under the control of a single hand, between quiet and loud. Every pianist who lets a phrase fade to a whisper is still drawing on the solution Cristofori found in Florence more than three centuries ago."
+  ],
+  "questions": [
+    {
+      "stem": "The main purpose of the passage is to:",
+      "choices": [
+        "explain the problem the piano solved and how it developed.",
+        "argue that the harpsichord is superior to the modern piano.",
+        "describe the life and career of Johann Sebastian Bach.",
+        "compare the piano-making firms of Europe and America."
+      ]
+    },
+    {
+      "stem": "The main point of the second paragraph is that:",
+      "choices": [
+        "the clavichord was expressive but far too quiet for audiences.",
+        "the clavichord replaced the harpsichord in most concert halls.",
+        "the clavichord’s quills could not respond to finger pressure.",
+        "musicians preferred the clavichord to every other instrument."
+      ]
+    },
+    {
+      "stem": "It can reasonably be inferred from the passage that without the escapement, Cristofori’s hammers would have:",
+      "choices": [
+        "muffled the strings they had just struck.",
+        "plucked the strings like harpsichord quills.",
+        "broken the instrument’s wooden frame.",
+        "made every note sound equally loud."
+      ]
+    },
+    {
+      "stem": "The information in paragraph 5 primarily functions to:",
+      "choices": [
+        "explain how the piano became louder and sturdier over time.",
+        "describe the mechanism Cristofori used to move the hammers.",
+        "show why early composers ignored the new instrument.",
+        "contrast the sound of the piano with the clavichord."
+      ]
+    },
+    {
+      "stem": "The sixth paragraph differs from the rest of the passage in that it:",
+      "choices": [
+        "recounts the author’s own experience playing an early piano.",
+        "presents the technical details of the iron frame.",
+        "explains where the word piano came from.",
+        "quotes a famous composer’s opinion of the piano."
+      ]
+    },
+    {
+      "stem": "According to the passage, Cristofori worked in Florence as:",
+      "choices": [
+        "keeper of instruments for a Medici prince.",
+        "an organ builder for the city’s churches.",
+        "a translator of Maffei’s writings.",
+        "a teacher of harpsichord to young musicians."
+      ]
+    },
+    {
+      "stem": "In the passage, the author compares the action of a hammer with an escapement to:",
+      "choices": [
+        "a fingertip tapping a drum and lifting away.",
+        "a quill plucking a tightly stretched string.",
+        "a metal blade pressing against a string.",
+        "an iron frame bearing a heavy load."
+      ]
+    },
+    {
+      "stem": "The author most likely mentions that piano means soft in order to:",
+      "choices": [
+        "show that the name reflects the instrument’s original purpose.",
+        "argue that modern pianos are quieter than early ones.",
+        "explain why Bach criticized Silbermann’s instruments.",
+        "suggest that Cristofori disliked loud music."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *action* most nearly means:",
+      "choices": [
+        "key mechanism.",
+        "legal proceeding.",
+        "military combat.",
+        "deliberate deed."
+      ]
+    }
+  ]
+}

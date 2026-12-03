@@ -1,0 +1,99 @@
+{
+  "id": "hum-a-great-stink",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It describes a crisis in Victorian London and the engineering project that followed it.",
+  "paragraphs": [
+    "In the first half of the nineteenth century, London grew faster than any city in Europe, its population more than doubling between 1801 and the early 1850s. The means of disposing of its waste did not keep pace. Much of the city still relied on cesspits, and as the flushing water closet grew more popular among the prosperous, the overflow was increasingly diverted into old sewers that had been built to carry rainwater. Those channels emptied straight into the Thames, the same river from which several private companies drew the water that many Londoners drank.",
+    "The consequences arrived in a series of cholera epidemics, in 1832, in 1848 and 1849, and again in 1853 and 1854, each of which killed thousands of people. Most physicians and officials attributed the disease to miasma, the foul air thought to rise from rotting matter. When the physician John Snow traced an outbreak in Soho to a single contaminated water pump in 1854, his conclusion that cholera spread through water was noted but not widely accepted. In 1855 Parliament created the Metropolitan Board of Works, and the following year the Board appointed Joseph Bazalgette as its chief engineer, but his plans for a new drainage system were repeatedly delayed by disputes over cost and authority.",
+    "The summer of 1858 ended the delay. An unusually hot June left the river low and sluggish, and the sewage exposed along its banks produced a smell so overpowering that the newspapers named it the Great Stink. Parliament was meeting in its new building beside the river, and members found the odor impossible to escape. Officials soaked the curtains in chloride of lime in the hope of masking it, and some committees considered abandoning their rooms altogether. Legislators who had debated the problem for years now treated it as genuinely pressing, and within weeks they passed a measure, introduced by Benjamin Disraeli, that allowed the Board to borrow millions of pounds and begin work.",
+    "Bazalgette’s solution was conceptually simple and enormous in scale. He designed a network of intercepting sewers that ran roughly parallel to the Thames, catching the waste before it reached the river and carrying it eastward, partly by gravity and partly with the help of great steam pumping stations, to outfalls well downstream of the city. The system ultimately included some eighty miles of main intercepting sewers fed by more than a thousand miles of smaller street sewers. On the north bank, a long stretch of the main line was buried inside the new Victoria Embankment, which also reclaimed land from the river and gave the city a broad new road. Bazalgette is said to have enlarged the diameters his calculations required, reasoning that the city would continue to grow and that the work should never need to be done twice.",
+    "The results justified his caution. When cholera struck London again in 1866, the deaths were concentrated in an eastern district that had not yet been connected to the new system, a pattern that strengthened the case Snow had made a decade earlier. There is a quiet irony in this outcome, since the sewers had been built largely to banish a smell, yet they succeeded chiefly because they kept contaminated waste out of the water supply.",
+    "I once walked the length of the Victoria Embankment on a bright spring morning without giving a thought to what lay beneath my feet, admiring the plane trees and the river traffic as though they were simply part of the natural scenery. Only later, reading about Bazalgette, did I realize that the pleasant promenade was itself a kind of disguise for a sewer. I have found it hard since then to look at any handsome city street without wondering what invisible labor it conceals.",
+    "Bazalgette was knighted in 1875, and his tunnels, built of brick and of a durable cement that was new to work on such a scale, still carry much of London’s waste today. They have, however, become a victim of the very growth he anticipated. Because the old sewers carry rainwater as well as sewage, heavy storms now regularly overwhelm them and send untreated waste into the Thames. To address that problem the city has built a new tunnel deep beneath the river, a twenty-first-century successor designed to work alongside the Victorian network much as a second artery supports an aging heart."
+  ],
+  "questions": [
+    {
+      "stem": "The main purpose of the passage is to:",
+      "choices": [
+        "recount how a Victorian health crisis produced London’s lasting sewers.",
+        "argue that Snow deserves more credit than Bazalgette for ending cholera.",
+        "describe the architecture of the new Houses of Parliament.",
+        "explain why miasma theory survived into the twentieth century."
+      ]
+    },
+    {
+      "stem": "The main point of the third paragraph is that:",
+      "choices": [
+        "the 1858 stench finally pushed Parliament to fund new sewers.",
+        "curtains were soaked in chloride of lime every summer.",
+        "Disraeli designed the first plan for intercepting sewers.",
+        "the Board of Works was created in response to cholera."
+      ]
+    },
+    {
+      "stem": "It can reasonably be inferred from the passage that, before 1858, most officials responsible for London’s drainage:",
+      "choices": [
+        "did not consider improving the sewers urgent.",
+        "accepted Snow’s theory that cholera spread through water.",
+        "believed the Thames was too polluted to repair.",
+        "wanted to move Parliament away from the river."
+      ]
+    },
+    {
+      "stem": "The information in paragraph 4 primarily functions to:",
+      "choices": [
+        "explain how Bazalgette’s sewers carried waste away from the city.",
+        "describe political arguments that delayed the sewers.",
+        "show that the Embankment was built mainly to ease traffic.",
+        "show that the new sewers caused the 1866 cholera outbreak."
+      ]
+    },
+    {
+      "stem": "The sixth paragraph differs from the rest of the passage in that it:",
+      "choices": [
+        "relates the author’s own experience and reaction to it.",
+        "gives statistics on the cost of the sewers.",
+        "quotes Bazalgette explaining his engineering choices.",
+        "describes the cholera epidemics in chronological order."
+      ]
+    },
+    {
+      "stem": "According to the passage, the cholera deaths of 1866 were concentrated in:",
+      "choices": [
+        "an eastern district not yet linked to the new sewers.",
+        "the Soho neighborhood where Snow had studied a pump.",
+        "the areas along the new Victoria Embankment.",
+        "districts that drew water from wells, not the river."
+      ]
+    },
+    {
+      "stem": "In the passage, the author compares the new tunnel’s role beside the Victorian sewers to:",
+      "choices": [
+        "a second artery supporting an aging heart.",
+        "a promenade disguising what lies beneath it.",
+        "curtains masking a smell in a crowded room.",
+        "a road built on land reclaimed from a river."
+      ]
+    },
+    {
+      "stem": "The author most likely mentions that officials soaked Parliament’s curtains in chloride of lime in order to:",
+      "choices": [
+        "show how desperate lawmakers became during the Great Stink.",
+        "show that chemicals were the main cure for cholera.",
+        "explain how Bazalgette tested materials for his sewers.",
+        "show that the new Parliament building was poorly designed."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 3, the word *pressing* most nearly means:",
+      "choices": [
+        "urgent.",
+        "squeezing.",
+        "crowding.",
+        "ironing."
+      ]
+    }
+  ],
+  "topic": "london sewers"
+}

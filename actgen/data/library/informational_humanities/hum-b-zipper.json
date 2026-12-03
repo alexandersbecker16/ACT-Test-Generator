@@ -1,0 +1,62 @@
+{
+  "id": "hum-b-zipper",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, adapted from an essay on everyday inventions, was written for this practice test.",
+  "paragraphs": [
+    "The story most often told about the zipper’s origin begins with a man bending over his boots. Whitcomb Judson, a Chicago engineer who had already patented a scheme for moving streetcars with compressed air, is said to have grown weary of fastening the long rows of hooks on the high shoes that respectable people wore in the 1890s. In 1893 he received patents for a device he called a “clasp locker.” Whether the anecdote is precisely true matters less than what it reveals, which is that the zipper began not as a dream of elegance but as an attempt to spare ordinary people a small, persistent, and entirely daily irritation.",
+    "Judson’s device was ingenious on paper and frustrating in practice. It consisted of a series of hooks and eyes that a sliding guide pressed together, and the hooks had a stubborn habit of springing apart at awkward moments, a failing that made the clasp locker something closer to a novelty than a necessity. Judson and his backers formed the Universal Fastener Company to manufacture it, yet sales remained modest, and the firm spent years revising a product that the public was in no particular hurry to buy.",
+    "The fastener was rescued by an engineer whose patience matched Judson’s inventiveness. Gideon Sundback, who had emigrated from Sweden after training in electrical engineering, joined the company in the first decade of the twentieth century and eventually became its chief designer. Around 1913 he abandoned the hook-and-eye principle entirely, replacing it with small interlocking teeth, each shaped with a tiny hollow on one side and a matching projection on the other, so that the slider could seat every tooth firmly against its neighbor. He also increased the number of fastening elements per inch, which made the closure both stronger and more flexible. Just as important, he designed a machine that could stamp out the teeth and attach them to fabric tape in large quantities, an achievement as essential to the fastener’s future as the design itself. His version, patented in 1917 as a “separable fastener,” is recognizably the device that holds our jackets closed today.",
+    "Even then, the invention lacked a name that anyone particularly wanted to say aloud. Early buyers used it on tobacco pouches and money belts, and the military adopted it for some flying suits during the First World War, but the product was still marketed under clumsy labels such as the “hookless fastener.” The decisive change came in 1923, when the Goodrich rubber company began selling galoshes that closed with the device and called them Zipper Boots, a name meant to imitate the quick buzzing sound the slider made as it traveled. The boots sold well. Although Goodrich claimed the word as a trademark for its footwear, the public soon applied it to the fastener itself, so that a brand name for boots became the ordinary English word for a device now found on nearly everything.",
+    "Clothing makers were slower to embrace it than boot makers had been. Through the 1920s many tailors regarded the zipper as a cheap mechanical intrusion into garments that ought to be fastened by hand, and only in the following decade did it begin appearing prominently in fashionable dresses and in children’s clothing, where it was promoted as a way to help youngsters dress themselves. By the time men’s trousers commonly carried zippered flies, the device had traveled from the margins of industry to the center of everyday life, a journey of roughly forty years from Judson’s first patents.",
+    "I confess that I had never given the zipper a moment’s thought until the one on my winter coat failed on a January morning, leaving me holding two halves of a garment that had suddenly become useless. Standing on a cold train platform, I was struck by how completely I had trusted a mechanism I could not have explained, and by how much ingenuity had been hidden inside something I treated as beneath notice. Since then I have found myself running a thumb along the teeth of an old jacket the way one might trace the spine of a well-made book, admiring the precision that made the thing so easy to forget.",
+    "The zipper’s history offers a useful corrective to the familiar picture of invention as a single flash of genius. Judson supplied the original idea, but the idea failed; Sundback supplied the engineering that made it work, but the engineering alone did not make it popular; and a rubber company supplied the memorable name that turned a mechanical curiosity into a household word. Each contribution was necessary, none was sufficient, and the device we now operate dozens of times a day without looking is the accumulated product of all three."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "trace how several people made an unreliable invention commonplace.",
+      "argue that Judson deserves sole credit for the modern zipper.",
+      "explain why clothing makers long refused to use zippers.",
+      "prove that zippers are superior to buttons and hooks."]},
+    {"stem": "The main point of the third paragraph is that:", "choices": [
+      "Sundback’s redesign and production machine made the fastener practical.",
+      "Sundback improved Judson’s design by enlarging the hooks.",
+      "Universal Fastener was founded to make Sundback’s teeth.",
+      "Sundback’s 1917 patent first used the word “zipper.”"]},
+    {"stem": "It can reasonably be inferred from the passage that Judson’s clasp locker sold only modestly mainly because:", "choices": [
+      "it was unreliable and tended to pop open.",
+      "it was too expensive for most shoppers.",
+      "tailors refused to sew it into fine garments.",
+      "it was sold under the unappealing name “zipper.”"]},
+    {"stem": "The information in paragraph 4 primarily functions to:", "choices": [
+      "explain how a boot brand became the fastener’s common name.",
+      "describe the improvements that made the fastener reliable.",
+      "show that the military was the key early customer.",
+      "show why designers resisted the fastener in the 1920s."]},
+    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
+      "presents the author’s experience rather than historical information.",
+      "alone describes how zipper teeth interlock.",
+      "offers a counterargument to the passage’s central claim.",
+      "quotes an expert on the zipper’s historical significance."]},
+    {"stem": "According to the passage, the name “Zipper Boots” was meant to imitate:", "choices": [
+      "the sound of the slider as it moved.",
+      "the shape of the interlocking teeth.",
+      "the name of the fastener’s inventor.",
+      "the motion of rubber stretching over a shoe."]},
+    {"stem": "In the passage, the author compares running a thumb along the teeth of an old jacket to:", "choices": [
+      "tracing the spine of a well-made book.",
+      "standing on a cold train platform.",
+      "fastening the hooks on high shoes.",
+      "holding two halves of a useless garment."]},
+    {"stem": "The author most likely mentions that Sundback designed a machine to stamp out the teeth in order to:", "choices": [
+      "stress that mass production mattered as much as design.",
+      "show that Sundback cared more about machinery than clothing.",
+      "explain the fastener’s early use on tobacco pouches.",
+      "suggest that Judson failed only for lack of machinery."]},
+    {"stem": "As it is used in paragraph 3, the word *seat* most nearly means:", "choices": [
+      "fit securely in place.",
+      "provide a chair for.",
+      "admit as a member.",
+      "hold as an audience."]}
+  ]
+}

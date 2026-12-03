@@ -1,0 +1,102 @@
+{
+  "id": "sci-c-vaccine-memory",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "topic": "vaccination",
+  "intro": "This passage was written for this practice test. It explains how vaccines prepare the immune system to fight disease.",
+  "paragraphs": [
+    "In May 1796 the English country physician Edward Jenner scratched material from a cowpox sore into the arm of an eight-year-old boy named James Phipps. Jenner had heard that dairymaids who caught the mild cowpox seemed to escape smallpox, one of the deadliest diseases of his era. Several weeks later he exposed the boy to smallpox itself, a test no ethics board would permit today, and the boy did not become ill.",
+    "Jenner could not have explained why his procedure worked, since nobody in his century knew that germs caused disease, much less how the body defended itself. The word he helped popularize, vaccine, comes from the Latin word for cow, a reminder of the procedure’s humble origins. Nearly two centuries of research would pass before scientists understood the elaborate biological machinery his experiment had exploited.",
+    "That machinery is the adaptive immune system, which learns to recognize particular invaders rather than responding to all of them in the same general way. Its key agents are white blood cells called B cells and T cells, each of which carries receptors shaped to fit one specific molecular feature. Such a feature, often a fragment of a protein on the surface of a virus or bacterium, is known as an antigen.",
+    "The body produces an enormous variety of these cells, so that for almost any antigen a few cells somewhere already possess a matching receptor. When one of those rare cells encounters its antigen, it begins to divide rapidly, building an army of identical copies within roughly one to two weeks. B cells then release antibodies, proteins that latch onto the invader and mark it for destruction, while certain T cells kill the body’s own cells that have become infected.",
+    "During a first infection this buildup is slow, and the delay gives a dangerous microbe time to multiply and cause serious harm. After the infection is cleared, however, most of the expanded army dies off, but a population of long-lived memory cells remains in the blood and lymph nodes. If the same antigen ever appears again, those memory cells respond within days, frequently destroying the invader before the person notices any symptoms at all.",
+    "A vaccine works by staging that first encounter under safe conditions, so that memory is created without the risks of genuine illness. Cowpox succeeded because its antigens closely resemble those of smallpox, and the memory cells it produced recognized both viruses. Later vaccines used killed microbes, weakened microbes, or purified pieces of them, each designed to display the critical antigens without causing the disease. Because some of these vaccines produce weaker or fading memory, they require booster doses years later to refresh the immune system’s recollection.",
+    "The newest approach supplies not the antigen itself but instructions for making it. Messenger RNA vaccines, used widely for the first time against COVID-19, deliver a temporary genetic recipe that prompts the body’s own cells to manufacture a harmless copy of a viral protein. The cells display that protein, the immune system responds to it as it would to an invader, and the fragile RNA is broken down within a few days.",
+    "Researchers had worked on the technique for decades, and an early obstacle was that injected RNA provoked harmful inflammation. Katalin Karikó and Drew Weissman found that chemically modifying some of the RNA’s building blocks largely prevented that reaction, work recognized with the Nobel Prize in Physiology or Medicine in 2023. Their discovery belongs to a lineage that runs back to a scratched arm in an English village. In 1980 the World Health Organization declared smallpox eradicated, and the disease that once killed millions survives only in two guarded laboratory collections, a dragon that vaccination has caged."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the fact that James Phipps did not become ill after exposure to smallpox relate to the idea that cowpox protects people against smallpox?",
+      "choices": [
+        "The fact confirms the idea.",
+        "The fact suggests the idea is accurate.",
+        "The fact supports the idea in some ways but not others.",
+        "The fact does not support the idea."
+      ],
+      "fixed": true,
+      "answer": 1
+    },
+    {
+      "stem": "Which of the following statements best summarizes the response to a first infection as it is presented in the fifth paragraph?",
+      "choices": [
+        "The response is slow but leaves lasting memory cells.",
+        "The response is fast because memory cells already exist.",
+        "The response kills all white blood cells afterward.",
+        "The response begins only after symptoms disappear."
+      ]
+    },
+    {
+      "stem": "The main purpose of the third paragraph is to:",
+      "choices": [
+        "introduce the adaptive immune system and antigens.",
+        "explain how mRNA vaccines instruct the body’s cells.",
+        "describe how Jenner tested his cowpox procedure.",
+        "explain why smallpox was finally eradicated."
+      ]
+    },
+    {
+      "stem": "According to the passage, the word vaccine comes from the Latin word for:",
+      "choices": [
+        "cow.",
+        "sore.",
+        "memory.",
+        "protection."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 2 that nobody in Jenner’s century knew that germs caused disease mainly serves to:",
+      "choices": [
+        "stress that Jenner’s success came before any explanation.",
+        "argue that Jenner’s experiment was poorly designed.",
+        "show that dairymaids understood disease better than doctors.",
+        "explain why ethics boards later banned such tests."
+      ]
+    },
+    {
+      "stem": "According to the passage, B cells help fight infection by releasing:",
+      "choices": [
+        "antibodies that mark invaders for destruction.",
+        "genetic recipes for viral proteins.",
+        "antigens that copy those of the invader.",
+        "chemicals that kill infected cells directly."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that cowpox antigens closely resemble those of smallpox provides support for the claim that:",
+      "choices": [
+        "memory cells from cowpox could recognize smallpox.",
+        "cowpox and smallpox are equally deadly diseases.",
+        "Jenner understood how antibodies functioned.",
+        "smallpox survives only in laboratory collections."
+      ]
+    },
+    {
+      "stem": "According to the passage, an early obstacle for RNA vaccines was that injected RNA:",
+      "choices": [
+        "provoked harmful inflammation.",
+        "lasted too long inside the body.",
+        "could not enter the body’s cells.",
+        "destroyed existing memory cells."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a dragon that vaccination has caged” (paragraph 8) is most likely meant to be read:",
+      "choices": [
+        "figuratively; it portrays smallpox as a dangerous force now contained.",
+        "figuratively; it implies that vaccines themselves are frightening.",
+        "literally; it describes an animal kept in a guarded laboratory.",
+        "literally; it refers to a symbol used by health organizations."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "sci-c-gps-relativity",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "topic": "gps and relativity",
+  "intro": "This passage was written for this practice test. It explains why the Global Positioning System must account for Einstein’s theories of relativity.",
+  "paragraphs": [
+    "A driver who asks a phone for directions is, without realizing it, relying on two theories that Albert Einstein published early in the twentieth century. Relativity is often imagined as a subject for distant galaxies and black holes, remote from anything in ordinary experience. Yet the Global Positioning System, which guides airplanes, ships, farm tractors, and delivery vans, would drift into uselessness within a single day if its engineers ignored it.",
+    "The system rests on a constellation of satellites, typically about thirty of them, circling roughly twenty thousand kilometers above the earth and completing about two orbits each day. Each satellite carries atomic clocks of extraordinary precision and continually broadcasts a signal stating the exact time and its own position. The network was built by the United States military, and its signals were gradually opened to civilian users in the decades that followed. A receiver on the ground compares the time stamped on each signal with the time the signal arrives, and the difference reveals how far the signal has traveled.",
+    "Because radio signals move at the speed of light, about thirty centimeters in a single billionth of a second, the timing must be astonishingly accurate. An error of just one millionth of a second in a satellite’s clock would misplace a receiver by roughly three hundred meters. By combining the distances to at least four satellites, a receiver can calculate its own location in three dimensions and also correct the error of its own far less precise clock.",
+    "Here relativity enters the picture, through two separate effects that push in opposite directions. Einstein’s special theory of relativity, published in 1905, holds that a moving clock ticks more slowly than a stationary one. Satellites travel at nearly four kilometers per second, and at that speed their clocks fall behind clocks on the ground by about seven millionths of a second each day.",
+    "The general theory of relativity, completed in 1915, adds an effect of gravity, predicting that clocks deeper within a gravitational field run more slowly than clocks farther out. Clocks on the earth’s surface sit deeper in the planet’s gravity than clocks in orbit do, so the satellite clocks gain about forty-five millionths of a second per day. Subtracting the first effect from the second leaves a net gain of roughly thirty-eight millionths of a second each day.",
+    "Thirty-eight millionths of a second sounds trivial, but in terms of distance it is anything but, since light covers a full kilometer in only about three millionths of a second. Left uncorrected, the discrepancy would introduce errors in position that grow by roughly ten kilometers every day, enough to place a car in the wrong town within a week. A navigation system that accumulated such errors would be worse than useless, because users would trust answers that were steadily becoming more wrong.",
+    "When the first satellites were being planned in the 1970s, not every engineer was convinced that relativistic effects would truly matter in practice. A test satellite launched in 1977 therefore carried equipment allowing its clock to be adjusted from the ground if relativity proved correct. Once in orbit, the clock gained time at nearly the rate the theory predicted, and the correction was switched on.",
+    "Today the satellite clocks are deliberately set before launch to tick slightly slower than identical clocks on the ground, so that once in orbit they keep pace with earthbound time. Receivers apply further small corrections, including one for the slightly elliptical shape of each orbit. The arrangement makes every navigation app a quiet daily experiment, one that has confirmed Einstein’s predictions billions of times over. Most of the people relying on it never suspect that their morning commute depends on the bending of time."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the behavior of the 1977 test satellite’s clock relate to the prediction that orbiting clocks gain time compared with clocks on the ground?",
+      "choices": [
+        "The behavior confirms the prediction.",
+        "The behavior suggests the prediction is accurate.",
+        "The behavior supports the prediction in some ways but not others.",
+        "The behavior does not support the prediction."
+      ],
+      "fixed": true,
+      "answer": 0
+    },
+    {
+      "stem": "Which of the following statements best summarizes how a receiver finds its distance from a satellite as it is presented in the second paragraph?",
+      "choices": [
+        "It compares a signal’s sending time with its arrival time.",
+        "It measures the strength of the satellite’s radio signal.",
+        "It tracks how often the satellite orbits each day.",
+        "It compares two clocks aboard the same satellite."
+      ]
+    },
+    {
+      "stem": "The main purpose of the fifth paragraph is to:",
+      "choices": [
+        "explain gravity’s effect and the net daily gain.",
+        "explain why moving clocks tick more slowly.",
+        "describe the test satellite launched in 1977.",
+        "describe how receivers correct their own clocks."
+      ]
+    },
+    {
+      "stem": "According to the passage, signals from at least four satellites allow a receiver to:",
+      "choices": [
+        "find its location and correct its own clock.",
+        "adjust the satellites’ clocks from the ground.",
+        "measure the elliptical shape of each orbit.",
+        "determine how fast the satellites are moving."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 1 that relativity is often imagined as a subject for distant galaxies mainly serves to:",
+      "choices": [
+        "contrast that impression with relativity’s everyday use.",
+        "argue that relativity has little practical value.",
+        "explain how black holes affect satellite signals.",
+        "introduce the history of the 1977 test satellite."
+      ]
+    },
+    {
+      "stem": "According to the passage, because of their speed, satellite clocks fall behind ground clocks each day by about:",
+      "choices": [
+        "seven millionths of a second.",
+        "thirty-eight millionths of a second.",
+        "forty-five millionths of a second.",
+        "one billionth of a second."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that an error of one millionth of a second would misplace a receiver by about three hundred meters provides support for the claim that:",
+      "choices": [
+        "GPS timing must be astonishingly accurate.",
+        "satellites orbit about twenty thousand kilometers up.",
+        "receivers need no clock of their own.",
+        "special relativity has no effect on satellites."
+      ]
+    },
+    {
+      "stem": "According to the passage, before launch the satellite clocks are set to:",
+      "choices": [
+        "tick slightly slower than identical ground clocks.",
+        "tick slightly faster than identical ground clocks.",
+        "match ground clocks exactly.",
+        "stop until they reach orbit."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a quiet daily experiment” (paragraph 8) is most likely meant to be read:",
+      "choices": [
+        "figuratively; everyday GPS use keeps testing Einstein’s predictions.",
+        "figuratively; it implies that GPS results are kept secret.",
+        "literally; it describes a laboratory study run each morning.",
+        "literally; it refers to a silent test inside each phone."
+      ]
+    }
+  ]
+}

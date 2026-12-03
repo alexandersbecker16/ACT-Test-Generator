@@ -1,0 +1,138 @@
+{
+  "id": "eng-i-dick-fosbury",
+  "title": "Backward Over the Bar",
+  "genre": "profile",
+  "topic": "dick fosbury",
+  "length": "long",
+  "paragraphs": [
+    "For much of the twentieth century, high jumpers approached the bar in one of two accepted ways: they scissored over it in an upright position, or ⟦U 1|the straddle was used, which rolled them⟧ across it face-down. Dick Fosbury, a lanky high school athlete in Medford, Oregon, ⟦U 2|could not master either style; his⟧ results were discouraging enough to make him doubt his future in the event.",
+    "During a meet in 1963, Fosbury reverted to the old-fashioned scissors and began, almost instinctively, to lean his shoulders backward as he rose. With each successive height he leaned a little farther, until he was crossing the bar head first with his back to it. The resulting technique, in which the jumper twists in the air and arches over the bar before landing on his shoulders, ⟦U 3|were⟧ unlike anything his coaches had ever seen.",
+    "Such a landing would have been reckless only a few years earlier. Jumpers had traditionally come down in pits filled with sand or wood ⟦U 4|shavings; surfaces that⟧ offered little protection to anyone falling backward. By the mid-1960s, ⟦U 5|for instance,⟧ many schools had begun installing deep foam landing pads, and the cushioning made Fosbury’s unorthodox approach practical. He continued to refine it at Oregon State University, where he studied civil engineering, even though his coach there at first ⟦U 6|urged him returning⟧ to the straddle.",
+    "At the 1968 Olympic Games in Mexico City, Fosbury ⟦U 7|won the gold medal and finished in first place⟧ with an Olympic-record leap of 2.24 meters, roughly seven feet four inches. ⟦BOX 9⟧ Television carried his peculiar backward leap to millions of viewers, and young athletes around the world began imitating it. Within little more than a decade, the “Fosbury Flop” had become ⟦U 8|the most popular⟧ technique in the sport, and by the time of Fosbury’s death in 2023, it was difficult to find an elite high jumper who cleared the bar any other way."
+  ],
+  "questions": [
+    {
+      "stem": "Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?",
+      "choices": [
+        "NO CHANGE",
+        "the jumpers’ roll took them",
+        "rolling was done by them",
+        "they rolled"
+      ],
+      "answer": 3,
+      "category": "KLA",
+      "explanation": "“They rolled” parallels the earlier clause “they scissored over it.”"
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "could not master either style, his",
+        "could not master either style his",
+        "could not master either style, and, his"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "A semicolon correctly joins the two independent clauses; the other choices create a comma splice, a run-on, or misplaced commas."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "have been",
+        "was",
+        "are"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "The singular subject “technique” requires the singular past-tense verb “was.”"
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "shavings, surfaces that",
+        "shavings; these were surfaces, that",
+        "shavings. Surfaces that"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "A comma correctly introduces the appositive phrase; a semicolon or period would leave it as a fragment."
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "in other words,",
+        "however,",
+        "similarly,"
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "“However” marks the contrast between the dangerous old pits and the new foam pads."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "urging him to return",
+        "urged him for returning",
+        "urged him to return"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The idiom is “urge someone to do something,” and the past-tense verb “urged” is needed to complete the clause."
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "won the gold medal",
+        "won first place and the gold medal by finishing first",
+        "finished first, winning the first-place gold medal"
+      ],
+      "answer": 1,
+      "category": "KLA",
+      "explanation": "Winning the gold medal already means finishing first, so stating both is repetitive."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "the more popular",
+        "the most popularest",
+        "the popularest"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "The superlative “most popular” is correct when comparing the flop with all other techniques."
+    },
+    {
+      "stem": "At this point, the writer is considering adding the following accurate sentence:",
+      "quote": "The 1968 Games were the first Olympics ever held in Latin America.",
+      "stem_after": "Should the writer make this addition here?",
+      "choices": [
+        "Yes, because it explains why Fosbury’s jump attracted so much attention.",
+        "Yes, because it shows that the Olympics were becoming more international.",
+        "No, because it interrupts the account of Fosbury’s victory and influence with an unrelated detail.",
+        "No, because it contradicts the essay’s claim that the jump was shown on television."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The paragraph concerns Fosbury’s win and its effect on the sport, so a fact about the host region is a digression."
+    },
+    {
+      "stem": "Suppose the writer’s primary purpose had been to describe how one athlete transformed the way an event is performed. Would this essay accomplish that purpose?",
+      "whole": true,
+      "choices": [
+        "No, because it focuses mainly on the history of the Olympic Games.",
+        "No, because it suggests that the flop was invented by Fosbury’s coach.",
+        "Yes, because it explains the physics that allow athletes to jump higher with the flop.",
+        "Yes, because it shows how Fosbury developed a new technique that nearly all high jumpers came to adopt."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The essay traces Fosbury’s invention of the flop and its spread throughout the sport."
+    }
+  ]
+}

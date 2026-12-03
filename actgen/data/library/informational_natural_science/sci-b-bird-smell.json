@@ -1,0 +1,100 @@
+{
+  "id": "sci-b-bird-smell",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It reviews the evidence that many birds rely on their sense of smell.",
+  "paragraphs": [
+    "In the 1930s, according to a story ornithologists still enjoy repeating, engineers at a California oil company noticed something peculiar about their gas pipelines. Natural gas is odorless, so the company added ethyl mercaptan, a compound that smells strongly of rotting flesh, to make leaks detectable. Workers soon observed that turkey vultures congregated wherever gas was escaping, circling above leaks that no person had yet located.",
+    "The vultures were accomplishing something that, for more than a century, many biologists had assumed birds could scarcely do at all. Birds were regarded as creatures of sight and sound, and that assumption seemed confirmed in the 1820s, when John James Audubon, the celebrated painter of American birds, reported a pair of experiments. Vultures, he wrote, ignored a decaying carcass concealed beneath brush, yet they attacked a deer skin filled with dry grass that merely looked like an animal. His experiments were later criticized, partly because the birds he tested may have been black vultures, a species that hunts largely by sight, but his conclusion hardened into textbook wisdom.",
+    "The first substantial evidence against that wisdom came from anatomy, and it was assembled by an unlikely investigator. Betsy Bang, a medical illustrator at Johns Hopkins who began dissecting birds out of personal curiosity, examined the olfactory bulb, the region of the brain that first processes signals from the nose. In a 1968 study with the neurologist Stanley Cobb, she compared the size of that bulb with the size of the rest of the brain in more than a hundred species. Songbirds had tiny bulbs, but turkey vultures, kiwis, and the seabirds known as tubenoses had bulbs so large that it was difficult to believe they served no purpose.",
+    "A second line of evidence came from behavior. In the 1960s the ornithologist Kenneth Stager, investigating the pipeline story, demonstrated that turkey vultures were attracted to ethyl mercaptan released into the air. Later experiments showed that the birds could locate carcasses hidden under a forest canopy, where eyesight is of little use. Kiwis, flightless birds of New Zealand that forage at night, proved to have nostrils at the very tip of their long bills, an arrangement that allows them to detect earthworms beneath the leaf litter.",
+    "The third line, and in some respects the most surprising, came from chemistry at sea. Tubenoses, the group that includes albatrosses, petrels, and shearwaters, forage across vast expanses of open ocean that appear featureless to a human observer. In the 1990s the biologist Gabrielle Nevitt began investigating how these birds find food there, and she concentrated on dimethyl sulfide, or DMS. This gas is released when phytoplankton, the microscopic drifting algae of the ocean, are damaged, especially when krill and other tiny animals graze on them, so a plume of DMS marks a place where the birds’ prey is concentrated.",
+    "Nevitt and her colleagues found that many tubenoses were attracted to slicks of DMS released on the ocean surface, and that the strength of the response varied among species. To a petrel, she proposed, the ocean is not a blank expanse but a shifting landscape of smells, with peaks of odor rising over the places where food accumulates. Later research raised a troubling implication, because floating plastic that becomes coated with algae also emits DMS, which may help explain why so many seabirds swallow plastic debris.",
+    "Together, these three kinds of evidence overturned an assumption that had persisted for generations, although the reversal was gradual rather than sudden. Researchers now recognize that the sense of smell varies enormously among birds, being minor in some species and essential in others. Its long neglect, many of them argue, reflected the limitations of the scientists more than the limitations of the birds, since humans, being intensely visual animals themselves, had assumed that birds must navigate the world in the same way."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does Bang’s finding that turkey vultures have large olfactory bulbs relate to the idea that these birds use their sense of smell?",
+      "choices": [
+        "The finding confirms the idea.",
+        "The finding suggests the idea is accurate.",
+        "The finding supports the idea in some ways but not others.",
+        "The finding does not support the idea."
+      ],
+      "fixed": true,
+      "answer": 1
+    },
+    {
+      "stem": "Which of the following statements best summarizes Audubon’s experiments as they are presented in the second paragraph?",
+      "choices": [
+        "Vultures ignored a hidden carcass but attacked a stuffed skin.",
+        "Vultures gathered above scented gas leaks.",
+        "Vultures found carcasses hidden beneath a forest canopy.",
+        "Black and turkey vultures responded alike to a carcass."
+      ]
+    },
+    {
+      "stem": "The main purpose of the fifth paragraph is to:",
+      "choices": [
+        "explain how dimethyl sulfide could guide seabirds to food.",
+        "describe Bang’s measurements of tubenose brains.",
+        "show that floating plastic harms seabirds.",
+        "explain how kiwis find earthworms at night."
+      ]
+    },
+    {
+      "stem": "According to the passage, kiwis are able to detect earthworms partly because they have:",
+      "choices": [
+        "nostrils at the tip of their long bills.",
+        "unusually large eyes for foraging at night.",
+        "an ability to sense dimethyl sulfide in soil.",
+        "long bills that sense vibrations in leaf litter."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 2 that Audubon’s birds may have been black vultures mainly serves to:",
+      "choices": [
+        "note a possible flaw in experiments behind the textbook view.",
+        "show that black vultures have the largest olfactory bulbs.",
+        "explain why ethyl mercaptan was added to gas.",
+        "praise Audubon’s accuracy as a bird painter."
+      ]
+    },
+    {
+      "stem": "According to the passage, dimethyl sulfide is released when:",
+      "choices": [
+        "phytoplankton are damaged, as by grazing krill.",
+        "seabirds feed on fish near the surface.",
+        "natural gas escapes from leaking pipelines.",
+        "carcasses decay beneath a forest canopy."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that floating plastic coated with algae emits DMS provides support for the claim that:",
+      "choices": [
+        "the cue guiding seabirds to food may also mislead them.",
+        "tubenoses have smaller olfactory bulbs than songbirds.",
+        "seabirds find food at sea mainly by sight.",
+        "only healthy phytoplankton release DMS."
+      ]
+    },
+    {
+      "stem": "According to the passage, in the 1930s turkey vultures were observed gathering:",
+      "choices": [
+        "above leaks in gas pipelines.",
+        "around a deer skin filled with dry grass.",
+        "over slicks of DMS on the ocean surface.",
+        "near a carcass concealed beneath brush."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a shifting landscape of smells” (paragraph 6) is most likely meant to be read:",
+      "choices": [
+        "figuratively; it describes odors that give the ocean usable structure.",
+        "figuratively; it implies the changing ocean confuses seabirds.",
+        "literally; it refers to the islands where petrels nest.",
+        "literally; it describes waves carrying floating plastic."
+      ]
+    }
+  ]
+}

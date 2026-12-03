@@ -1,0 +1,62 @@
+{
+  "id": "hum-b-oxford-dictionary",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, adapted from a book about the history of reference works, was written for this practice test.",
+  "paragraphs": [
+    "Consider the problem that faced the Philological Society of London in 1857. After hearing a pair of papers by the clergyman Richard Chenevix Trench, its members had concluded that no existing English dictionary was adequate. They resolved to produce one that would record every word used in the language since about the middle of the twelfth century, illustrating each sense with quotations that showed when and how it had actually been used. The ambition was admirable, but it contained an obvious puzzle: no single scholar, and indeed no committee of scholars, could possibly read the whole of English literature in search of evidence.",
+    "The society’s answer was to divide the labor among the public. Volunteers would each take a book or a group of books, copy out sentences in which interesting words appeared, and mail the results on slips of paper to an editor, who would sort them by word and by meaning. The first editors, however, struggled to turn this stream of paper into a dictionary. Herbert Coleridge died in 1861 before he had gotten far, and his successor, the energetic but disorganized Frederick Furnivall, allowed the project to drift for years while slips accumulated in scattered storage and, according to later accounts, some were lost or damaged.",
+    "The project revived in 1879, when the society reached an agreement with Oxford University Press and appointed James Murray, a Scottish schoolmaster with a formidable knowledge of languages, as editor. Murray issued a fresh appeal asking English-speaking readers in Britain, America, and elsewhere to read assigned books and submit quotations, and the response was enormous. To hold the incoming material he built a corrugated-iron shed, which he called the Scriptorium, first in the grounds of Mill Hill School, where he taught, and later beside his house in Oxford. He lined it with more than a thousand pigeonholes in which the slips could be filed.",
+    "Murray’s readers were a remarkably varied company. They included scholars and clergymen, retired officers and women working from their homes, and at least one contributor whose circumstances were extraordinary. William Chester Minor, an American former army surgeon, had been confined to the Broadmoor asylum after killing a man, and over many years he sent Murray thousands of carefully organized quotations from his room in the institution. Minor’s case has attracted popular attention precisely because it is so strange. In an important sense, though, he was typical, for the dictionary depended on the unpaid diligence of people whose names the ordinary reader would never learn.",
+    "Even with this army of volunteers, the work advanced far more slowly than anyone had predicted. Murray and his assistants had to sort the slips for each word into senses, draft definitions, and choose which quotations to print, and a single common verb with dozens of meanings could occupy them for weeks. Murray had originally expected to finish in about ten years; instead, the first installment, covering the words from A to Ant, did not appear until 1884. He was still at work, assisted by several other editors, when he died in 1915. The final portion was published in 1928, about seventy years after Trench’s papers, and the completed dictionary filled ten large volumes, defined more than four hundred thousand words and phrases, and supported its definitions with nearly two million quotations.",
+    "I first opened the full dictionary as a graduate student, looking up a single word for a footnote. I remember being less impressed by the definitions than by the quotations beneath them, which marched down the page in chronological order like a procession of witnesses called to testify. Each line, I later realized, represented a moment when some stranger had paused over a book, noticed a word, and taken the trouble to copy it out by hand. I have never since been able to regard the dictionary as the work of a single mind, and I find that knowledge oddly consoling.",
+    "The solution to the society’s puzzle, then, was not a solitary genius but an organization, one that combined Murray’s exacting editorial judgment with the scattered attention of thousands of readers. Long before the internet made crowdsourcing a fashionable term, the Oxford English Dictionary demonstrated that a sufficiently disciplined system could transform countless small acts of reading into a single monumental record of a language."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "show how an editor’s direction and volunteers’ work completed the dictionary.",
+      "argue that Minor was the dictionary’s most important contributor.",
+      "criticize Furnivall for losing the volunteers’ quotations.",
+      "describe Murray’s daily routine in the Scriptorium."]},
+    {"stem": "The main point of the second paragraph is that:", "choices": [
+      "the volunteer plan was sound, but early editors mismanaged the material.",
+      "Coleridge completed much of the dictionary before dying in 1861.",
+      "volunteers held back quotations until Oxford University Press joined.",
+      "Furnivall built the Scriptorium to store scattered slips."]},
+    {"stem": "It can reasonably be inferred from the passage that Murray’s 1879 appeal to readers:", "choices": [
+      "produced far more quotations than one person could gather.",
+      "targeted only scholars at British universities.",
+      "drew little response until Minor began contributing.",
+      "asked readers to write definitions as well as quotations."]},
+    {"stem": "The information in paragraph 5 primarily functions to:", "choices": [
+      "show how long the project took and its final scale.",
+      "explain why Murray resigned before the dictionary was finished.",
+      "describe how volunteers copied quotations onto slips.",
+      "compare the finished dictionary with earlier ones."]},
+    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
+      "conveys the author’s feelings on encountering the dictionary.",
+      "gives figures on the dictionary’s words and quotations.",
+      "introduces a volunteer with an unusually dramatic life.",
+      "explains the Philological Society’s puzzle of 1857."]},
+    {"stem": "According to the passage, the first installment of the dictionary, covering the words from A to Ant, was published in:", "fixed": true, "answer": 2, "choices": [
+      "1857.",
+      "1879.",
+      "1884.",
+      "1928."]},
+    {"stem": "In the passage, the author compares the quotations printed beneath the dictionary’s definitions to:", "choices": [
+      "a procession of witnesses called to testify.",
+      "slips filed in more than a thousand pigeonholes.",
+      "a corrugated-iron shed in a schoolyard.",
+      "a footnote in a graduate student’s paper."]},
+    {"stem": "The author most likely mentions that crowdsourcing later became a fashionable term in order to:", "choices": [
+      "show that the dictionary used collective work long before it was fashionable.",
+      "argue that the internet made printed dictionaries unnecessary.",
+      "explain how modern dictionaries choose quotations.",
+      "suggest that Murray’s readers were eventually paid."]},
+    {"stem": "As it is used in paragraph 2, the word *drift* most nearly means:", "choices": [
+      "proceed without clear direction.",
+      "float on the surface of water.",
+      "pile up in heaps.",
+      "wander from place to place."]}
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "pair-a-bicycle-boom",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "intro": "These passages were written for this practice test. Passage A describes the bicycle boom of the 1890s and the return of cycling to cities. Passage B is a personal essay by a city commuter describing a morning ride to work.",
+  "paragraphs": [
+    "The bicycle existed in various forms for decades before most people actually wanted one. Early models such as the high-wheeler, with its enormous front wheel and tiny rear one, were fast but notoriously dangerous, and they appealed mainly to athletic young men willing to risk a headfirst fall onto the road. The decisive change came in 1885, when the English inventor John Kemp Starley introduced the Rover, a so-called safety bicycle with two wheels of similar size and a chain that drove the rear wheel, and within a few years John Boyd Dunlop’s pneumatic tire had made riding far smoother. Because the rider sat lower and farther back, a sudden stop no longer meant pitching headfirst over the handlebars.",
+    "The result was one of the great consumer crazes of the nineteenth century. By the middle of the 1890s American factories were turning out more than a million bicycles a year, cycling clubs organized weekend excursions and races, and newspapers printed regular columns devoted to the sport. Prices fell as production expanded, putting a bicycle within reach of many clerks and skilled workers who could never have afforded to keep a horse. Even Wilbur and Orville Wright supported their early experiments in flight by selling, building, and repairing bicycles in their small shop in Dayton, Ohio.",
+    "The bicycle’s social effects extended well beyond recreation, reaching into politics, fashion, and the daily routines of ordinary people. For women in particular, it offered an unprecedented degree of independent mobility and encouraged a shift toward looser, more practical clothing, and in 1896 Susan B. Anthony remarked that bicycling had done more to emancipate women than anything else in the world. Critics, predictably, warned that cycling was unladylike or even harmful to women’s health. Cyclists also became an organized political force, as the League of American Wheelmen led a campaign for good roads at a time when many routes were rutted dirt, laying groundwork that motorists would later exploit.",
+    "The boom faded almost as quickly as it had arrived, for by the early twentieth century the market was saturated, and the automobile soon claimed both the public imagination and the streets. In recent decades, however, many cities have again begun to make room for bicycles, building lanes physically separated from car traffic and launching bike-share systems such as the one in Paris, introduced in 2007, and New York’s Citi Bike, which followed in 2013. Cities such as Copenhagen and Amsterdam, where cycling never fully disappeared, have often served as models for these efforts. Supporters argue that such programs ease congestion and reduce emissions, echoing in modern terms the old conviction that the bicycle could make life in a crowded city freer.",
+    "My commute begins well. I leave the house at twenty to seven with coffee in a bottle cage, and the air on my block smells of bread from the bakery on the corner. For the first two miles I ride in a lane separated from traffic by a low concrete curb and a row of parked cars, and at seven in the morning it is crowded with nurses in scrubs, a father towing a toddler in a yellow trailer, and delivery workers on electric bikes who pass me without effort or apology. On that stretch I sometimes feel a giddy, slightly unreasonable independence, the sense that the city belongs to me, which I imagine riders in the 1890s must have known as well.",
+    "Then, at Ninth Street, the curb simply ends, and the lane becomes a strip of white paint between moving buses and parked cars whose doors may swing open at any moment. Buses lean toward the curb at every stop, and I lean away from them. Every cyclist I know has a story about a car door; mine involves a fractured wrist, a ruined jacket, and a driver who kept repeating, as I sat on the pavement, that he had checked his mirror. On this stretch the crowd of riders thins noticeably, and I understand why, since a painted line offers about as much protection as a sign that says please.",
+    "I do not mean to sound ungrateful, because the protected lanes have changed my city in ways I can see every single morning. But a network is only as useful as its weakest block, and the people who would gladly ride if the whole route felt safe, including my sister and most of my coworkers, will not trust their bodies to a line of paint. Last spring the city held a public meeting about extending the curb. Forty people came, and the plan was postponed for further study. Until the curb continues past Ninth Street, I suspect, the boom that the newspapers keep announcing will remain a boom for the brave."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, the safety bicycle differed from the high-wheeler in that it:",
+      "choices": [
+        "had equal wheels and a chain driving the rear one.",
+        "was the first bicycle to use pneumatic tires.",
+        "was designed mainly for athletic young men.",
+        "was first manufactured in Dayton, Ohio."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *claimed* most nearly means:",
+      "choices": [
+        "took possession of.",
+        "stated without proof.",
+        "demanded payment for.",
+        "caused the death of."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures the bicycle’s effect on women in the 1890s?",
+      "choices": [
+        "It gave them freedom of movement and more practical clothing.",
+        "It led directly to women winning the vote.",
+        "It discouraged them from joining cycling clubs.",
+        "It mattered more to automakers than to them."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as a danger of painted bike lanes?",
+      "choices": [
+        "Doors of parked cars can swing open into riders.",
+        "Delivery workers on electric bikes pass riders without warning.",
+        "Low concrete curbs can trip cyclists.",
+        "Toddlers in trailers slow down other riders."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the first paragraph of Passage B is that:",
+      "choices": [
+        "the protected part of the route is busy with varied riders.",
+        "the narrator dislikes riding so early.",
+        "cars often drive into the separated lane.",
+        "the narrator’s commute is too long to bike."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the narrator believes more people would commute by bicycle if:",
+      "choices": [
+        "protected lanes continued along entire routes.",
+        "electric bikes were banned from bike lanes.",
+        "bike-share programs were less expensive.",
+        "newspapers wrote more often about cycling."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "the present-day experience of city cycling.",
+        "the inventions that made bicycles practical.",
+        "the political campaigns organized by early cyclists.",
+        "the economic causes of the 1890s bicycle boom."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A description of a car-door injury",
+        "A reference to lanes separated from traffic",
+        "A reference to cycling in the 1890s",
+        "A mention of the independence cycling provides"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that bicycles:",
+      "choices": [
+        "can give city riders a valuable sense of freedom.",
+        "are no longer practical in modern cities.",
+        "became popular mainly because they were inexpensive.",
+        "are safest in lanes marked only with paint."
+      ]
+    }
+  ]
+}

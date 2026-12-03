@@ -1,0 +1,39 @@
+{
+  "id": "eng-d-grandfather-bees",
+  "title": "The Patience of Bees",
+  "genre": "narrative",
+  "length": "short",
+  "paragraphs": [
+    "The summer I was eleven, my parents sent me to stay with my grandfather, a widower who kept bees on forty acres of ⟦U 1|rolling pasture⟧ in central Kentucky. I arrived sulking, certain that the next ten weeks would be the dullest of my life. My grandfather ⟦U 2|rarely spoke, more than⟧ a dozen words at breakfast, and he seemed to expect me to entertain myself in a farmhouse with no television and a single shelf of almanacs.",
+    "In the third week, he handed me a veil and a pair of stiff canvas gloves and led me out to the hives, ⟦U 3|which he had built himself from salvaged barn boards⟧. I was terrified, and I flinched every time a bee landed on my sleeve. But he moved among the bees so slowly and calmly that they ⟦U 4|seems⟧ hardly to notice him, and before long I was lifting frames heavy with honey while he murmured to the hive as though it were an old friend. By August, I understood that his silence at breakfast had never been coldness. It was the same patience he gave the bees, and he had been offering it to me all along."
+  ],
+  "questions": [
+    {"stem": "Which choice most effectively maintains the essay’s tone?",
+     "choices": ["NO CHANGE", "like, super hilly grass", "whatever fields", "grassy stuff"],
+     "answer": 0, "category": "KLA",
+     "explanation": "“Rolling pasture” fits the essay’s reflective, descriptive tone; the other choices are too casual."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "rarely, spoke more than", "rarely spoke more than", "rarely spoke more, than"],
+     "answer": 2, "category": "CSE",
+     "explanation": "No comma should separate the verb “spoke” from its object “more than a dozen words.”"},
+    {"stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+     "choices": ["an explanation of why the narrator was afraid of bees.",
+                 "information about how honey is harvested from a hive.",
+                 "a contrast between the grandfather and the narrator’s parents.",
+                 "a detail that reveals the grandfather’s resourcefulness and care for his bees."],
+     "answer": 3, "category": "POW",
+     "explanation": "Building the hives by hand from salvaged boards shows the grandfather’s resourcefulness and devotion."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "seemed", "seeming", "had seemed to be"],
+     "answer": 1, "category": "CSE",
+     "explanation": "The plural subject “they” and the past-tense narrative require “seemed.”"},
+    {"stem": "Suppose the writer’s primary purpose had been to describe how the narrator’s view of a family member changed over the course of a summer. Would this essay accomplish that purpose?",
+     "whole": true,
+     "choices": ["Yes, because it explains in detail how honey is harvested from frames.",
+                 "Yes, because it shows the narrator moving from sulking boredom to an understanding of the grandfather’s quiet patience.",
+                 "No, because it focuses mainly on the history of beekeeping in Kentucky.",
+                 "No, because the narrator’s feelings about the grandfather remain the same throughout the summer."],
+     "answer": 1, "category": "POW",
+     "explanation": "The essay traces the narrator’s shift from seeing the grandfather as cold to recognizing his patience."}
+  ]
+}

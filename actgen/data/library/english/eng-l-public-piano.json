@@ -1,0 +1,75 @@
+{
+  "id": "eng-l-public-piano",
+  "title": "An Instrument for the Plaza",
+  "genre": "argument",
+  "topic": "piano",
+  "length": "short",
+  "paragraphs": [
+    "In 2008 the British artist Luke Jerram placed street pianos around Birmingham, England, each bearing the invitation “Play Me, I’m Yours.” ⟦U 1|His project has since traveled⟧ to cities around the world, and its premise could hardly be simpler: put an instrument where people pass by, then wait to see who sits down. Our downtown plaza deserves one.",
+    "A public piano costs remarkably little. Donated instruments are not difficult to find, and a coat of weatherproof paint and a sturdy cover ⟦U 2|is⟧ nearly all the preparation required. Volunteers from nearby businesses can close the lid each evening and, when winter arrives, move the instrument into the lobby of the municipal library until the weather improves. ⟦U 3|For example⟧, what the instrument offers in return is considerable.",
+    "A teenager who has practiced alone for years suddenly finds an audience. A commuter pauses to listen to a stranger’s halting version of a song ⟦U 4|that is totally a banger⟧, and a child who has never touched a keyboard discovers that pressing two keys at once can produce a chord. In a downtown where most people hurry past one another without a word, a piano gives strangers an unexpected reason to stand together for a few minutes. That alone would justify the modest expense."
+  ],
+  "questions": [
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "His project, has since traveled",
+        "His project has, since traveled",
+        "His project, has, since traveled"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "No comma should separate the subject “His project” from its verb."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "was",
+        "has been",
+        "are"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The compound subject joined by “and” is plural and requires the plural verb “are.”"
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "Similarly",
+        "Yet",
+        "Therefore"
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The sentence contrasts the piano’s small cost with its large benefits, so “Yet” is most logical."
+    },
+    {
+      "stem": "Which choice most effectively maintains the essay’s tone?",
+      "choices": [
+        "NO CHANGE",
+        "she half remembers from childhood",
+        "that slaps, honestly",
+        "that’s, like, super familiar"
+      ],
+      "answer": 1,
+      "category": "KLA",
+      "explanation": "This choice fits the essay’s thoughtful, descriptive tone; the others are slang."
+    },
+    {
+      "stem": "Suppose the writer’s primary purpose had been to persuade readers that their community would benefit from a public piano. Would this essay accomplish that purpose?",
+      "whole": true,
+      "choices": [
+        "Yes, because it explains in detail how Luke Jerram chose the cities for his project.",
+        "Yes, because it points to the instrument’s low cost and its power to bring strangers together.",
+        "No, because it focuses mainly on the history of the piano as an instrument.",
+        "No, because it admits that the piano must be moved indoors in winter."
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "The essay argues for a plaza piano by stressing its low cost and its social benefits."
+    }
+  ]
+}

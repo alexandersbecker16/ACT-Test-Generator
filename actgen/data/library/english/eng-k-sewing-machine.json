@@ -1,0 +1,36 @@
+{
+  "id": "eng-k-sewing-machine",
+  "title": "The Needle with an Eye at the Point",
+  "genre": "history",
+  "topic": "sewing machine",
+  "length": "short",
+  "paragraphs": [
+    "Long before the sewing machine became a fixture of the American home, a French tailor named Barthélemy Thimonnier patented a device that sewed a simple chain stitch. By 1831 he was running a Paris workshop that produced uniforms for the army, but that year a mob of tailors, fearing for ⟦U 1|there⟧ livelihoods, wrecked his machines. Thimonnier never fully recovered from the loss, and he died in poverty decades later.",
+    "The design that eventually prevailed owed much to Elias Howe, a Massachusetts mechanic who patented a lockstitch machine in 1846. Howe’s crucial insight was to place the eye of the needle near its point, so that thread could be pushed through the cloth and locked by a second thread carried by a shuttle on the other side. ⟦BOX 2⟧",
+    "Howe, however, struggled to sell his invention. Meanwhile, Isaac Singer and other manufacturers built improved machines that borrowed his ideas, and Howe ⟦U 3|got really ticked off and sued⟧ them for infringing his patent. The bitter dispute was settled in 1856, when the leading companies ⟦U 4|agrees⟧ to pool their patents, and Howe collected a royalty on nearly every machine sold in the United States. ⟦U 5|Howe also served in the Union army during the Civil War.⟧"
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "their", "they’re", "its"],
+     "answer": 1, "category": "CSE",
+     "explanation": "The plural possessive pronoun “their” refers to “tailors.”"},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "On an ordinary hand-sewing needle, by contrast, the eye sits at the blunt end.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["Yes, because it clarifies why Howe’s placement of the eye was unusual.", "Yes, because it explains why Thimonnier’s machines were destroyed.", "No, because it repeats information stated earlier in the paragraph.", "No, because it shifts the focus away from sewing machines entirely."],
+     "answer": 0, "category": "POW",
+     "explanation": "The contrast with an ordinary needle shows readers what made Howe’s design innovative."},
+    {"stem": "Which choice most effectively maintains the essay’s tone?",
+     "choices": ["NO CHANGE", "responded by suing", "freaked out and sued", "sued the pants off"],
+     "answer": 1, "category": "KLA",
+     "explanation": "“Responded by suing” matches the essay’s formal tone; the other choices are slangy."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "agreeing", "agreed", "have agreed"],
+     "answer": 2, "category": "CSE",
+     "explanation": "The plural subject “companies” and the past-tense context require “agreed.”"},
+    {"stem": "Given that all the choices are accurate, which one best concludes the essay by connecting the settlement to the machine’s spread into ordinary homes?",
+     "choices": ["NO CHANGE", "Singer’s machines were sold in many countries.", "Thimonnier never profited much from his invention.", "Freed from constant lawsuits, Singer’s company began selling machines on installment plans, putting them within reach of ordinary households."],
+     "answer": 3, "category": "POW",
+     "explanation": "Only this choice links the end of the patent dispute to the sewing machine’s arrival in everyday homes."}
+  ]
+}

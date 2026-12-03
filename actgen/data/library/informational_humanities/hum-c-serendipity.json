@@ -1,0 +1,72 @@
+{
+  "id": "hum-c-serendipity",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "topic": "serendipity",
+  "intro": "This passage, adapted from an essay on the histories of English words, was written for this practice test.",
+  "paragraphs": [
+    "Few English words can be traced to a single afternoon, but serendipity can be dated with unusual precision. On January 28, 1754, the writer Horace Walpole sent a long, gossipy letter to his friend Horace Mann, a British diplomat living in Florence, and in the middle of it he paused to explain a word he had just invented. The word was meant to describe a particular kind of discovery, and its history since then has been a slow drift away from the meaning Walpole intended. That drift is worth following, because it reveals how easily a precise idea can be softened into a pleasant but vague compliment once it passes into general use.",
+    "Walpole told Mann that he had taken the word from what he called a silly fairy tale, The Three Princes of Serendip. Serendip was an old name for the island now known as Sri Lanka, and the tale, which had reached European readers through an Italian version printed in Venice in the sixteenth century, followed three princes who traveled widely and kept noticing things. As their highnesses traveled, Walpole wrote, they were always making discoveries, by accidents and sagacity, of things they were not in quest of. Walpole, who would later write The Castle of Otranto and fill his house at Strawberry Hill with curiosities, clearly enjoyed the image of learned wanderers collecting surprises.",
+    "The phrase “accidents and sagacity” is the heart of the matter, because Walpole insisted on both. He illustrated the idea with an episode in which one prince concludes that a mule blind in its right eye has recently passed along a road, since the grass has been eaten only on the left side. The discovery is unexpected, but it is not merely lucky. Anyone could have walked down that road, and only an alert and reasoning observer would have noticed what the grass revealed. The prince’s achievement lies less in being in the right place than in reading the evidence correctly once he got there.",
+    "For more than a century the word gained little currency, appearing only occasionally in the private writings of collectors and men of letters, who used it to describe stumbling upon a rare book or a forgotten manuscript. Its fortunes changed in the twentieth century, particularly among scientists, who found in it a convenient name for the unplanned discoveries that punctuate the history of research. The physiologist Walter Cannon discussed serendipity in a book on scientific investigation published in 1945, and the sociologist Robert K. Merton later studied the word’s career so thoroughly that his work on it became a book of its own. By the middle of the century the word was appearing in laboratory memoirs, newspaper columns, and lectures, and it had become something of a fashionable term for the creative side of research.",
+    "I have to admit that for years I used the word carelessly, as a fancy synonym for good luck, and I suspect most people who say it do the same. It was only when I read Walpole’s letter that I noticed how much of his definition I had been throwing away, and I felt a little as if I had been carrying around a borrowed tool without ever learning which end to hold. Since then I have tried to save the word for moments when chance meets attention, although I confess that the old habit is hard to break.",
+    "Scientists who embraced the word generally understood its double meaning better than the public did. Louis Pasteur had already observed, in an 1854 lecture, that in the field of observation chance favors only the prepared mind, and accounts of discoveries such as Alexander Fleming’s noticing of mold that had killed bacteria in a culture dish make the same point. The mold arrived by chance, but its significance had to be recognized by someone trained to see it.",
+    "In ordinary speech, however, the word has been worn down like a stone smoothed by a river, losing the sharp edge that Walpole gave it. Advertisers and novelists use it to describe pleasant coincidences, chance meetings, and lucky finds that require no wisdom at all, and dictionaries have followed that usage, as dictionaries must. Perhaps the change is fitting, since the word itself was found by accident in a fairy tale, but it would be a pity to forget that Walpole’s princes earned their discoveries by paying closer attention than anyone else on the road."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "trace a word’s origin and how its meaning shifted.",
+      "argue that scientists rely mainly on luck.",
+      "summarize the plot of a Persian fairy tale.",
+      "describe Horace Walpole’s career as a diplomat."
+    ]},
+    {"stem": "The main point of the third paragraph is that:", "choices": [
+      "Walpole’s idea required both chance and keen observation.",
+      "the princes owed their discoveries entirely to good luck.",
+      "Walpole found the tale about the mule unconvincing.",
+      "the princes traveled to Serendip searching for a mule."
+    ]},
+    {"stem": "It can reasonably be inferred from the passage that the author would consider a purely lucky find:", "choices": [
+      "short of serendipity in Walpole’s original sense.",
+      "the best possible example of serendipity.",
+      "more admirable than a reasoned discovery.",
+      "impossible to describe in ordinary English."
+    ]},
+    {"stem": "The information in paragraph 4 primarily functions to:", "choices": [
+      "show how the word moved from obscurity into wide use.",
+      "explain where the island of Serendip is located.",
+      "describe how Pasteur defined the prepared mind.",
+      "show that dictionaries reject the word’s new meaning."
+    ]},
+    {"stem": "The fifth paragraph differs from the rest of the passage in that it:", "choices": [
+      "reflects on the author’s own use of the word.",
+      "provides the date of Walpole’s letter.",
+      "describes a scientific discovery in detail.",
+      "summarizes the fairy tale Walpole read."
+    ]},
+    {"stem": "According to the passage, Horace Mann was:", "choices": [
+      "a British diplomat living in Florence.",
+      "a physiologist who wrote about investigation.",
+      "the Italian printer of the fairy tale.",
+      "a collector of rare manuscripts."
+    ]},
+    {"stem": "In the passage, the author compares the word serendipity in ordinary speech to:", "choices": [
+      "a stone smoothed by a river.",
+      "a borrowed tool held by the wrong end.",
+      "a mold growing in a culture dish.",
+      "a road walked by a blind mule."
+    ]},
+    {"stem": "The author most likely mentions Fleming’s noticing of the mold in order to:", "choices": [
+      "illustrate chance discovery that still required trained judgment.",
+      "show that Fleming coined the word serendipity.",
+      "argue that most discoveries require no preparation.",
+      "explain why Pasteur’s lecture was ignored."
+    ]},
+    {"stem": "As it is used in paragraph 4, the word *currency* most nearly means:", "choices": [
+      "general acceptance.",
+      "paper money.",
+      "a flow of water.",
+      "recent date."
+    ]}
+  ]
+}

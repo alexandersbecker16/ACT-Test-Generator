@@ -1,0 +1,40 @@
+{
+  "id": "eng-d-seattle-gray",
+  "title": "A Gray Sky Is Not Empty",
+  "genre": "narrative",
+  "length": "short",
+  "paragraphs": [
+    "When my family moved from a small town in southern Arizona to Seattle the summer before eighth grade, I expected rain. ⟦PT A⟧ What I did not expect was the gray: a soft, ⟦U 1|unbroken ceiling of cloud that, settled⟧ over the city in October and seemed unlikely ever to lift. ⟦PT B⟧ For weeks I walked to school with my hood pulled low, ⟦U 2|silently missing, without saying anything,⟧ the hard blue desert sky I had always taken for granted.",
+    "Our neighbor, a retired ferry mechanic named Mr. Lindqvist, noticed my gloom long before my parents did, perhaps because he spent most afternoons on his porch watching the street. One Saturday he invited me to help him in his backyard garden. ⟦BOX 3⟧ ⟦PT C⟧ Even in November, the garden was crowded with ferns, mushrooms, and moss. He showed me how the moss, ⟦U 4|which thrive⟧ in damp shade, had turned the old stepping stones a green so vivid that it almost seemed to glow. ⟦PT D⟧",
+    "I still miss the desert, with its cracked arroyos and its enormous sunsets, and I probably always will. But I have learned that a gray sky is not an empty one, and on the dimmest afternoons I go looking for green."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "unbroken ceiling of cloud that settled", "unbroken ceiling, of cloud that settled", "unbroken ceiling of cloud, that settled"],
+     "answer": 1, "category": "CSE",
+     "explanation": "The essential clause “that settled over the city” should not be interrupted or set off by a comma."},
+    {"stem": "Which choice is least redundant in context?",
+     "choices": ["NO CHANGE", "silently missing, quietly and wordlessly,", "missing in silence, without a word,", "silently missing"],
+     "answer": 3, "category": "KLA",
+     "explanation": "“Silently” already means “without saying anything,” so the extra phrases repeat the idea."},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "He handed me a trowel and a pair of muddy gloves that were three sizes too large.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["Yes, because it adds a concrete detail showing the narrator joining Mr. Lindqvist’s work in the garden.",
+                 "Yes, because it explains why Mr. Lindqvist had retired from his job.",
+                 "No, because it distracts from the paragraph’s focus on the narrator’s homesickness.",
+                 "No, because it contradicts the claim that Mr. Lindqvist noticed the narrator’s gloom."],
+     "answer": 0, "category": "POW",
+     "explanation": "The sentence follows naturally from the invitation and puts the narrator in the garden."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "which have thrived", "which thrives", "that thrive"],
+     "answer": 2, "category": "CSE",
+     "explanation": "The relative pronoun refers to the singular noun “moss,” which takes the singular verb “thrives.”"},
+    {"stem": "The writer wants to add the following sentence to the essay:",
+     "quote": "I had never imagined that so much color could grow without sunlight.",
+     "stem_after": "The sentence would most logically be placed at:",
+     "choices": ["Point A in Paragraph 1.", "Point B in Paragraph 1.", "Point C in Paragraph 2.", "Point D in Paragraph 2."],
+     "answer": 3, "category": "POW",
+     "explanation": "The sentence reacts to the glowing green moss, so it belongs right after that description."}
+  ]
+}

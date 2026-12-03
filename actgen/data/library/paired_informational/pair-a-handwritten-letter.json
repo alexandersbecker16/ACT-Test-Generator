@@ -1,0 +1,99 @@
+{
+  "id": "pair-a-handwritten-letter",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "intro": "These passages were written for this practice test. Passage A examines the history and decline of the handwritten letter. Passage B is a personal essay in which the author recalls her grandmother’s letter writing.",
+  "paragraphs": [
+    "In 1840 Britain introduced the Penny Post, a reform championed by the schoolteacher and administrator Rowland Hill that allowed a letter to travel anywhere in the country for a single prepaid penny. Before the reform, postage had generally been charged by distance and collected from the recipient, which made correspondence an expense that many ordinary families could not afford to receive, let alone send. The new system, marked by the world’s first adhesive postage stamp, multiplied the volume of mail within a few decades, and in large cities letters arrived several times a day. Other nations soon copied the reform, and the United States issued its first national postage stamps in 1847.",
+    "The letter that this system carried became far more than a practical message, since for generations it served as the principal medium of private life. It was the place where people courted and quarreled, consoled the grieving, reported the weather and the harvest, and recorded the small events of days that would otherwise have left no trace. Writers borrowed the form for fiction as well, and novels told entirely through letters, such as Samuel Richardson’s Pamela, had been popular since the eighteenth century. Historians have long depended on such correspondence, and the more than 1,100 letters exchanged by John and Abigail Adams remain an indispensable source on politics and domestic life in the era of the American Revolution.",
+    "That role has eroded with remarkable speed in a single generation. The volume of first-class mail handled by the United States Postal Service peaked in 2001 at roughly 103 billion pieces and has since fallen by more than half, and much of what remains consists of bills, statements, and other business mail rather than personal letters. For many young people, a handwritten letter has become a rarity reserved for thank-you notes and holiday cards. Electronic mail, text messages, and social media have absorbed nearly every function the letter once performed, offering instant delivery at no apparent cost to the sender.",
+    "The decline has prompted concern in several quarters, not all of them nostalgic. Archivists warn that digital messages are easily deleted and often stored in formats that may not remain readable, which could leave future historians with gaps where personal correspondence once stood. Educators, meanwhile, have debated whether handwriting still deserves classroom time; the Common Core standards adopted by most states after 2010 did not require cursive, though a number of states have since passed laws restoring it. Defenders of the letter argue that its slowness is precisely its value, since a message that costs time and effort signals a degree of care that a hastily typed text rarely conveys.",
+    "On Sunday evenings when I was nine, my grandmother cleared the supper dishes from her kitchen table, spread a clean dish towel over the oilcloth, and set out her things: a fountain pen, a pad of pale blue airmail paper, and an address book whose cover had been mended with masking tape so many times that it was mostly tape. The kitchen smelled of dish soap and of the oranges she kept in a bowl by the window. She wrote to her sister in Manila every week for forty years, and I was permitted to watch on the single condition that I did not jiggle the table.",
+    "What I remember best is how slowly she worked. She would write a sentence, read it back with her lips moving silently, and sometimes sit with the pen lifted for a full minute before deciding what came next, as if each word had to be weighed before she would pay to send it across an ocean. She never crossed anything out, and if she made a mistake she tore off the page and began again. Once I asked her why she did not simply telephone, and she told me that a call disappears the moment you hang up, whereas a letter can be read again on a bad day, a distinction that meant nothing to me at the time.",
+    "It means a great deal to me now. After my grandmother died, my aunt found a shoebox of her sister’s replies, hundreds of thin pages tied in bundles with kitchen string, and we spent an entire evening reading them aloud and laughing at gossip about neighbors who had been dead for decades. Some of the letters were funny, some were sad, and a few, to my astonishment, were about a small girl who watched her sister write on Sunday nights. I text my own sister several times a day, and I would not trade the ease of it. Yet I cannot imagine anyone opening a box of those messages fifty years from now and hearing my voice the way we heard my great-aunt’s that night."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, before the Penny Post was introduced, postage in Britain was generally:",
+      "choices": [
+        "charged by distance and paid by the recipient.",
+        "a single penny prepaid by the sender.",
+        "free for letters sent within the same city.",
+        "paid with adhesive stamps bought at local shops."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 3, the word *absorbed* most nearly means:",
+      "choices": [
+        "taken over.",
+        "soaked up.",
+        "fascinated.",
+        "endured."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures the concern that archivists have about digital messages?",
+      "choices": [
+        "They may be lost or unreadable, leaving gaps in the record.",
+        "They are too informal to interest historians.",
+        "They cost more to store than paper letters.",
+        "They have increased first-class mail volume."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as evidence of the care her grandmother took in writing?",
+      "choices": [
+        "She sometimes paused, pen lifted, for a full minute.",
+        "She wrote on pale blue airmail paper.",
+        "She used an address book mended with tape.",
+        "She spread a dish towel over the table."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the last paragraph is that:",
+      "choices": [
+        "the narrator now understands her grandmother’s view of letters versus calls.",
+        "the narrator regrets texting her sister so often.",
+        "the aunt disapproved of reading private letters aloud.",
+        "the great-aunt’s letters were mainly about Manila politics."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the grandmother wrote slowly in part because she:",
+      "choices": [
+        "considered each letter worth careful thought.",
+        "had trouble seeing the pale blue paper.",
+        "was distracted by her granddaughter jiggling the table.",
+        "disliked writing to her sister."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "one family’s experience of writing and keeping letters.",
+        "postal reform’s effect on mail costs.",
+        "the debate over teaching cursive in schools.",
+        "the statistical decline in first-class mail."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A comparison between letters and telephone calls",
+        "A mention of texts replacing letters",
+        "A reference to letters as records to reread later",
+        "A reference to the effort a letter requires"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that handwritten letters:",
+      "choices": [
+        "can preserve personal voices that later readers value.",
+        "should be taught in every school curriculum.",
+        "were too costly for most families to send.",
+        "are less meaningful than spoken conversations."
+      ]
+    }
+  ]
+}

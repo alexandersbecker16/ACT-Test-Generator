@@ -1,0 +1,102 @@
+{
+  "id": "sci-a-pulsars",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, “A Quarter Inch of Scruff,” was written for this practice test.",
+  "paragraphs": [
+    "The signal that would change astronomy first appeared as a smudge about a quarter of an inch long, buried in the long rolls of chart paper produced by a radio telescope near Cambridge, England. Jocelyn Bell, a twenty-four-year-old graduate student from Northern Ireland, was responsible for reading those charts by hand. In the late summer of 1967 she noticed a squiggle that resembled nothing in the catalog of familiar signals she had been trained to recognize. She later called it a bit of “scruff,” and the word fits, because the mark was faint and messy and could easily have been dismissed as interference from a passing car or a faulty instrument.",
+    "The telescope itself was hardly a dish at all but a forest of wooden posts strung with wire, more than a thousand of them spread across a field of about four and a half acres. Bell and a handful of collaborators had spent approximately two years constructing it. Her supervisor, Antony Hewish, had designed it to study quasars, the brilliant and extremely distant cores of certain galaxies, by watching them twinkle. Just as starlight shimmers when it passes through Earth’s turbulent air, compact radio sources flicker as their signals cross the solar wind, the stream of charged particles flowing outward from the Sun, and that flickering could reveal how small the sources were.",
+    "The scruff did not behave like terrestrial interference. When Bell checked her records, she found that it kept returning from the same small patch of sky, arriving about four minutes earlier each night than the night before. That steady progression is the characteristic signature of an object fixed among the stars. Because Earth travels around the Sun as it spins, the stars rise slightly earlier every day, whereas radio noise from cars, aircraft, and machinery follows the twenty-four-hour rhythm of human routines.",
+    "Capturing the signal’s structure required a faster recorder, and after weeks in which the source maddeningly failed to appear, Bell caught it in late November. The new chart showed a string of sharp pulses spaced almost exactly one and a third seconds apart, ticking with a regularity that seemed more suited to a machine than to anything in nature. Hewish initially assumed the source had to be artificial. When that explanation collapsed, the team half-jokingly labeled it LGM-1, for “little green men,” and quietly discussed how a message from another civilization ought to be announced.",
+    "The resolution arrived, fittingly, from additional scruff. Shortly before Christmas, working late to analyze a recording, Bell spotted a similar pulsing signal from a completely different part of the sky, and within weeks she had found two more. It seemed absurd that several independent civilizations, scattered across the galaxy, would all choose the same unusual method to signal the same small planet. A natural phenomenon, however strange, had become the far more reasonable explanation.",
+    "The team’s paper appeared in the journal Nature in February 1968, and within months astronomers, among them Thomas Gold, had identified the likely source. It was a neutron star, the collapsed core left behind when a massive star explodes, packing more mass than the Sun into a sphere roughly the width of a city. Such an object spins rapidly, sweeping beams of radio waves around the sky like the lamp of a lighthouse, so a telescope records a pulse each time a beam crosses Earth. Later that year astronomers found a pulsar inside the Crab Nebula, the wreckage of a stellar explosion that Chinese observers recorded in 1054, exactly where theory said a neutron star should be.",
+    "In 1974 the Nobel Prize in Physics went to Hewish and his colleague Martin Ryle, and many astronomers protested that Bell had been left out. Bell, who later published as Jocelyn Bell Burnell, has spoken about the decision with notable generosity, though she has been frank about the obstacles women faced in science. In 2018 she received a three-million-dollar Breakthrough Prize and gave the entire sum to help fund graduate students from groups underrepresented in physics."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does Bell’s discovery of a second pulsing source in a different part of the sky relate to the idea that the signals came from an alien civilization?",
+      "choices": [
+        "The second source confirms the idea.",
+        "The second source suggests the idea is accurate.",
+        "The second source supports the idea in some ways but not others.",
+        "The second source does not support the idea."
+      ],
+      "fixed": true,
+      "answer": 3
+    },
+    {
+      "stem": "Which of the following statements best summarizes the purpose of the telescope as it is presented in the second paragraph?",
+      "choices": [
+        "It was built to gauge quasars’ size from their flickering.",
+        "It was built to search for alien messages.",
+        "It was built to locate neutron stars.",
+        "It was built to measure local radio interference."
+      ]
+    },
+    {
+      "stem": "The main purpose of the sixth paragraph is to:",
+      "choices": [
+        "explain pulsars and a discovery that fit that explanation.",
+        "describe Bell’s additional finds before Christmas.",
+        "explain why Bell was left out of the Nobel.",
+        "describe how the telescope was constructed."
+      ]
+    },
+    {
+      "stem": "According to the passage, Bell’s responsibilities on the telescope project included:",
+      "choices": [
+        "reading the chart paper by hand.",
+        "designing the telescope’s quasar program.",
+        "writing the paper explaining pulsars as neutron stars.",
+        "observing the Crab Nebula optically."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 1 that the mark could easily have been dismissed as interference from a passing car or a faulty instrument mainly serves to:",
+      "choices": [
+        "stress how ordinary the signal looked and how attentive Bell was.",
+        "explain why Hewish blamed a car for the signal.",
+        "show that the telescope often broke down.",
+        "explain why the Nobel committee overlooked Bell."
+      ]
+    },
+    {
+      "stem": "According to the passage, the pulses in Bell’s late-November recording were spaced:",
+      "choices": [
+        "almost exactly one and a third seconds apart.",
+        "about four minutes apart.",
+        "a quarter of an inch apart on the chart.",
+        "irregularly, with long gaps between bursts."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that the signal arrived about four minutes earlier each night provides support for the claim that:",
+      "choices": [
+        "the source was fixed among the stars, not on Earth.",
+        "the source spun faster each night.",
+        "the solar wind produced the signal.",
+        "the team needed a faster recorder."
+      ]
+    },
+    {
+      "stem": "According to the passage, Bell used the money from her 2018 Breakthrough Prize to:",
+      "choices": [
+        "fund graduate students from underrepresented groups.",
+        "build a new radio telescope near Cambridge.",
+        "pay for a search for alien signals.",
+        "create an award for women in physics."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a forest of wooden posts” (paragraph 2) is most likely meant to be read:",
+      "choices": [
+        "literally; as a telescope built in a wooded area.",
+        "literally; as posts cut from living trees on site.",
+        "figuratively; as conveying the huge number of posts.",
+        "figuratively; as conveying how hard the telescope was to run."
+      ],
+      "fixed": true,
+      "answer": 2
+    }
+  ]
+}

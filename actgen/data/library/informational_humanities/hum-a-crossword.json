@@ -1,0 +1,99 @@
+{
+  "id": "hum-a-crossword",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It considers how the crossword puzzle became a fixture of American newspapers.",
+  "paragraphs": [
+    "On any given morning, millions of people pause over a grid of black and white squares, filling in answers on a folded newspaper, a tablet, or a phone held close on a crowded train. The crossword now seems so permanent a feature of daily life that it is easy to forget how recently it arrived. Not so long ago, serious observers confidently predicted that it would vanish as quickly as it had come. Setting the puzzle of today beside the puzzle of a century ago reveals something about the curious process by which a passing enthusiasm hardens, almost without anyone noticing, into a durable institution.",
+    "The first puzzle of the modern kind appeared on December 21, 1913, in Fun, the Sunday supplement of the New York World, where Arthur Wynne, a journalist born in Liverpool, was searching for something novel to fill a holiday page. Wynne’s “word-cross,” as he called it, was shaped like a diamond rather than a square. It invited readers to fill its interlocking spaces by solving numbered definitions, an idea he adapted from the word squares that had long amused Victorian children. Within a few weeks the name had been reversed to “cross-word,” and the World’s readers, far from treating the feature as a curiosity, began mailing in puzzles of their own for publication.",
+    "For a decade the crossword remained largely a local pleasure, but in 1924 two young publishers, Richard Simon and Max Schuster, staked their new firm on a book consisting of nothing but puzzles gathered from the World. Booksellers were doubtful, and the partners reportedly hedged their bet by issuing the volume under a separate imprint. Yet the book, which was sold with a pencil attached, moved so rapidly that sequels followed within months. By the end of the year the crossword had become a national obsession, as newspapers that had ignored it hurried to print their own, dictionaries enjoyed a surge in sales, and comedians found an easy laugh in families too absorbed in their grids to eat dinner.",
+    "Not everyone was charmed by the new pastime. The most prominent skeptic was the New York Times, which considered itself a newspaper of record rather than of amusement. Its editorial writers dismissed the puzzle as a sinful waste of time and confidently forecast its swift decline, treating each new sign of the craze as evidence of a public that had temporarily lost its judgment. Such warnings sound strikingly familiar today, for the alarm that greeted the crossword resembles nothing so much as the anxiety now directed at smartphones and video games, which are accused, in nearly identical language, of luring adults away from useful work and children away from serious reading.",
+    "I first understood the hold of the crossword in my grandmother’s kitchen, where every Sunday she worked the puzzle in ink and refused all offers of help until she had been stuck on a single corner for at least an hour. She was not, by any ordinary measure, a bookish woman, yet she knew that an etui is a small ornamental case and that the Aare is a river in Switzerland, scraps of knowledge she had gathered from decades of grids rather than from any library. When I attempt the same puzzle now on a glowing screen, I notice that I have inherited not merely a game but a set of private rituals. I suspect that this inheritance, more than the cleverness of any particular clue, is what keeps the crossword alive.",
+    "The Times finally relented in February 1942, a little more than two months after the attack on Pearl Harbor, when its editors concluded that readers facing blackouts and grim news from abroad might welcome a diversion on Sunday mornings. To edit the new feature the paper hired Margaret Farrar. As Margaret Petherbridge, she had helped compile the Simon and Schuster collections nearly twenty years earlier, and she understood better than anyone how to make a puzzle both difficult and fair. Over the following decades she established conventions that solvers still take for granted, including symmetrical grids and the avoidance of distasteful subjects, on the principle that a puzzle should never spoil anyone’s breakfast.",
+    "Comparing the two eras, one sees that the crossword survived not because its critics were silenced but because the form acquired custodians who were willing to take it seriously. The scattered enthusiasm of 1924 depended on novelty, which by definition cannot last, whereas the puzzle that Farrar refined depended on standards, editors, and expectations that could be handed from one generation of solvers to the next. The newspaper that once mocked the crossword now counts it among its most valuable features, an irony that should give pause to anyone tempted to dismiss the favorite pastimes of the present as nothing more than passing crazes."
+  ],
+  "questions": [
+    {
+      "stem": "The main purpose of the passage is to:",
+      "choices": [
+        "trace the crossword’s rise from disparaged fad to lasting institution.",
+        "argue that the Times should have adopted a crossword sooner.",
+        "explain how puzzle editors write difficult but fair clues.",
+        "show that crosswords are more educational than digital games."
+      ]
+    },
+    {
+      "stem": "The main point of the third paragraph is that:",
+      "choices": [
+        "a 1924 puzzle book made the crossword a national craze.",
+        "Wynne adapted the crossword from Victorian children’s word squares.",
+        "booksellers limited sales of the first crossword book.",
+        "the Times dismissed the crossword as a sinful waste of time."
+      ]
+    },
+    {
+      "stem": "It can reasonably be inferred from the passage that the Times chose Margaret Farrar to edit its puzzle partly because:",
+      "choices": [
+        "she had already compiled collections of crosswords.",
+        "she had written the Times editorials criticizing the crossword.",
+        "she had designed the first crossword’s diamond-shaped grid.",
+        "she had worked with Arthur Wynne at the World."
+      ]
+    },
+    {
+      "stem": "The information in paragraph 4 primarily functions to:",
+      "choices": [
+        "link early criticism of crosswords to modern worries about new pastimes.",
+        "explain why the Times finally began publishing a crossword.",
+        "show that crosswords improved readers’ vocabularies.",
+        "describe Farrar’s rules for constructing crossword grids."
+      ]
+    },
+    {
+      "stem": "The fifth paragraph differs from the rest of the passage in that it:",
+      "choices": [
+        "draws on the author’s memories of a relative.",
+        "gives sales figures for the first crossword books.",
+        "quotes a crossword critic at considerable length.",
+        "describes the design of the earliest crossword."
+      ]
+    },
+    {
+      "stem": "According to the passage, Arthur Wynne’s first puzzle differed from the typical crossword of today in that it was:",
+      "choices": [
+        "shaped like a diamond rather than a square.",
+        "printed without any numbered definitions.",
+        "published in a book rather than a newspaper.",
+        "intended for children rather than adults."
+      ]
+    },
+    {
+      "stem": "In the passage, the author compares the 1920s criticism of the crossword to:",
+      "choices": [
+        "present-day worries about smartphones and video games.",
+        "Victorian complaints about children’s word squares.",
+        "wartime fears about blackouts and grim news.",
+        "booksellers’ doubts about the first crossword book."
+      ]
+    },
+    {
+      "stem": "The author most likely mentions that readers of the World began mailing in puzzles of their own in order to:",
+      "choices": [
+        "show that the public embraced the crossword almost at once.",
+        "explain why “word-cross” became “cross-word.”",
+        "indicate that Wynne soon stopped writing puzzles himself.",
+        "reveal that the World’s editors disliked the feature."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 6, the word *conventions* most nearly means:",
+      "choices": [
+        "established practices.",
+        "large formal meetings.",
+        "signed treaties.",
+        "old-fashioned manners."
+      ]
+    }
+  ],
+  "topic": "crossword puzzle"
+}

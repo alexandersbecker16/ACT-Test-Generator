@@ -1,0 +1,29 @@
+{
+  "id": "eng-f-bus-shelter-benches",
+  "title": "Bring Back the Benches",
+  "genre": "argument",
+  "length": "short",
+  "paragraphs": [
+    "Last spring, the city quietly removed the benches from the downtown bus shelters, apparently ⟦U 1|to discourage people, from lingering⟧. The results have been easy to predict. Older riders now stand for twenty minutes in the summer heat, parents balance restless toddlers on their hips, and commuters with injured knees lean awkwardly against the shelters’ glass walls while they watch for the next bus.",
+    "A bench is one of the cheapest pieces of public infrastructure a city can provide, ⟦U 2|yet⟧ it does a surprising amount of work. It allows people who cannot stand for long periods to use public transit at all, and it ⟦U 3|makes a street better⟧ during an errand or a lunch break. Removing benches does not solve whatever problem the city had in mind; it simply ⟦U 4|move⟧ that problem around the corner while making daily life harder for everyone else.",
+    "The city council should restore the benches this year and ask riders where new ones are most needed. If particular shelters attract genuine problems, those can be handled directly, with better lighting, regular cleaning, or outreach workers, rather than by taking a seat away from a grandmother on her way to the pharmacy.Public space belongs to everyone who uses it, including the people who need to sit down."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "to discourage people from lingering", "to discourage, people from lingering", "to discourage people from, lingering"], "answer": 1, "category": "CSE",
+     "explanation": "No punctuation should separate the verb “discourage” from its object or the object from the phrase “from lingering.”"},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "so", "because", "for instance"], "answer": 0, "category": "POW",
+     "explanation": "“Yet” correctly contrasts the bench’s low cost with the large amount of work it does."},
+    {"stem": "Which choice is clearest and most precise in context?",
+     "choices": ["NO CHANGE", "makes a street kind of nicer", "gives shoppers and workers a place to pause", "improves things"], "answer": 2, "category": "KLA",
+     "explanation": "This choice specifies who benefits and how, which fits the reference to errands and lunch breaks."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "moving", "have moved", "moves"], "answer": 3, "category": "CSE",
+     "explanation": "The singular subject “it” requires the singular verb “moves,” parallel to “does not solve.”"},
+    {"stem": "Suppose the writer’s primary purpose had been to argue that a small change to public spaces can significantly affect residents’ daily lives. Would this essay accomplish that purpose?",
+     "whole": true,
+     "choices": ["No, because it focuses on the cost of public infrastructure rather than on residents.", "Yes, because it shows how removing inexpensive benches has made waiting for the bus harder for many riders.", "Yes, because it explains in detail how the city decided to remove the benches.", "No, because it does not recommend any action to the city council."], "answer": 1, "category": "POW",
+     "explanation": "The essay uses the removal of benches to show how a minor change has burdened riders’ everyday lives."}
+  ]
+}

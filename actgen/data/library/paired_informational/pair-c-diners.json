@@ -1,0 +1,101 @@
+{
+  "id": "pair-c-diners",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "topic": "diners",
+  "intro": "Passage A is adapted from an article about the history of the American diner. Passage B is adapted from an essay by a woman remembering a night from her adolescence. Both passages were written for this practice test.",
+  "paragraphs": [
+    "The American diner began not as a building but as a vehicle. In 1872 a Providence, Rhode Island, entrepreneur named Walter Scott began selling sandwiches, pie, and coffee from a horse-drawn wagon parked outside a newspaper office, where reporters and pressmen finishing their late shifts had few other places to eat. Customers stood on the sidewalk and ordered through a window, and Scott’s modest idea, food served at hours when restaurants were closed, proved so profitable that imitators soon appeared in other New England cities.",
+    "Within a few decades, the lunch wagons had grown large enough for customers to step inside and sit at a counter, and enterprising builders began manufacturing them in factories. The Worcester Lunch Car Company of Massachusetts, which operated from 1906 until 1961, produced several hundred of these prefabricated restaurants, and companies in New Jersey and New York built many more. A finished diner could be loaded onto a railroad flatcar or a truck, delivered to a lot, and opened for business within days, which made it an attractive investment for owners with little capital. Many proprietors bought their diners on installment plans, paying off the manufacturer gradually out of daily receipts, and a good number of early owners were immigrants or former cooks for whom a conventional restaurant would have been far beyond reach.",
+    "Because the cars were long, narrow, and often trimmed to resemble railroad dining cars, the public began calling them by a shortened form of that name. During the 1930s and after the Second World War, manufacturers adopted the streamlined look of contemporary trains and automobiles, wrapping their products in stainless steel, enamel panels, and glass block. The design was meant to communicate speed, modernity, and cleanliness, qualities that reassured travelers who were wary of eating in unfamiliar towns.",
+    "The rise of national fast-food chains in the 1950s and 1960s, along with the interstate highways that diverted traffic away from older roads, drove many diners out of business, and factory production largely ceased. In recent decades, however, preservationists have documented surviving examples, and a number have been listed on the National Register of Historic Places. Admirers often argue that the diner’s enduring appeal has less to do with its architecture than with its arrangement. The long counter places strangers side by side and within easy conversation of the cook, an arrangement that few other commercial spaces have ever encouraged.",
+    "The night my father’s car broke down on Route 9, I was fourteen and furious about nearly everything, and the last place I wanted to spend three hours was a stainless steel diner beside a closed gas station. It was past eleven in February. The tow truck, the man on the phone told us, was coming from two towns over, and my father, who rarely spent money on anything he could make at home, steered me inside and told me to order whatever I liked.",
+    "There were five stools occupied at the counter: a nurse still in her white shoes, two truck drivers who seemed to know each other only slightly, an old man reading the racing results, and a boy about my age who was clearly the cook’s son and was doing his homework beside the pie case. The cook, a heavy man with a towel over his shoulder, asked my father where we were headed, and within ten minutes the whole counter had an opinion about our radiator. I sat at the far end with my coat still zipped, determined to make it clear that I did not belong among these people and had no intention of staying long enough to learn their names.",
+    "I remember that the nurse gave me the rest of her newspaper, and that one of the truck drivers explained, with drawings on a napkin, how a water pump fails. I remember the cook’s son asking me for help with a geometry problem and my being, for once, glad to know something. Most of all I remember my father laughing, a sound I had not heard in months, at a story the old man told about a horse that refused to run in the rain.",
+    "When the tow truck finally arrived, it was nearly two in the morning, and I was almost sorry. I have eaten in a great many restaurants since then, most of them better than that one, but I have never again been so quickly taken in by a room full of strangers. I still have the napkin with the water pump on it, folded inside a book I have never finished."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, Walter Scott’s lunch wagon attracted customers because it:",
+      "choices": [
+        "sold food when restaurants were closed.",
+        "offered seats at a long counter.",
+        "was built to resemble a railroad car.",
+        "served travelers on interstate highways."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *arrangement* most nearly means:",
+      "choices": [
+        "layout.",
+        "agreement.",
+        "musical adaptation.",
+        "flower display."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures why diners declined after the 1950s?",
+      "choices": [
+        "Fast-food chains and new highways took away their customers.",
+        "Preservationists bought them to place on historic registers.",
+        "Stainless steel became too costly for manufacturers.",
+        "Newspapers stopped running late-night printing shifts."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as evidence that she was welcomed at the counter?",
+      "choices": [
+        "A truck driver drew a water pump on a napkin.",
+        "The cook gave her a free slice of pie.",
+        "The tow truck arrived earlier than promised.",
+        "Her father let her drive part of the way."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the first paragraph of Passage B is that the author:",
+      "choices": [
+        "entered the diner reluctantly after a breakdown.",
+        "had long wanted to visit that particular diner.",
+        "was traveling alone late on a winter night.",
+        "had chosen the diner because her father liked it."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the author’s father:",
+      "choices": [
+        "had been unhappy or strained for some time.",
+        "knew the cook from earlier trips on Route 9.",
+        "worked as a mechanic who repaired radiators.",
+        "preferred diners to cooking meals at home."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "one night among strangers at a diner counter.",
+        "the manufacture of diners in New England factories.",
+        "the streamlined design of postwar diners.",
+        "the effort to preserve surviving diner buildings."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A broken-down car awaiting a tow",
+        "A diner built of stainless steel",
+        "Customers seated side by side at a counter",
+        "Food served late at night"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "a diner counter can draw strangers into conversation.",
+        "diners serve better food than most restaurants.",
+        "factory-built diners should replace fast-food chains.",
+        "diners mainly appeal to travelers with car trouble."
+      ]
+    }
+  ]
+}

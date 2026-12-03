@@ -1,0 +1,71 @@
+{
+  "id": "hum-a-umbrella",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It concerns Jonas Hanway, an eighteenth-century English merchant and philanthropist.",
+  "paragraphs": [
+    "The hackney coachmen of London were not used to having their livelihoods threatened by a single pedestrian, and when a slight, fastidious gentleman began walking the wet streets of the capital beneath a canopy stretched over ribs, they greeted him with jeers and splashed him with mud as they rattled past. The gentleman was Jonas Hanway, a merchant, traveler, and tireless philanthropist. The object that provoked such hostility was an umbrella, an article that most Londoners of the middle eighteenth century regarded as faintly absurd whenever it appeared in a man’s hand.",
+    "Shades of one kind or another were hardly new, of course, since parasols had shielded rulers and priests from the sun in China, Egypt, and Persia for many centuries before any Englishman thought to raise one against the rain. In Europe, however, the device had arrived chiefly as a sunshade and a fashionable accessory for women. A man who carried one through an English city risked being thought effeminate or, worse in the eyes of many patriots, French. A gentleman caught in a downpour was expected instead to hire a coach or a sedan chair, which explains why the men who drove those vehicles regarded the umbrella not as a harmless eccentricity but as a direct assault on their trade.",
+    "Hanway was an unlikely person to be cast as a dandy. Born in Portsmouth in 1712, he served a commercial apprenticeship in Lisbon and later traveled through Russia and across the Caspian Sea to Persia on behalf of British merchants, a journey that would have shown him a world in which sunshades were ordinary equipment. After settling in London around 1750, he devoted most of his energy and fortune to reform. He helped found the Marine Society, which clothed and trained poor boys for service at sea, served as a governor of the Foundling Hospital, and campaigned on behalf of the children forced to work as chimney sweeps.",
+    "His habits, like his causes, were pursued with a stubbornness that his contemporaries found admirable and comic in roughly equal measure. He published a long essay condemning the drinking of tea as ruinous to health and to the national economy, an argument that drew a famously tart reply from Samuel Johnson, who confessed himself a devoted tea drinker. He carried his umbrella in much the same spirit, the way a soldier carries a regimental flag into a hostile crowd, and he is said to have kept it up for roughly thirty years. By the time of his death in 1786, umbrellas had become common enough on London streets that some people simply called them “Hanways.”",
+    "I came to this story on a gray afternoon at a bus stop, watching a dozen strangers raise black umbrellas in unison as the rain began, and it struck me how completely an object can lose the meaning it once carried. Not one of us would have imagined that the gesture marked us as eccentric or unpatriotic. I found myself wondering which of my own small daily choices, so ordinary that I barely notice them, might once have required the kind of courage that Hanway brought to a walk down a muddy street.",
+    "Historians are right to be cautious, though, about crediting a single man with a change in manners that unfolded over decades. Umbrellas had certainly been seen in London before Hanway adopted his, and the improvements that made them lighter and more reliable came largely after his death. What Hanway supplied was not an invention but an example: a respectable figure, known for his piety and good works, who was willing to court ridicule day after day until the ridicule itself grew tiresome. Social change often depends on such people, whose willingness to look foolish gradually makes a new habit seem merely sensible.",
+    "In the following century the umbrella completed its transformation, becoming not a mark of foreign affectation but an emblem of English respectability, tightly rolled and carried by clerks and bankers as faithfully as they wore their hats. The coachmen who once pelted Hanway with mud could hardly have foreseen that outcome. Their hostility, which seemed so fierce at the time, now survives mainly as an amusing footnote to the career of a man who would probably have preferred to be remembered for the orphans he sheltered than for the rain he kept off his wig."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "show how Hanway made men’s umbrellas acceptable, and what that signified.",
+      "argue that Hanway invented the modern folding umbrella.",
+      "explain why London’s hackney coachmen went out of business.",
+      "compare Hanway’s charitable work with Samuel Johnson’s."
+    ]},
+    {"stem": "The main point of the second paragraph is that:", "choices": [
+      "an umbrella-carrying man defied custom and threatened the coach trade.",
+      "parasols originated in China and spread to Egypt and Persia.",
+      "most Londoners preferred sedan chairs to coaches in storms.",
+      "Hanway first used an umbrella as a Lisbon apprentice."
+    ]},
+    {"stem": "It can reasonably be inferred from the passage that the coachmen jeered at Hanway partly because they:", "choices": [
+      "feared umbrellas would cost them rainy-day fares.",
+      "opposed his campaign for child chimney sweeps.",
+      "disagreed with his essay condemning tea drinking.",
+      "believed he had brought the umbrella from France."
+    ]},
+    {"stem": "The information in paragraph 3 primarily functions to:", "choices": [
+      "establish Hanway as a serious reformer, not a frivolous dandy.",
+      "explain how Hanway made his fortune.",
+      "describe the founding of the Marine Society in detail.",
+      "show that Hanway’s travels made merchants dislike him."
+    ]},
+    {"stem": "The fifth paragraph differs from the rest of the passage in that it:", "choices": [
+      "offers the author’s reflection prompted by an everyday experience.",
+      "details how umbrellas were manufactured.",
+      "summarizes the arguments of Hanway’s essay on tea.",
+      "presents evidence contradicting the opening anecdote."
+    ]},
+    {"stem": "According to the passage, by the time Hanway died in 1786, umbrellas:", "choices": [
+      "were common enough to be called “Hanways.”",
+      "were still carried only by women and foreigners.",
+      "had been banned at the coachmen’s request.",
+      "had been redesigned to be lighter and sturdier."
+    ]},
+    {"stem": "In the passage, the author compares Hanway’s manner of carrying his umbrella to:", "choices": [
+      "a soldier bearing a flag into a hostile crowd.",
+      "a priest bearing a parasol in an ancient procession.",
+      "clerks and bankers carrying their hats to work.",
+      "a coachman driving a coach through the mud."
+    ]},
+    {"stem": "The author most likely mentions Samuel Johnson’s reply to Hanway’s essay on tea in order to:", "choices": [
+      "show that Hanway’s strong opinions sometimes drew public mockery.",
+      "prove that Johnson first defended the umbrella in London.",
+      "explain why Hanway gave up his umbrella in old age.",
+      "show that tea was more popular than umbrellas."
+    ]},
+    {"stem": "As it is used in paragraph 6, the word *court* most nearly means:", "choices": [
+      "invite.",
+      "seek the affection of.",
+      "put on trial.",
+      "flatter."
+    ]}
+  ]
+}

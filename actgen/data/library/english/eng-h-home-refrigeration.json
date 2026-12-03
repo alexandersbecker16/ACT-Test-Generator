@@ -1,0 +1,35 @@
+{
+  "id": "eng-h-home-refrigeration",
+  "title": "Keeping Cold Safely",
+  "genre": "history",
+  "length": "short",
+  "paragraphs": [
+    "⟦U 1|Refrigerators come in many colors and sizes.⟧ For much of the nineteenth and early twentieth centuries, keeping food cold at home meant buying ice. An icebox was an insulated wooden cabinet with a compartment for a large block of ice, which an iceman carried to the door. As the ice melted, water collected in a drip pan, and each household had to empty ⟦U 2|their⟧ pan before it overflowed onto the floor.",
+    "Electric refrigerators began appearing in homes in the 1910s and 1920s, but the early machines carried a hidden danger. Many relied on gases such as ammonia, methyl chloride, and sulfur dioxide, which could be ⟦U 3|poisonous, toxic, and harmful⟧ if they leaked. In 1927, General Electric introduced the Monitor-Top. Perched on top of the cabinet, ⟦U 4|people thought the round cooling unit resembled⟧ the gun turret of the Civil War ironclad USS Monitor. Around 1930, chemists led by Thomas Midgley Jr. developed Freon, a nonflammable and far less toxic refrigerant that made home refrigerators much safer. ⟦BOX 5⟧",
+    "Today’s refrigerators use newer refrigerants, and few owners ever think about what circulates inside the walls of the humming box. Yet that box represents more than a century of effort to keep food cold without putting the people who eat it at risk."
+  ],
+  "questions": [
+    {"stem": "Given that all the choices are accurate, which one best introduces the essay’s focus on how home refrigeration changed over time?",
+     "choices": ["NO CHANGE", "Many people store condiments in the refrigerator door.", "The cold box humming in nearly every modern kitchen is a surprisingly recent arrival.", "Ice is simply water in its solid form."],
+     "answer": 2, "category": "POW",
+     "explanation": "This choice signals that the essay will trace how the modern refrigerator came to be."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "it’s", "its", "they’re"],
+     "answer": 2, "category": "CSE",
+     "explanation": "The singular antecedent “each household” requires the singular possessive pronoun “its.”"},
+    {"stem": "Which choice is least redundant in context?",
+     "choices": ["NO CHANGE", "poisonous", "toxically poisonous", "harmful and poisonous in a toxic way"],
+     "answer": 1, "category": "KLA",
+     "explanation": "“Poisonous,” “toxic,” and “harmful” express the same idea, so one word is enough."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "people were reminded by the round cooling unit of", "there was a round cooling unit resembling", "the round cooling unit reminded people of"],
+     "answer": 3, "category": "CSE",
+     "explanation": "The opening modifier describes the cooling unit, so “the round cooling unit” must come right after it."},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "Decades later, however, scientists discovered that Freon and similar chemicals were damaging Earth’s ozone layer.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["Yes, because it explains why today’s refrigerators use the newer refrigerants mentioned in the final paragraph.", "Yes, because it describes how the Monitor-Top got its name.", "No, because it contradicts the claim that Freon made refrigerators safer for households.", "No, because it shifts the focus from refrigerators to the history of chemistry."],
+     "answer": 0, "category": "POW",
+     "explanation": "The sentence prepares readers for the final paragraph’s mention of newer refrigerants and its theme of continuing effort."}
+  ]
+}

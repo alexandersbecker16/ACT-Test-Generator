@@ -1,0 +1,83 @@
+{
+  "id": "lit-a-blue-tag",
+  "kind": "literary_narrative",
+  "label": "LITERARY NARRATIVE",
+  "intro": "This story, “Deep Water,” was written for this practice test.",
+  "paragraphs": [
+    "The summer I was eleven, I informed the registration form for Camp Tamarack that I was an advanced swimmer. I want to be clear that I did not tell a person. A person might have looked at me, at my narrow chest and my glasses held on with an elastic strap, and asked a follow-up question. The form had only three boxes, and the third box, Advanced, was the one my cousin Teddy had checked the year before, and Teddy had come home with a magnificent sunburn and a story about jumping off a floating raft into water so deep it was black.",
+    "I could not swim at all. I could stand in a pool, and I could walk across a pool with tremendous confidence, moving my arms in a way that I believed resembled swimming when viewed from the deck. My mother, who was busy that spring with a new job and my baby sister, signed the form without reading it carefully, which is how I arrived at Tamarack Lake with a blue plastic tag on a string around my neck.",
+    "The tags were the entire system. Every camper had one, red for beginners, white for intermediates, and blue for deep water, and whenever you went into the lake you hung yours on a hook on the buddy board at the end of the dock. The lifeguards could glance at the board and know exactly who was where. Blue tags got the raft, while red tags got a roped-off square of shallow water near the beach, where the younger children splashed and shrieked and occasionally lost their sneakers.",
+    "The swim test was scheduled for the second morning. I spent the first night lying in my bunk, listening to the boy above me grind his teeth and planning my illness with great care. By breakfast I had developed a stomachache of such conviction that the nurse let me spend the whole morning on a cot in the infirmary, reading a water-stained magazine article about penguins. I remember thinking that the penguins had it easy.",
+    "The test was never rescheduled, because nobody noticed I had missed it; I was, after all, a blue tag. For eight days I hung my tag on the hook, walked to the edge of the dock, and lowered myself into the water by the ladder, where I could grip the bottom rung and kick in a manner I hoped looked recreational. Then I would climb back out and announce to anyone nearby that the water was freezing.",
+    "The person who noticed was Gus, the waterfront director, a large and silent man of about sixty whose skin had the color and texture of an old baseball glove. Gus sat in a tall wooden chair at the end of the dock all day, and campers claimed he could see through water as easily as other people saw through windows. On the ninth afternoon, as I hauled myself up the ladder for the fourth time, he leaned down from his chair. “Water cold?” he asked, and I told him it was freezing. He nodded slowly and looked out at the lake. “I do an early swim at six in the morning for people who want to get faster, and nobody else ever comes,” he said. “You might want to get faster.”",
+    "I was there at six the next morning, shivering in a towel, and so was Gus. He never mentioned the tag. He walked me into the red-tag square, which at that hour was empty and as smooth as poured glass, and he showed me how to put my face in and blow bubbles, a skill I had previously considered beneath me. He held one hand flat under my stomach while I kicked, and whenever I sank he lifted me up and said, “One more,” in exactly the same patient voice every time.",
+    "We did this every morning for three weeks. I learned to float on my back, which felt like lying on a mattress that might at any moment change its mind. I learned to breathe to the side, swallowing perhaps half the lake in the process. By the third week Gus no longer kept his hand under me; he walked along beside me in the water, and then one morning he simply stood still and let me go on alone.",
+    "On the last morning of camp, he pointed at the raft. I looked at it for a long time. It was perhaps forty yards out, its white boards bright in the early sun, and the water between here and there was every bit as black as Teddy had promised. Then I swam. I did not swim well, and I am fairly certain I invented one or two new strokes along the way, but when my hand finally slapped the slick wood of the raft’s ladder, I hung there gasping and turned around. Gus was standing at the end of the dock, in front of the buddy board.",
+    "He lifted my blue tag off its hook, examined it for a moment in the morning light, and hung it carefully back up."
+  ],
+  "questions": [
+    {"stem": "The point of view from which the passage is told is best described as that of a:",
+     "choices": [
+       "first-person narrator recalling, as an adult, his childhood.",
+       "third-person narrator describing a camper and a waterfront director.",
+       "first-person narrator limited to his eleven-year-old perspective.",
+       "first-person narrator who is the waterfront director."
+     ]},
+    {"stem": "The passage as a whole can best be described as an exploration of:",
+     "choices": [
+       "a boy’s lie quietly undone by a helpful adult.",
+       "a boy’s rivalry with the cousin he envies.",
+       "the strict safety rules of summer camps.",
+       "a shy boy’s struggle to make friends."
+     ]},
+    {"stem": "It can reasonably be inferred that Gus’s invitation to the early swim in paragraph 6 indicates that he:",
+     "choices": [
+       "knows the narrator cannot swim and wants to help discreetly.",
+       "thinks the narrator is a strong swimmer needing a challenge.",
+       "needs help preparing the waterfront each morning.",
+       "plans to report the narrator’s lie to his mother."
+     ]},
+    {"stem": "In paragraph 4, the narrator’s response to the scheduled swim test can best be described as:",
+     "choices": [
+       "avoidance disguised as sudden illness.",
+       "eager, careful preparation for the test.",
+       "an honest confession to the camp nurse.",
+       "an open refusal to take part."
+     ]},
+    {"stem": "In the passage, Gus is characterized as:",
+     "choices": [
+       "observant, patient, and discreet.",
+       "talkative and easily fooled by campers.",
+       "strict and quick to punish rule breakers.",
+       "distracted and uninterested in the campers."
+     ]},
+    {"stem": "According to the passage, the narrator checked the Advanced box on the registration form because:",
+     "choices": [
+       "his cousin Teddy had checked it the year before.",
+       "his mother said the advanced group was more fun.",
+       "a lifeguard at his pool had recommended it.",
+       "he had passed a swimming test at school."
+     ]},
+    {"stem": "One main point of the third paragraph is that:",
+     "choices": [
+       "each tag color determined where a camper could swim.",
+       "red-tag campers could not enter the lake at all.",
+       "lifeguards assigned tags by each camper’s age.",
+       "the narrator traded his blue tag for a white one."
+     ]},
+    {"stem": "In the passage, the sensation of floating on his back is directly compared to:",
+     "choices": [
+       "a mattress that might change its mind.",
+       "a floating raft in deep water.",
+       "an old baseball glove.",
+       "looking through a window."
+     ]},
+    {"stem": "The last paragraph suggests that, by hanging the blue tag back up, Gus is indicating that:",
+     "choices": [
+       "the narrator has finally earned his blue tag.",
+       "he will tell the camp director about the lie.",
+       "the narrator must take the swim test next summer.",
+       "he did not see the narrator reach the raft."
+     ]}
+  ]
+}

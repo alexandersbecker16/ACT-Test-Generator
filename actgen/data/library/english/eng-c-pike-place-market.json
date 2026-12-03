@@ -1,0 +1,39 @@
+{
+  "id": "eng-c-pike-place-market",
+  "title": "Meet the Producer",
+  "genre": "history",
+  "length": "short",
+  "paragraphs": [
+    "In 1907, shoppers in Seattle ⟦U 1|was growing⟧ tired of paying high prices for vegetables raised only a few miles from town. Farmers usually sold their crops to commission agents, middlemen who set the prices and often kept much of the profit. When the price of onions climbed sharply, many residents blamed the agents. City councilman Thomas Revelle proposed what he considered a ⟦U 2|fairer⟧ arrangement: a public street market where growers could sell directly to customers. On August 17, 1907, the market opened along Pike Place, near the waterfront, and the farmers who arrived that morning ⟦U 3|sold out in a matter of hours, quickly emptying their wagons in a short time⟧.",
+    "Over the following decades the market expanded into a maze of arcades, stalls, bakeries, and small shops tucked into the hillside. ⟦U 4|For example,⟧ many of its buildings had grown shabby, and city planners proposed replacing much of the district with high-rise buildings and parking. The architect Victor Steinbrueck helped lead a campaign to save it, and in 1971 Seattle voters approved an initiative that protected the market as a historic district.",
+    "Today the market draws millions of visitors each year, ⟦U 5|and its neon sign is one of the most photographed sights in the city⟧."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "is growing", "were growing", "has grown"],
+     "answer": 2, "category": "CSE",
+     "explanation": "The plural subject shoppers needs the plural verb were, and the past tense fits the year 1907."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "more fairer", "most fair", "fairest"],
+     "answer": 0, "category": "CSE",
+     "explanation": "Fairer is the correct comparative form; more fairer doubles the comparison and the others are superlatives."},
+    {"stem": "Which choice is least redundant in context?",
+     "choices": ["NO CHANGE",
+                 "sold out quickly, in a short time",
+                 "quickly sold out in a matter of hours, rapidly",
+                 "sold out in a matter of hours"],
+     "answer": 3, "category": "KLA",
+     "explanation": "In a matter of hours already conveys speed, so quickly and in a short time are unnecessary."},
+    {"stem": "Which choice provides the most logical transition at this point in the essay?",
+     "choices": ["NO CHANGE", "By the 1960s, however,", "Likewise,", "In fact,"],
+     "answer": 1, "category": "POW",
+     "explanation": "The sentence shifts from growth to decline at a later time, which By the 1960s, however, signals."},
+    {"stem": "Given that all the choices are accurate, which one best concludes the essay by connecting the market today to its original purpose?",
+     "choices": ["NO CHANGE",
+                 "and its fishmongers are famous for tossing salmon to one another",
+                 "and local farmers still sell their produce there directly to shoppers, much as Revelle intended",
+                 "and it sits on a bluff above Elliott Bay"],
+     "answer": 2, "category": "POW",
+     "explanation": "Only this choice links the modern market to Revelle’s goal of letting farmers sell directly to customers."}
+  ]
+}

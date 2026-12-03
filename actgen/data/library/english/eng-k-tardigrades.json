@@ -1,0 +1,74 @@
+{
+  "id": "eng-k-tardigrades",
+  "title": "The Little Water Bear",
+  "genre": "nature",
+  "topic": "tardigrades",
+  "length": "short",
+  "paragraphs": [
+    "In 1773, the German pastor Johann August Ephraim Goeze peered through a microscope and saw a plump, eight-legged creature ⟦U 1|doing its thing⟧ through a drop of water. Charmed by its clumsy gait, he called it a “little water bear.” Scientists have since described more than a thousand species of these animals, now known as tardigrades. Most are less than a millimeter long, yet they ⟦U 2|thrives⟧ in places as varied as deep-sea mud, Antarctic soil, and the damp moss on city rooftops.",
+    "Their fame rests on an extraordinary capacity for survival. When its habitat dries out, a tardigrade pulls in its legs, loses nearly all of its water, and curls into a dormant state called a tun. ⟦U 3|In this condition,⟧ its metabolism slows almost to a halt, and it can endure extreme cold, intense radiation, and prolonged drought. Some of the tardigrades exposed to the vacuum of open space during a 2007 European experiment in orbit ⟦U 4|was⟧ still alive after returning to Earth.",
+    "Researchers now study the proteins that protect tardigrade cells during drying, ⟦U 5|hoping that similar molecules might one day help preserve medicines without refrigeration⟧. The tiny animal that Goeze watched lumbering under his lens may yet teach us something useful about endurance."
+  ],
+  "questions": [
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "being",
+        "lumbering",
+        "going about"
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "“Lumbering” precisely describes the slow, heavy way the creature moved."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "thrive",
+        "thriving",
+        "has thrived"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The plural subject “they” requires the plural verb “thrive.”"
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "Nevertheless,",
+        "On the other hand,",
+        "Similarly,"
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "“In this condition” correctly links the effects that follow to the tun state just described."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "is",
+        "being",
+        "were"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The subject “Some of the tardigrades” is plural, so the verb must be “were.”"
+    },
+    {
+      "stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+      "choices": [
+        "evidence that tardigrades have already been used to make medicines.",
+        "an explanation of a practical reason scientists study tardigrades.",
+        "a description of how tardigrades dry out.",
+        "a comparison between tardigrades and other animals."
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "The phrase explains the potential medical benefit that motivates the research."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "eng-k-safety-pin",
+  "title": "Three Hours and a Piece of Wire",
+  "genre": "history",
+  "topic": "safety pin",
+  "length": "short",
+  "paragraphs": [
+    "⟦U 1|Walter Hunt lived in New York in the nineteenth century.⟧ A prolific mechanic, Hunt devised an early repeating rifle, a sewing machine, and a host of smaller gadgets, yet he rarely profited from his ideas. According to the usual account, in 1849, ⟦U 2|owing a friend fifteen dollars, a length of brass wire was twisted by Hunt⟧ while he puzzled over how to repay the debt.",
+    "Within about three hours, he had produced a pin coiled at one end to act as a spring and fitted at the other with a clasp that ⟦U 3|shielded⟧ the sharp point. Unlike the straight pins of the day, his design could not easily slip loose or prick ⟦U 4|its⟧ wearer. The clasp, in effect, turned a hazard into an object that could be worn safely against the skin.",
+    "Hunt patented the safety pin that April and promptly sold the rights for four hundred dollars. After paying his debt, he was left with a modest profit, while the device itself went on to earn far more for others than it ever did for its inventor. More than 175 years later, the pin that Hunt bent to settle a small obligation has scarcely changed, and it still holds together hems, diapers, and race numbers around the world."
+  ],
+  "questions": [
+    {"stem": "Given that all the choices are accurate, which one best introduces the essay’s main idea?",
+     "choices": ["NO CHANGE", "New York was a center of manufacturing in the 1800s.", "Brass wire is easy to bend by hand.", "Few inventors have created something so useful so quickly, or sold it so cheaply, as Walter Hunt."],
+     "answer": 3, "category": "POW",
+     "explanation": "This sentence previews the essay’s focus on how fast Hunt made the safety pin and how little he earned from it."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "owing a friend fifteen dollars, Hunt began twisting a length of brass wire", "a length of brass wire, owing a friend fifteen dollars, was twisted by Hunt", "owing a friend fifteen dollars, the twisting of brass wire began"],
+     "answer": 1, "category": "CSE",
+     "explanation": "The modifier “owing a friend fifteen dollars” must be followed by the person who owed the money, Hunt."},
+    {"stem": "The writer is considering revising the underlined portion to “was near”. Should the writer make this revision?",
+     "choices": ["Yes, because the revision is more concise.", "Yes, because “was near” more precisely describes the clasp.", "No, because “shielded” clearly conveys the clasp’s protective purpose.", "No, because the revision would create a verb tense error."],
+     "answer": 2, "category": "KLA",
+     "explanation": "“Shielded” explains that the clasp covered the point to protect the wearer, which “was near” does not."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "it’s", "its’", "their"],
+     "answer": 0, "category": "CSE",
+     "explanation": "The possessive pronoun “its,” referring to the singular “design,” takes no apostrophe."},
+    {"stem": "Suppose the writer’s primary purpose had been to trace the development of clothing fasteners from ancient times to the present. Would this essay accomplish that purpose?",
+     "whole": true,
+     "choices": ["Yes, because it compares the safety pin with the straight pins that preceded it.", "Yes, because it explains how the safety pin is used today.", "No, because it focuses on the invention of a single fastener by one inventor.", "No, because it is mainly concerned with Hunt’s repeating rifle."],
+     "answer": 2, "category": "POW",
+     "explanation": "The essay tells the story of Hunt’s safety pin rather than surveying fasteners across history."}
+  ]
+}

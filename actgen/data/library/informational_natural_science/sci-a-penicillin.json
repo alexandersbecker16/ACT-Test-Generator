@@ -1,0 +1,102 @@
+{
+  "id": "sci-a-penicillin",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, “The Mold That Waited,” was written for this practice test.",
+  "paragraphs": [
+    "In 1943 a laboratory assistant named Mary Hunt brought a moldy cantaloupe from a fruit market in Peoria, Illinois, to a federal research laboratory nearby. Scientists there had been asking travelers and shippers to send them any promising mold they could find, and the golden growth on that melon turned out to be a species called Penicillium chrysogenum. It produced far more penicillin than the strain that had first revealed the drug fifteen years earlier in London. The humble image captures something easily forgotten about penicillin: discovering a substance and delivering a medicine are two entirely different achievements, often separated by years of unglamorous labor.",
+    "The first achievement belongs to Alexander Fleming, a Scottish bacteriologist at St Mary’s Hospital in London. In September 1928, returning from a holiday, he examined a stack of culture plates, shallow glass dishes in which he had been growing Staphylococcus, a bacterium that causes boils and wound infections. On one plate a mold had taken hold, and around it the bacterial colonies had faded into a clear, empty ring. Fleming grew the mold in broth, showed that the liquid killed several disease-causing bacteria while sparing white blood cells, and in 1929 published his results, naming the active ingredient penicillin. Later research explained that selectivity. Penicillin sabotages the construction of the bacterial cell wall, a rigid mesh that animal cells lack, so it can wreck invading microbes while leaving a patient’s own tissues largely unharmed.",
+    "What Fleming could not do was turn his “mould juice,” as he called it, into a drug. Penicillin proved maddeningly unstable, losing its strength within days, and he lacked the chemical expertise to extract it in concentrated form. He also seems to have doubted that it would survive long enough in the body to clear an established infection. For a decade it served mainly as a laboratory convenience for suppressing unwanted bacteria, and the finding sat on the shelf like a key no one had thought to try in a lock.",
+    "The second achievement began in 1939 at Oxford University, where the pathologist Howard Florey and the biochemist Ernst Chain, who had fled Nazi Germany, combed the scientific literature for natural antibacterial substances. Fleming’s paper caught their attention. Their colleague Norman Heatley then devised an ingenious method for drawing penicillin out of the broth with solvents and back into water, where it remained stable enough to study. Because wartime Britain could spare little equipment, the team grew mold in whatever shallow vessels they could gather, including hospital bedpans.",
+    "In May 1940 the team infected eight mice with a lethal dose of streptococcal bacteria and treated four of them with penicillin. By the next morning the four untreated mice were dead, while the treated animals had survived. The result was encouraging rather than conclusive, since mice are not people, but it answered Fleming’s old doubt about whether the drug could act inside a living body. The first human trial, early in 1941, was both triumphant and heartbreaking. Albert Alexander, an Oxford policeman with a severe infection, rallied after several days of injections, but the tiny supply ran out even after the researchers recovered unused penicillin from his urine, and he died.",
+    "Britain, under bombardment and short of resources, could not manufacture the drug at scale, so in 1941 Florey and Heatley flew to the United States to seek help. At the Northern Regional Research Laboratory in Peoria, scientists found that adding corn steep liquor, a syrupy byproduct of starch manufacturing, multiplied the mold’s output. They also developed methods for growing the mold submerged in enormous aerated tanks rather than on the surface of shallow trays. Drug companies, coordinated by the federal government, expanded production rapidly, and by the time Allied troops landed in Normandy in June 1944, millions of doses were available.",
+    "In 1945 Fleming, Florey, and Chain shared the Nobel Prize in Physiology or Medicine. In his Nobel lecture, however, Fleming warned that bacteria exposed to too little of the drug could become resistant to it. That prediction has since been borne out in hospitals around the world, giving the cantaloupe story a sober epilogue."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the outcome of the May 1940 mouse experiment relate to the idea that penicillin could cure infections in human patients?",
+      "choices": [
+        "The outcome confirms the idea.",
+        "The outcome suggests the idea is accurate.",
+        "The outcome supports the idea in some ways but not others.",
+        "The outcome does not support the idea."
+      ],
+      "fixed": true,
+      "answer": 1
+    },
+    {
+      "stem": "Which of the following statements best summarizes Fleming’s difficulties with penicillin as they are presented in the third paragraph?",
+      "choices": [
+        "He could not purify it, so it stayed a lab tool.",
+        "He could find no mold that produced penicillin.",
+        "He purified it but found no company to make it.",
+        "He found it harmed white blood cells, so he stopped."
+      ]
+    },
+    {
+      "stem": "The main purpose of the sixth paragraph is to:",
+      "choices": [
+        "explain how penicillin production reached an industrial scale.",
+        "describe the first test of penicillin in a patient.",
+        "explain how penicillin spares human tissue.",
+        "describe how Heatley’s method stabilized penicillin."
+      ]
+    },
+    {
+      "stem": "According to the passage, Florey and Chain came across Fleming’s work while they were:",
+      "choices": [
+        "searching the literature for natural antibacterial substances.",
+        "treating soldiers wounded at Normandy.",
+        "working with Fleming at St Mary’s Hospital.",
+        "testing molds sent to the lab in Peoria."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 1 that discovering a substance and delivering a medicine are two entirely different achievements mainly serves to:",
+      "choices": [
+        "introduce a distinction that organizes the passage.",
+        "argue that Fleming deserves no credit.",
+        "explain why Mary Hunt searched a market for mold.",
+        "contrast American and British drug companies."
+      ]
+    },
+    {
+      "stem": "According to the passage, the Oxford researchers recovered penicillin from Albert Alexander’s urine because:",
+      "choices": [
+        "their drug supply was otherwise too small.",
+        "Fleming showed the drug grew stronger in the body.",
+        "the leftover drug was needed for the mice.",
+        "the drug weakened within days when stored in broth."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that penicillin disrupts the building of a structure that animal cells do not possess provides support for the claim that:",
+      "choices": [
+        "penicillin can kill bacteria while sparing human cells.",
+        "underdosed bacteria can become resistant to penicillin.",
+        "penicillin loses strength within days of production.",
+        "corn steep liquor boosts a mold’s penicillin output."
+      ]
+    },
+    {
+      "stem": "According to the passage, scientists in Peoria increased penicillin output by:",
+      "choices": [
+        "adding corn steep liquor and using aerated tanks.",
+        "growing the mold in hospital bedpans.",
+        "extracting penicillin from broth with solvents.",
+        "growing the mold on Staphylococcus plates."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a key no one had thought to try in a lock” (paragraph 3) is most likely meant to be read:",
+      "choices": [
+        "literally; as a locked cabinet for Fleming’s cultures.",
+        "literally; as a tool for opening culture plates.",
+        "figuratively; as penicillin’s untested potential as a medicine.",
+        "figuratively; as Fleming hiding his results from others."
+      ],
+      "fixed": true,
+      "answer": 2
+    }
+  ]
+}

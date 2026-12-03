@@ -1,0 +1,101 @@
+{
+  "id": "pair-c-community-radio",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "topic": "community radio",
+  "intro": "Passage A is adapted from an article about noncommercial community radio in the United States. Passage B is adapted from an essay by a volunteer host at a small radio station. Both passages were written for this practice test.",
+  "paragraphs": [
+    "When KPFA went on the air in Berkeley, California, in April 1949, its founder, a pacifist and former radio announcer named Lewis Hill, intended it as a test of an unusual proposition. Commercial radio, Hill believed, was shaped by the need to deliver audiences to advertisers, and public-spirited programming would always lose that competition. His station would instead be supported by its own listeners, who would pay voluntary subscriptions in exchange for broadcasts that no sponsor had approved. The arrangement was precarious from the start, and the station went briefly silent for lack of money within its first two years, but it survived and became the model for a network of similar stations in Los Angeles, New York, and elsewhere.",
+    "In the decades that followed, hundreds of small noncommercial stations appeared across the country, many of them licensed to colleges, religious groups, or local nonprofit associations. What distinguished the community stations among them was their reliance on volunteers, who often hosted programs with little or no broadcasting experience. A single station might carry, in the course of a day, a farm report, an hour of bluegrass, a call-in program about tenants’ rights, and a news broadcast in a language spoken by only a few thousand local residents.",
+    "Such stations took on new significance after the Telecommunications Act of 1996 lifted national limits on how many radio stations a single company could own. In the consolidation that followed, a few large corporations acquired hundreds or even thousands of stations, and critics complained that local news and local music were disappearing from the dial as programming was increasingly assembled in distant offices. In 2000 the Federal Communications Commission responded in part by creating a new category of low-power FM licenses, limited to noncommercial groups and to transmitters of no more than one hundred watts, enough to reach listeners within a few miles. Opposition from established broadcasters, who warned of interference, initially kept such stations out of most cities, but a law signed in early 2011 opened many urban areas to them, and thousands of applicants sought licenses soon afterward.",
+    "Community stations remain fragile institutions, dependent on fundraising drives, aging equipment, and the continued enthusiasm of unpaid staff. Their defenders nonetheless argue that they perform a function no other medium has fully replaced, giving a neighborhood not merely something to listen to but a place in which to hear itself, in accents, languages, and musical tastes that national programmers would have little reason to accommodate.",
+    "Every Wednesday night from ten until midnight, I host a program on a station whose signal fades out somewhere around the county line. I play old country records and read the lost-pet notices, and on a good night perhaps two hundred people are listening. I know this because several of them call, and because the woman who runs the laundromat on Fourth Street tells me on Thursdays which songs she liked and which ones, in her opinion, I should never have played at all. The rest of the audience remains a mystery to me, a scattering of porch lights and kitchen radios I imagine but will never see.",
+    "I agree with the people who say that stations like ours matter, though I would put the reason a little differently than they usually do. It is true that we carry local news no one else carries; when the river flooded two springs ago, our station stayed on the air through the night, reading road closures phoned in by sheriff’s deputies and by neighbors standing at the water’s edge. But I think the deeper value lies in who gets to sit at the microphone. Before I began volunteering, I drove a delivery truck for nineteen years, and no one had ever asked what I thought about anything, let alone handed me a microphone and two hours of airtime.",
+    "The station is, in this sense, less a broadcaster than a kind of open door. The man who hosts the program before mine is a retired machinist who plays polka records and explains, between songs, what his grandparents told him about the old country. After me comes a high school junior who plays music I do not understand and is, I am told, very popular with people I have never met.",
+    "None of us is polished. We mispronounce names, leave dead air, and occasionally play the wrong side of a record. But the town hears itself in us, mistakes and all, and I have come to believe that it would be poorer, and quieter in a way that matters, without us."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, Lewis Hill wanted KPFA to be supported by:",
+      "choices": [
+        "voluntary subscriptions paid by its listeners.",
+        "advertisers who approved its broadcasts.",
+        "grants from the Federal Communications Commission.",
+        "large corporations that owned many stations."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 2, the word *carry* most nearly means:",
+      "choices": [
+        "broadcast.",
+        "transport.",
+        "support the weight of.",
+        "win approval from."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures the reason low-power FM licenses were created?",
+      "choices": [
+        "Consolidation had reduced local programming on the radio.",
+        "Established broadcasters asked for more stations to buy.",
+        "KPFA had lost its license after going silent.",
+        "Volunteers lacked experience running full-power stations."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as an example of his station serving the public in an emergency?",
+      "choices": [
+        "Reading road closures through the night of a flood",
+        "Announcing lost pets on Wednesday nights",
+        "Taking requests from the laundromat owner",
+        "Playing polka records explained by a retired machinist"
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that the station:",
+      "choices": [
+        "welcomes hosts of very different ages and backgrounds.",
+        "plays mostly polka music and old country records.",
+        "has lost listeners to the high school junior’s show.",
+        "trains its volunteers to sound like professionals."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that hosting the program matters to the author partly because:",
+      "choices": [
+        "it gave him a voice he had not had before.",
+        "it pays better than driving a delivery truck.",
+        "it lets him reach listeners across several counties.",
+        "it helped him become a professional broadcaster."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "the experience of hosting a program on one station.",
+        "the federal rules governing low-power licenses.",
+        "the founding of a station in Berkeley, California.",
+        "the effects of corporate ownership on radio."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "Broadcasts that continue through a natural disaster",
+        "Volunteers with little broadcasting experience",
+        "A station whose signal reaches only a short distance",
+        "Programs devoted to local music"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "community stations let a town hear its own voices.",
+        "volunteer hosts should be trained before going on air.",
+        "low-power stations interfere with larger broadcasters.",
+        "community radio no longer needs listener donations."
+      ]
+    }
+  ]
+}

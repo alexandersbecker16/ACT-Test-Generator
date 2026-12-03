@@ -1,0 +1,99 @@
+{
+  "id": "hum-c-smallpox-vaccination",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "topic": "vaccination",
+  "intro": "This passage, adapted from a history of public health campaigns, was written for this practice test.",
+  "paragraphs": [
+    "In October 1977, a hospital cook named Ali Maow Maalin developed a fever and then a rash in the Somali port town of Merca. The illness was smallpox, and he recovered from it, but the true significance of his case was understood only gradually, as months passed without another natural infection being reported anywhere in the world. He turned out to be the last person known to have caught the disease in the ordinary way, and his recovery marked the end of an illness that had killed hundreds of millions of people in the twentieth century alone.",
+    "The campaign that reached Merca had begun in earnest a decade earlier, when the World Health Organization launched an intensified eradication program in 1967 under the direction of the American epidemiologist D. A. Henderson. Its planners soon recognized that vaccinating every person on earth was impossible, so they adopted a strategy of surveillance and containment instead, a choice that concentrated scarce vaccine and scarce workers wherever the disease was actually burning rather than spreading them thinly across entire continents. Teams searched for each new case, isolated the patient, and vaccinated everyone nearby, drawing a protective ring around the outbreak so that the virus had nowhere to travel. The approach demanded constant vigilance, because a single unreported case in a crowded market or a refugee camp could seed a fresh outbreak that would take weeks of patient searching to bring back under control.",
+    "The workers relied on a humble piece of equipment, a bifurcated needle shaped like a tiny tuning fork, which held a drop of vaccine between its two prongs. A few quick jabs into the skin of the upper arm were enough, and the needle used far less vaccine than older methods while requiring very little training, so that local volunteers could be taught to use it in a single afternoon and then sent out to vaccinate thousands of their neighbors. Such simplicity mattered enormously in villages without electricity, where elaborate procedures would have collapsed under the weight of heat, distance, and short supplies.",
+    "Behind these twentieth-century tools lay a discovery made in rural England almost two centuries earlier. In May 1796 the physician Edward Jenner took material from a cowpox sore on the hand of a milkmaid named Sarah Nelmes and introduced it into the arm of an eight-year-old boy, James Phipps. Country people had long believed that milkmaids who caught the mild cowpox were spared smallpox, and when Jenner later exposed the boy to smallpox itself, Phipps did not fall ill. Jenner published his findings in 1798, and although some physicians mocked the notion of protecting people with an illness of cattle, the practice spread across Europe and beyond within a few years. The procedure took its name from the Latin word vacca, meaning cow.",
+    "Jenner’s method improved on an older and riskier practice called variolation, in which material from an actual smallpox sore was scratched into the skin of a healthy person. The resulting infection was usually milder than the natural disease but could still kill, and it could spread to others. Lady Mary Wortley Montagu, who had observed the practice in Constantinople, had her son inoculated there in 1718 and later promoted variolation in England, so the idea of deliberately inducing protection was familiar before Jenner ever touched a cowpox blister.",
+    "I keep returning to a less famous episode from this history, the voyage that left Spain in 1803 carrying vaccine to the Spanish colonies across the Atlantic. Because there was no way to preserve the material, the physician Francisco Javier de Balmis brought twenty-two orphan boys and vaccinated them in pairs, passing the cowpox from arm to arm during the long crossing. I find it difficult to read about those children without feeling both admiration and unease, since the expedition’s success depended on bodies that had no real choice about their role, and I suspect many achievements in public health carry a similar mixture of generosity and coercion.",
+    "Two features of the smallpox story help explain why it remains the only human disease ever eradicated. The virus infected only people, so it had no animal reservoir in which to hide, and its distinctive rash made cases relatively easy to recognize even for workers with little medical training. In 1980 the World Health Assembly formally declared the world free of smallpox, closing a chapter that had opened with a milkmaid’s hand and ended with a cook in a coastal town."
+  ],
+  "questions": [
+    {
+      "stem": "The main purpose of the passage is to:",
+      "choices": [
+        "trace the long history of efforts that ended smallpox.",
+        "argue that variolation was safer than Jenner’s vaccine.",
+        "describe the medical career of D. A. Henderson.",
+        "explain why vaccines are hard to preserve at sea."
+      ]
+    },
+    {
+      "stem": "The main point of the second paragraph is that:",
+      "choices": [
+        "eradication relied on finding cases and vaccinating those nearby.",
+        "the eradication program vaccinated nearly every person on earth.",
+        "Henderson invented the vaccine used in the 1967 program.",
+        "the campaign failed until it reached the town of Merca."
+      ]
+    },
+    {
+      "stem": "It can reasonably be inferred from the passage that Maalin’s importance was not recognized right away because:",
+      "choices": [
+        "no one could know he was last until later.",
+        "doctors in Merca misidentified his illness at first.",
+        "his recovery made his case seem unimportant.",
+        "the program kept its records secret until 1980."
+      ]
+    },
+    {
+      "stem": "The information in paragraph 5 primarily functions to:",
+      "choices": [
+        "show that deliberate inoculation existed before Jenner’s work.",
+        "explain how the bifurcated needle delivered the vaccine.",
+        "describe how cowpox protected milkmaids from smallpox.",
+        "argue that Montagu deserves credit for eradication."
+      ]
+    },
+    {
+      "stem": "The sixth paragraph differs from the rest of the passage in that it:",
+      "choices": [
+        "conveys the author’s mixed personal feelings about an episode.",
+        "provides the only account of a vaccination procedure.",
+        "describes events that took place in the twentieth century.",
+        "explains the origin of the word vaccine."
+      ]
+    },
+    {
+      "stem": "According to the passage, the Balmis expedition kept the vaccine alive during the voyage by:",
+      "choices": [
+        "passing cowpox from one boy’s arm to another’s.",
+        "storing dried material in sealed glass containers.",
+        "carrying infected cows aboard the ship.",
+        "scratching smallpox material into sailors’ skin."
+      ]
+    },
+    {
+      "stem": "In the passage, the author compares the bifurcated needle to:",
+      "choices": [
+        "a tiny tuning fork.",
+        "a protective ring around an outbreak.",
+        "a milkmaid’s blistered hand.",
+        "an elaborate medical procedure."
+      ]
+    },
+    {
+      "stem": "The author most likely mentions that smallpox infected only people in order to:",
+      "choices": [
+        "help explain why the disease could be eradicated.",
+        "show why cowpox was more dangerous than smallpox.",
+        "explain why villages lacked electricity and supplies.",
+        "contrast smallpox with the mild illness of milkmaids."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *exposed* most nearly means:",
+      "choices": [
+        "subjected to contact with.",
+        "revealed as dishonest.",
+        "left without shelter from.",
+        "displayed for viewing."
+      ]
+    }
+  ]
+}

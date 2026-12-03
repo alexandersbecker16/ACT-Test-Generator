@@ -1,0 +1,39 @@
+{
+  "id": "eng-c-liberty-pedestal",
+  "title": "A Statue Without a Base",
+  "genre": "history",
+  "length": "short",
+  "paragraphs": [
+    "⟦U 1|For a time, the Statue of Liberty seemed to have nowhere to stand.⟧ Under the original agreement, the French would pay for the statue itself, designed by the sculptor Frédéric Auguste Bartholdi and supported by an iron framework engineered by Gustave Eiffel, while Americans would pay for the granite pedestal. Donations for the pedestal, however, ⟦U 2|was arriving⟧ slowly, and in 1885, with the finished statue already packed into crates for shipment, work on the base in New York Harbor had stalled for lack of funds.",
+    "⟦U 3|Similarly,⟧ the newspaper publisher Joseph Pulitzer stepped in. In the pages of his paper, the World, he scolded wealthy New Yorkers for failing to contribute and promised to print the name of every donor, ⟦U 4|no matter how small the gift⟧. Within months, more than 120,000 people, many of them ordinary working people and schoolchildren, had ⟦U 5|sent⟧ in coins and small bills, and the fund passed its goal of $100,000.",
+    "The statue reached New York in June 1885 aboard the French ship Isère, but it stayed in its crates until the base was ready. The pedestal was completed the following year, and on October 28, 1886, President Grover Cleveland presided over the statue’s dedication. The monument that greeted generations of arriving immigrants had been paid for, in large part, by people of modest means."
+  ],
+  "questions": [
+    {"stem": "Given that all the choices are accurate, which one best introduces the paragraph’s main idea?",
+     "choices": ["NO CHANGE",
+                 "Bartholdi was born in Colmar, France, in 1834.",
+                 "The statue’s copper skin has turned green over the years.",
+                 "The statue holds a tablet in its left hand."],
+     "answer": 0, "category": "POW",
+     "explanation": "The paragraph explains how a lack of money for the pedestal stalled the project, which this sentence introduces."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "were arriving", "has arrived", "arrives"],
+     "answer": 1, "category": "CSE",
+     "explanation": "The plural subject donations requires the plural verb were, and the past tense matches the narration."},
+    {"stem": "Which choice provides the most logical transition at this point in the essay?",
+     "choices": ["NO CHANGE", "In other words,", "It was then that", "For instance,"],
+     "answer": 2, "category": "POW",
+     "explanation": "Pulitzer acted in response to the stalled project, so a transition marking that moment in time is logical."},
+    {"stem": "The writer is considering revising the underlined portion to “regardless of the size of the amount of money given in the gift”. Should the writer make this revision?",
+     "choices": ["Yes, because it explains more precisely what kind of gifts were accepted.",
+                 "Yes, because it emphasizes that Pulitzer wanted mainly large donations.",
+                 "No, because it shifts the focus from the donors to Pulitzer’s newspaper.",
+                 "No, because it is wordier than the original and adds no new information."],
+     "answer": 3, "category": "KLA",
+     "explanation": "The revision repeats the idea of a gift’s amount several times without adding meaning."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "sended", "send", "sending"],
+     "answer": 0, "category": "CSE",
+     "explanation": "The past perfect had sent uses the correct past participle of send."}
+  ]
+}

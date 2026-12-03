@@ -1,0 +1,33 @@
+{
+  "id": "eng-g-volleyball-holyoke",
+  "title": "A Gentler Game for Holyoke",
+  "genre": "narrative",
+  "length": "short",
+  "paragraphs": [
+    "Every Thursday night I play in a recreational volleyball league at our community center, and for years I never wondered where the game came from. Then a teammate mentioned, between sets, that volleyball had been invented in Massachusetts only a few years after basketball and only a few miles from the gym where basketball began.",
+    "The inventor was William G. Morgan, the physical director of the YMCA in Holyoke. In 1895 he noticed that many of the businessmen ⟦U 1|whom⟧ attended his classes found basketball too rough and too tiring. ⟦BOX 2⟧ He wanted a game that ⟦U 3|wouldn’t totally wreck⟧ middle-aged players yet would still keep them moving. His solution was to borrow a tennis net, raise it above the players’ heads, and have two teams bat a ball back and forth across it. He called the game Mintonette.",
+    "The name did not last. The following year, Morgan’s players ⟦U 4|demonstrates⟧ the game at a conference in Springfield, and an observer named Alfred Halstead remarked that the whole point seemed to be volleying the ball over the net. He proposed calling it volley ball, and eventually the two words merged into one.",
+    "⟦U 5|Last Thursday, as I sent a serve over the net, I thought of those weary businessmen in Holyoke, who wanted nothing more than a gentler way to stay in shape.⟧"
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "which", "who", "whose"], "answer": 2, "category": "CSE",
+     "explanation": "The subject pronoun “who” is needed because it is the subject of the verb “attended.”"},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "Morgan had trained at the YMCA school in Springfield, where he had met James Naismith, the inventor of basketball.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["Yes, because it connects Morgan to the inventor of the very game his businessmen found too strenuous.", "Yes, because it explains why the businessmen disliked basketball.", "No, because it contradicts the teammate’s claim about where basketball began.", "No, because it shifts the focus to Naismith’s later career."],
+     "answer": 0, "category": "POW",
+     "explanation": "The sentence links Morgan to basketball’s inventor, reinforcing the teammate’s remark and the comparison between the two games."},
+    {"stem": "Which choice most effectively maintains the essay’s tone?",
+     "choices": ["NO CHANGE", "would not exhaust", "wouldn’t wipe out", "wouldn’t beat up on"], "answer": 1, "category": "KLA",
+     "explanation": "“Would not exhaust” is precise and fits the essay’s reflective, moderately formal voice; the others are slangy."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "demonstrating", "have demonstrated", "demonstrated"], "answer": 3, "category": "CSE",
+     "explanation": "The past-tense “demonstrated” fits “the following year” and is parallel with “remarked” and “proposed.”"},
+    {"stem": "Given that all the choices are accurate, which one best concludes the essay by connecting the history to the narrator’s own experience?",
+     "choices": ["NO CHANGE", "Volleyball became an Olympic sport in 1964.", "Many leagues now play volleyball on sand as well as indoors.", "Basketball, meanwhile, continued to grow more popular."],
+     "answer": 0, "category": "POW",
+     "explanation": "Only this sentence returns to the narrator’s Thursday games and ties them to Morgan’s original players."}
+  ]
+}

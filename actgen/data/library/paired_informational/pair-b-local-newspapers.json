@@ -1,0 +1,101 @@
+{
+  "id": "pair-b-local-newspapers",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "intro": "Passage A is adapted from an article about the decline of local newspapers in the United States. Passage B is adapted from a personal essay by a woman settling her grandmother’s estate. Both passages were written for this practice test.",
+  "paragraphs": [
+    "For most of the twentieth century, nearly every American county seat supported at least one newspaper, and many small towns sustained a weekly that recorded council meetings, high school games, births, and deaths with dogged regularity. That landscape has changed with startling speed, and the change has been felt most acutely in places where a single paper once served as the only regular witness to public life. According to researchers at Northwestern University, the United States lost close to a third of its newspapers between 2005 and 2023, and closures continued at a pace of more than two each week.",
+    "The causes were largely economic, and they took hold years before most readers noticed that their paper had grown thinner. Classified advertising, once a dependable source of revenue, migrated to free websites in the early years of the internet, and display advertising later followed readers to search engines and social media platforms. As revenue shrank, owners cut staff, and the number of people employed in newspaper newsrooms fell by more than half between 2008 and 2020, leaving many surviving papers with only a reporter or two.",
+    "Scholars have adopted the term “news desert” to describe a community with no reliable local source of news, and the phrase is now common in discussions of the problem. Such places are disproportionately rural and poor, but deserts have also appeared in suburbs, where regional dailies that once covered dozens of municipalities have retreated to their largest cities. Researchers at the University of North Carolina, led by Penelope Muse Abernathy, did much to map these areas, documenting hundreds of counties with only one paper and some with none at all.",
+    "The consequences extend well beyond the loss of a familiar morning habit, and economists and political scientists have begun to measure them. A widely cited study by a team of finance scholars found that after a local newspaper closed, the costs that nearby governments paid to borrow money through municipal bonds tended to rise. The likely explanation is that lenders could no longer count on reporters to scrutinize public spending and expose waste. Other researchers have found that when a local paper disappears, fewer candidates run for office and voters become more likely to choose candidates strictly along party lines.",
+    "Communities have responded with a variety of experiments, including nonprofit newsrooms supported by donations and foundations, digital start-ups, and partnerships with public radio stations. None of these models has yet replaced the coverage that was lost, and many depend on philanthropy that may prove fickle. What the research makes clear is that a local newspaper performs a civic function that is easy to overlook until it is gone, since no one notices the meetings that are no longer attended by a reporter.",
+    "My grandmother died in March, and in May I drove back to the house she had lived in for fifty-four years to help my uncles empty it before the sale. Most of what we found was what one expects to find, such as winter coats, jars of buttons, and receipts for appliances long since thrown away. But in the hall closet, behind the vacuum cleaner, were eleven shoeboxes filled with newspaper clippings, each one trimmed neatly and dated in her slanted handwriting.",
+    "Every clipping came from the Ridgeway Courier, the weekly that had served our county until it printed its last issue four years earlier. I had assumed that my grandmother saved only the important things, such as announcements of weddings and my grandfather’s obituary, and those were there. But most of the boxes held items so small that I laughed out loud when I first read them. There were honor rolls listing my mother in the seventh grade, a report on a church bake sale, and a paragraph noting that I had won a blue ribbon for a rabbit at the county fair, an event I had entirely forgotten.",
+    "I sat on the closet floor for most of the afternoon reading them, and somewhere in the third box I stopped laughing. The paper had noticed us, steadily and without condescension, in a way that nothing has noticed my family since its presses went quiet. Someone in that cramped office on Main Street had decided, every week for decades, that a spelling bee and the retirement of a school janitor deserved a few inches of print. No website will ever report the bake sale, and no algorithm will remember the rabbit or the child who raised it.",
+    "My uncles wanted to recycle the boxes, and I understood why, but I loaded all eleven into the trunk of my car instead. Before I left town, I stood for a minute outside the Courier’s old building, where a nail salon now occupies the front room and the window still shows, faintly, the ghost of the paper’s painted name. I do not yet know what I will do with them, and I suspect I kept them less for my grandmother than for the town, whose ordinary history now exists mainly in closets like hers."
+  ],
+  "pair_split": 5,
+  "questions": [
+    {
+      "stem": "According to Passage A, one early cause of newspapers’ financial decline was that:",
+      "choices": [
+        "classified advertising moved to free websites.",
+        "readers stopped trusting local government coverage.",
+        "public radio stations began competing for subscribers.",
+        "county governments stopped publishing legal notices."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *bonds* most nearly means:",
+      "choices": [
+        "debt certificates sold to raise money.",
+        "emotional attachments.",
+        "chains or restraints.",
+        "promises of good behavior."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures the findings of researchers who have studied newspaper closures?",
+      "choices": [
+        "Communities that lose a paper face civic and financial costs.",
+        "Communities that lose a paper soon get a nonprofit newsroom.",
+        "Closures affect only rural and poor communities.",
+        "Closures barely affect how local governments operate."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as the kind of clipping that most surprised her?",
+      "choices": [
+        "Brief reports of minor events, like a bake sale",
+        "Her grandfather’s obituary",
+        "Announcements of family weddings",
+        "Coverage of the newspaper’s final issue"
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that:",
+      "choices": [
+        "the author now values the paper’s unreplaced coverage of ordinary lives.",
+        "the author tired of the clippings after two boxes.",
+        "the author thinks websites cover local events better.",
+        "the author was embarrassed to appear in the paper."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the author’s grandmother:",
+      "choices": [
+        "valued the paper’s coverage of small community events.",
+        "worked as a reporter for the Ridgeway Courier.",
+        "wanted the clippings recycled after her death.",
+        "saved only clippings about her own family."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "one family’s tie to a vanished local paper.",
+        "the economic forces behind newspaper closures.",
+        "research on closures’ effects on elections and borrowing.",
+        "new organizations trying to replace newspapers."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "Clippings saved by a reader over many years",
+        "Small-town papers’ coverage of births and deaths",
+        "A newspaper that has stopped publishing",
+        "A reference to online sources of information"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "losing a local newspaper leaves gaps not easily filled.",
+        "local newspapers should be funded entirely by philanthropy.",
+        "most local newspapers closed because of poor reporting.",
+        "online sources have fully replaced small-town weeklies’ coverage."
+      ]
+    }
+  ]
+}

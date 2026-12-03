@@ -1,0 +1,72 @@
+{
+  "id": "hum-c-kindergarten",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "topic": "kindergarten",
+  "intro": "This passage, adapted from a history of American education, was written for this practice test.",
+  "paragraphs": [
+    "In 1876, at the great Centennial Exposition in Philadelphia, a woman named Anna Wright examined a display of wooden blocks, colored paper, and small geometric shapes and decided to buy a set for her young son. The boy, Frank Lloyd Wright, would grow up to become the most famous American architect of his century, and decades later he wrote that the smooth maple blocks of his childhood were still in his fingers. The objects his mother purchased were not ordinary toys but the carefully sequenced teaching materials of a German educator who had died more than twenty years earlier. Their presence at a national fair suggests how far his ideas had already traveled.",
+    "That educator, Friedrich Fröbel, believed that very young children learned best through guided play rather than through memorization, an idea that sounded far stranger in the early nineteenth century than it does now. In 1837 he opened an institution for small children in the town of Bad Blankenburg, and a few years later he gave it the name Kindergarten, a garden of children. The name expressed his conviction that a teacher should resemble a gardener, tending growth that was already present in the child instead of forcing knowledge into an empty vessel. Songs, games, and gardening were part of the daily routine, and mothers were encouraged to learn the methods so they could continue them at home.",
+    "Fröbel’s materials, which he called gifts, were arranged in a deliberate order. The first consisted of soft balls of colored yarn, and later gifts introduced a wooden sphere, cube, and cylinder, followed by blocks that could be divided and recombined into patterns, buildings, and abstract designs. Each set built on the one before it, much as the letters of an alphabet must be learned before words can be spelled, and Fröbel hoped that children handling them would sense the order underlying the natural world.",
+    "I remember almost nothing of my own kindergarten year except a wooden block corner and the unmistakable pleasure of building a tower taller than I was before knocking it down. When I first read about Fröbel, I was surprised to discover that this half-forgotten room had been the product of a philosophy rather than an accident of furniture. I found myself wondering how many of the habits of attention I later relied upon had begun there, in an activity that no adult at the time would have dignified with the word lesson.",
+    "The kindergarten did not spread without resistance. In 1851 the Prussian government banned kindergartens, apparently regarding the movement as suspect on religious and political grounds, and the ban was not lifted until 1860. In the meantime, German teachers who had trained in Fröbel’s methods carried them abroad, and many of them settled among the large communities of German immigrants in the United States, where their schools attracted the attention of American reformers. Some of these reformers saw the kindergarten as a way to help the children of poor and immigrant families, who often lived in crowded neighborhoods with few safe places to play.",
+    "The American story proceeded in three notable steps. In 1856 Margarethe Schurz, who had studied Fröbel’s ideas in Germany, began teaching a small group of children in German at her home in Watertown, Wisconsin, and her school is generally regarded as the first kindergarten in the country. In 1860 the Boston reformer Elizabeth Peabody opened the first English-language kindergarten in the United States and spent much of her later life promoting the idea through lectures and writing. Then, in 1873, Susan Blow opened the first successful public school kindergarten in St. Louis, with the support of the city’s superintendent of schools, demonstrating that the institution could be part of a free public system rather than a private luxury. Within a generation, cities across the country had followed her example.",
+    "Over the following decades the kindergarten became so ordinary in American life that its radical origins were largely forgotten. Later educators often criticized Fröbel’s gifts as rigid and mystical, and many classrooms replaced them with freer forms of play, yet his central claim, that play is a serious form of learning, survived the abandonment of his particular methods. The blocks in Anna Wright’s parcel, in that sense, were less important than the conviction they carried, which was that the youngest students deserved an education designed specifically for them."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "describe the origins of kindergarten and its spread to America.",
+      "argue that Fröbel’s gifts should return to modern classrooms.",
+      "explain how Frank Lloyd Wright became an architect.",
+      "compare German and American public school funding."
+    ]},
+    {"stem": "The main point of the third paragraph is that:", "choices": [
+      "Fröbel designed his gifts as a carefully ordered sequence.",
+      "Fröbel’s gifts were sold mainly as decorative toys.",
+      "children chose freely among Fröbel’s gifts in any order.",
+      "Fröbel invented the alphabet blocks used in schools."
+    ]},
+    {"stem": "It can reasonably be inferred from the passage that Fröbel would have rejected teaching that:", "choices": [
+      "required small children mainly to memorize facts.",
+      "allowed children to build with wooden blocks.",
+      "took place in a garden or outdoor setting.",
+      "introduced shapes before more complex designs."
+    ]},
+    {"stem": "The information in paragraph 6 primarily functions to:", "choices": [
+      "outline key stages in the kindergarten’s American development.",
+      "explain why the Prussian government banned kindergartens.",
+      "describe the contents of Fröbel’s later gifts.",
+      "criticize Peabody’s lectures on early education."
+    ]},
+    {"stem": "The fourth paragraph differs from the rest of the passage in that it:", "choices": [
+      "recalls the author’s own early school experience.",
+      "describes the materials Fröbel called gifts.",
+      "explains the meaning of the word kindergarten.",
+      "presents criticism of Fröbel by later educators."
+    ]},
+    {"stem": "According to the passage, the first successful public school kindergarten was opened by:", "choices": [
+      "Susan Blow in St. Louis.",
+      "Elizabeth Peabody in Boston.",
+      "Margarethe Schurz in Watertown.",
+      "Anna Wright in Philadelphia."
+    ]},
+    {"stem": "In the passage, the author compares the order of Fröbel’s gifts to:", "choices": [
+      "the letters of an alphabet learned before words.",
+      "a tower of blocks knocked down by a child.",
+      "a gardener tending plants in a garden.",
+      "an empty vessel filled with knowledge."
+    ]},
+    {"stem": "The author most likely mentions Frank Lloyd Wright’s memory of the maple blocks in order to:", "choices": [
+      "suggest the lasting impression Fröbel’s materials could make.",
+      "prove that Wright attended Fröbel’s school in Germany.",
+      "explain why the Centennial Exposition was held.",
+      "show that the gifts were too difficult for children."
+    ]},
+    {"stem": "As it is used in paragraph 5, the word *suspect* most nearly means:", "choices": [
+      "questionable.",
+      "accused of a crime.",
+      "likely to happen.",
+      "imagined."
+    ]}
+  ]
+}

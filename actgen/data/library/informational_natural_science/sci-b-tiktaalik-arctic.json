@@ -1,0 +1,100 @@
+{
+  "id": "sci-b-tiktaalik-arctic",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage was written for this practice test. It follows the search for a fossil linking fishes and four-legged animals.",
+  "paragraphs": [
+    "The rocks that Neil Shubin and his colleagues decided to search were not selected because anyone had found a promising bone in them. They were selected on paper, through a chain of reasoning that began with a conspicuous gap in the fossil record. By the late 1990s paleontologists knew of fishes from about 385 million years ago that possessed some features of limbed animals. They also knew of early tetrapods, or four-legged vertebrates, from about 365 million years ago that retained features of fishes, but they had remarkably little from the interval between.",
+    "The team’s logic, as Shubin later described it, had three components. If the transition occurred between those two dates, then rocks approximately 375 million years old were the place to look, and if the creatures inhabited shallow streams, as the known fossils implied, then the rocks should be sediments deposited by rivers rather than by deep oceans. Finally, the rocks had to be exposed at the surface instead of buried beneath soil, vegetation, or cities. A geological map in an introductory textbook directed them toward an improbable destination, the Canadian Arctic, where such rocks lie bare across enormous stretches of treeless terrain.",
+    "Fieldwork there is an education in patience and logistics. The working season lasts only a few weeks in July and early August, when the sun never sets and the snow has temporarily retreated. Supplies, tents, and researchers must be delivered by small aircraft, and the team carried a rifle as protection against polar bears. The first expedition, in 1999, produced mostly fragments, and the summers that followed yielded plenty of fossil fishes but nothing resembling the creature the team was seeking.",
+    "In July 2004, on Ellesmere Island in the territory of Nunavut, the persistence was finally rewarded. At a site that had yielded promising fragments in an earlier season, a team member noticed a flat snout protruding from the rock. Over the following months, technicians chipped away the surrounding stone grain by grain, and an animal emerged that was neither entirely fish nor entirely tetrapod. The team eventually recovered several specimens of the creature, and in 2006 they described it formally in the scientific journal Nature.",
+    "Its anatomy amounts to a catalog of intermediate features. The animal had scales, fins, and gills like a fish, yet it also had a flattened head with eyes positioned on top, somewhat like a crocodile. It possessed a genuine neck, because its skull was not fused to its shoulder bones, along with sturdy ribs that may have helped support its body out of water. Most revealing were its front fins, which contained bones corresponding to the upper arm, forearm, and parts of the wrist, so the creature could probably prop itself up on a stream bottom, much as a person does a push-up.",
+    "The researchers named the animal Tiktaalik, an Inuktitut word for a large freshwater fish, after consulting elders in Nunavut, where Inuktitut is spoken. The choice acknowledged that the fossil had come from Inuit land, a gesture reflecting a growing expectation that scientists working far from home should respect the people who live there.",
+    "Shubin and his colleagues have never presented Tiktaalik as the direct ancestor of all later land animals. In 2010, moreover, fossilized trackways reported from Poland, apparently made by limbed animals millions of years before Tiktaalik lived, showed that the transition was more tangled than any single sequence. What the discovery demonstrated most clearly was the predictive power of evolutionary reasoning. The team had asked what age and type of rock should contain an intermediate creature, traveled there, and found one, treating the fossil record less like a jumbled attic than like a calendar whose pages could be turned to the appropriate month."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the presence of sturdy ribs in Tiktaalik relate to the idea that the animal could support its body out of water?",
+      "choices": [
+        "The ribs confirm the idea.",
+        "The ribs suggest the idea is accurate.",
+        "The ribs support the idea in some ways but not others.",
+        "The ribs do not support the idea."
+      ],
+      "fixed": true,
+      "answer": 1
+    },
+    {
+      "stem": "Which of the following statements best summarizes the team’s reasoning as it is presented in the second paragraph?",
+      "choices": [
+        "The team sought exposed river sediments about 375 million years old.",
+        "The team searched where others had found a promising bone.",
+        "The team chose deep-ocean sediments for the earliest tetrapods.",
+        "The team sought rocks about 365 million years old."
+      ]
+    },
+    {
+      "stem": "The main purpose of the third paragraph is to:",
+      "choices": [
+        "describe hard Arctic fieldwork and the early lack of success.",
+        "explain why the team chose rocks of that age.",
+        "describe the anatomy of the animal found.",
+        "explain how the team named its discovery."
+      ]
+    },
+    {
+      "stem": "According to the passage, the first part of Tiktaalik that a team member noticed was:",
+      "choices": [
+        "a flat snout protruding from the rock.",
+        "a set of fossilized footprints.",
+        "a front fin containing wrist bones.",
+        "a scattered collection of scales."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 1 that the rocks were selected on paper mainly serves to:",
+      "choices": [
+        "stress that reasoning, not a lucky find, guided the search.",
+        "show that the team relied on maps, not fieldwork.",
+        "explain why the first expedition found only fragments.",
+        "criticize others for ignoring the Canadian Arctic."
+      ]
+    },
+    {
+      "stem": "According to the passage, Tiktaalik had a genuine neck because:",
+      "choices": [
+        "its skull was not fused to its shoulders.",
+        "its eyes sat on top of its head.",
+        "its front fins contained wrist-like bones.",
+        "its ribs could support its body."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that trackways in Poland were apparently made by limbed animals millions of years before Tiktaalik lived provides support for the claim that:",
+      "choices": [
+        "the transition to tetrapods was more tangled than one sequence.",
+        "Tiktaalik was the ancestor of all later land animals.",
+        "only the Canadian Arctic holds fossils of the transition.",
+        "rocks about 375 million years old hold the oldest tetrapods."
+      ]
+    },
+    {
+      "stem": "According to the passage, the name Tiktaalik comes from an Inuktitut word for:",
+      "choices": [
+        "a large freshwater fish.",
+        "a polar bear.",
+        "a creature that walks out of the water.",
+        "the summer sun that never sets."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “a calendar whose pages could be turned” (paragraph 7) is most likely meant to be read:",
+      "choices": [
+        "figuratively; it conveys that dated rocks reveal particular eras.",
+        "figuratively; it implies the team worked only certain months.",
+        "literally; it refers to the team’s Arctic summer schedule.",
+        "literally; it describes rock layers peeling apart like paper."
+      ]
+    }
+  ]
+}

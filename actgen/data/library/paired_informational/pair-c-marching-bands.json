@@ -1,0 +1,101 @@
+{
+  "id": "pair-c-marching-bands",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "topic": "marching bands",
+  "intro": "Passage A is adapted from an article about the history of marching bands in the United States. Passage B is adapted from an essay by a man who lives near a high school practice field. Both passages were written for this practice test.",
+  "paragraphs": [
+    "The marching band descends from the military, where drums and fifes once relayed commands across noisy battlefields and kept columns of soldiers moving at a common pace. By the late nineteenth century, however, military bands in the United States had become as much a form of public entertainment as a practical instrument of war, performing at parades, holiday celebrations, and summer concerts in town squares. No figure did more to accomplish that transformation than John Philip Sousa, who led the United States Marine Band from 1880 to 1892 before forming a civilian band of his own that toured the country and the world.",
+    "Sousa composed more than a hundred marches, among them “The Stars and Stripes Forever,” which Congress designated the national march of the United States in 1987. He also left a mark on the instruments themselves. Seeking a bass instrument that was easier to carry than the ordinary tuba and that could project its sound over the heads of the other musicians, he encouraged the development of a large brass horn that wrapped around the player’s body and opened above the head, and the Philadelphia instrument maker J. W. Pepper produced the first version in the 1890s. The instrument, which was named the sousaphone in his honor, became a standard feature of bands that perform while moving.",
+    "The tradition took its distinctively American form on college football fields. In 1907 the band at Purdue University broke from the rigid ranks inherited from military drill and arranged its members into a block letter “P,” generally regarded as the first formation of its kind. At the University of Illinois, Albert Austin Harding, who directed the band for more than four decades beginning in 1905, developed elaborate arrangements and field shows that were widely imitated, and halftime performances gradually became spectacles that some spectators valued as highly as the games themselves.",
+    "Today, tens of thousands of high schools and colleges field marching bands, and many compete in regional and national contests judged on musical precision, visual design, and the coordination of hundreds of moving performers. The discipline required is considerable, and it is not always visible to audiences in the stands. Members commonly attend summer camps and practice for many hours each week, learning to play demanding music while following precisely charted paths across a field marked in yards. Directors and former members often describe the result in terms that go beyond music, citing the habits of punctuality, cooperation, and accountability that such rehearsal instills.",
+    "My kitchen window looks across a chain-link fence onto the practice field of the high school at the end of our street, and from the second week of August until the first frost, the marching band arrives there every weekday at four o’clock. I did not choose the house for this view. For the first year, in fact, I regarded the band as a nuisance, a cloud of brass that drifted through the screens and interrupted the radio news at precisely the moment I wanted to hear it.",
+    "This fall I have started watching instead of merely enduring it, and what I see is mostly not music at all, at least not in the sense I had always understood the word. The students spend long stretches standing in silence on numbered spots painted in the grass, while a director on a tall ladder calls out corrections through a megaphone. A trombonist is half a step too far left; the whole section walks back to its starting marks. A small girl with a drum strapped to her chest is told to keep her chin up, and she keeps it up for the remaining hour, even when the director has long since turned his attention elsewhere.",
+    "Yesterday the rehearsal went badly, as rehearsals apparently often do in the weeks before the first competition: a storm was coming, the light had turned yellow, and one line of clarinets kept colliding with the trumpets at the same corner of a curving figure. Each time, they stopped, retreated, and tried again. On the eighth attempt the two lines slid past each other cleanly, and a shout went up from the entire field, from students who had not even been involved, the kind of cheer I associate with a winning touchdown.",
+    "I still do not care much for the music they are learning. But I have begun to think that the field behind my house is one of the few places I know where a hundred teenagers practice, every day, at being exactly where other people need them to be."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, the Purdue University band in 1907 was the first to:",
+      "choices": [
+        "arrange its members into a letter formation.",
+        "perform marches composed by John Philip Sousa.",
+        "play the sousaphone at a football game.",
+        "compete in a national marching contest."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *field* most nearly means:",
+      "choices": [
+        "put forward.",
+        "catch.",
+        "respond to.",
+        "plow."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures John Philip Sousa’s importance to marching bands?",
+      "choices": [
+        "He shaped both their music and their instruments.",
+        "He invented the halftime show at the University of Illinois.",
+        "He ended the use of bands in the military.",
+        "He built the first sousaphone in his own workshop."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as evidence of the students’ discipline?",
+      "choices": [
+        "A drummer keeps her chin up after the director looks away.",
+        "The band rehearses until the first frost.",
+        "A storm turns the evening light yellow.",
+        "The director climbs a ladder with a megaphone."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that:",
+      "choices": [
+        "the whole band celebrated when a difficult maneuver finally worked.",
+        "the rehearsal was canceled because a storm was approaching.",
+        "the clarinets were moved to a different part of the formation.",
+        "the football team cheered the band from the sidelines."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the author’s opinion of the band has changed because he:",
+      "choices": [
+        "now pays attention to the students’ effort rather than their sound.",
+        "has grown to enjoy the music they are learning.",
+        "has a child who recently joined the band.",
+        "no longer listens to the radio news at four o’clock."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "ordinary practice sessions observed from nearby.",
+        "the military origins of marching music.",
+        "the invention of a new brass instrument.",
+        "the history of college halftime performances."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A neighbor who first found the band annoying",
+        "Long hours of practice by student members",
+        "Performers following charted paths across a field",
+        "A comparison between band shows and football"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "marching band teaches more than music alone.",
+        "Sousa’s marches remain the best band music.",
+        "competitions place too much pressure on students.",
+        "halftime shows matter more than football games."
+      ]
+    }
+  ]
+}

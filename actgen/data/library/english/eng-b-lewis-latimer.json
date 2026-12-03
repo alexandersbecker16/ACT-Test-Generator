@@ -1,0 +1,32 @@
+{
+  "id": "eng-b-lewis-latimer",
+  "title": "The Draftsman of the Electric Age",
+  "genre": "profile",
+  "length": "short",
+  "paragraphs": [
+    "Lewis Latimer was born in 1848 in Chelsea, Massachusetts, ⟦U 1|to parents whom⟧ had escaped from slavery in Virginia several years earlier. His father’s arrest in Boston in 1842, and the public campaign that secured his freedom, had made the family’s name familiar to the city’s abolitionists. After serving in the Union Navy during the Civil War, Latimer took a job as an office boy at a Boston patent law firm, where he studied the draftsmen at their desks and taught himself to produce precise technical drawings. ⟦U 2|In contrast,⟧ he became the firm’s head draftsman.",
+    "In 1876, Latimer ⟦U 3|drew and sketched the drawings⟧ for Alexander Graham Bell’s telephone patent, one of the most valuable patents ever issued. He later joined the U.S. Electric Lighting Company, a rival of Thomas Edison’s, and in 1882 he ⟦U 4|patents⟧ an improved method of manufacturing the carbon filaments that glowed inside early light bulbs. In 1884, he went to work for Edison himself, and in 1890 he published a practical guide to incandescent lighting. He eventually became a member of the Edison Pioneers, a group of the inventor’s earliest associates.",
+    "⟦U 5|From a Boston drafting room to the glowing bulbs of a new electric age, Latimer’s skill helped shape two of the era’s defining inventions.⟧"
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "to parents which", "to parents who", "to parent’s who"], "answer": 2, "category": "CSE",
+     "explanation": "The subject pronoun “who” is needed because it is the subject of the verb “had escaped.”"},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "Eventually,", "Likewise,", "Instead,"], "answer": 1, "category": "POW",
+     "explanation": "“Eventually” shows that Latimer’s promotion followed from years of self-teaching."},
+    {"stem": "Which choice is least redundant in context?",
+     "choices": ["NO CHANGE", "drew the drawings by sketching", "sketched and also drew the drawings", "prepared the drawings"], "answer": 3, "category": "KLA",
+     "explanation": "“Prepared the drawings” avoids repeating the idea of drawing two or three times."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "has patented", "is patenting", "patented"], "answer": 3, "category": "CSE",
+     "explanation": "The simple past “patented” matches the past-tense events of the essay and the date 1882."},
+    {"stem": "Given that all the choices are accurate, which one best concludes the essay by emphasizing the range of Latimer’s contributions?",
+     "choices": ["NO CHANGE",
+                 "Edison held more than a thousand patents during his long career.",
+                 "Latimer died in 1928.",
+                 "Boston was home to many patent law firms in the nineteenth century."],
+     "answer": 0, "category": "POW",
+     "explanation": "Only the original sentence sums up Latimer’s work on both the telephone and the electric light."}
+  ]
+}

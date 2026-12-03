@@ -1,0 +1,137 @@
+{
+  "id": "eng-g-tour-de-france",
+  "title": "A Race Built to Sell Newspapers",
+  "genre": "history",
+  "length": "long",
+  "paragraphs": [
+    "Shortly after three o’clock on the afternoon of July 1, 1903, about sixty cyclists ⟦U 1|went away⟧ from a café in Montgeron, a town just southeast of Paris. Ahead of ⟦U 2|them⟧ lay a route of roughly 2,400 kilometers that looped through Lyon, Marseille, Toulouse, Bordeaux and Nantes before returning to the capital. ⟦PT A⟧ The first Tour de France had begun.",
+    "The race had been conceived not by cycling officials but by journalists hoping to sell newspapers. ⟦PT B⟧ L’Auto, a Paris sports daily edited by Henri Desgrange, was locked in a bitter circulation battle with ⟦U 3|it’s⟧ rival, Le Vélo. One of Desgrange’s young writers, Géo Lefèvre, proposed a contest grander than anything ⟦U 4|attempted previously before⟧: a race around France itself, with the newspaper reporting every development. Desgrange worried at first that the plan was too ambitious, but he soon committed the paper to it and announced the race in L’Auto’s pages early in 1903.",
+    "The six stages were so long that riders often pedaled through the night on rough, poorly lit roads, and between stages they were allowed a day or more of rest before setting out again. ⟦PT C⟧ Maurice Garin, a former chimney sweep, ⟦U 5|won the opening stage and the overall race, he finished⟧ nearly three hours ahead of his closest rival.",
+    "⟦U 6|In contrast,⟧ the newspaper’s gamble paid off handsomely. L’Auto’s circulation rose sharply, and within about a year Le Vélo ⟦U 7|had went⟧ out of business. The race has been held nearly every summer since, interrupted only by the two world wars. ⟦PT D⟧ Even its most famous symbol recalls its commercial origins: in 1919, organizers began awarding the overall leader a jersey whose color ⟦U 8|matches⟧ the yellow paper on which L’Auto was printed. More than a century later, riders still compete for the right to wear it."
+  ],
+  "questions": [
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "pushed off",
+        "moved",
+        "got going"
+      ],
+      "answer": 1,
+      "category": "KLA",
+      "explanation": "“Pushed off” precisely describes cyclists starting a race; the other choices are vague or informal."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "they",
+        "themselves",
+        "their"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "The object of the preposition “of” requires the objective-case pronoun “them.”"
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "its’",
+        "their",
+        "its"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The singular possessive pronoun “its” refers to L’Auto; “it’s” means “it is.”"
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "previously attempted earlier",
+        "attempted before",
+        "attempted in the past previously"
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "“Attempted before” states the idea once; “previously” and “before” mean the same thing."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "won the opening stage and the overall race, finishing",
+        "won the opening stage and the overall race; finishing",
+        "won the opening stage and the overall race he finished"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The participial phrase “finishing …” avoids the comma splice and the fragment created by the other choices."
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "For example,",
+        "Meanwhile,",
+        "Ultimately,"
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The paragraph describes the final result of the newspaper’s plan, so “Ultimately” fits; nothing is being contrasted or exemplified."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "has gone",
+        "had gone",
+        "going"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "The past perfect requires the past participle “gone,” not the simple past “went.”"
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "matching",
+        "will match",
+        "matched"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The past-tense “matched” agrees with the other past-tense verbs describing L’Auto, which no longer exists."
+    },
+    {
+      "stem": "The writer wants to add the following sentence to the essay:",
+      "quote": "The ordeal proved too much for most of the field: of the roughly sixty starters, only twenty-one reached the finish.",
+      "stem_after": "The sentence would most logically be placed at:",
+      "choices": [
+        "Point A in Paragraph 1.",
+        "Point B in Paragraph 2.",
+        "Point C in Paragraph 3.",
+        "Point D in Paragraph 4."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The sentence follows the description of grueling overnight stages and comes before the account of the winner."
+    },
+    {
+      "stem": "Suppose the writer’s primary purpose had been to explain how a commercial rivalry gave rise to a famous sporting event. Would this essay accomplish that purpose?",
+      "whole": true,
+      "choices": [
+        "Yes, because it shows that the Tour de France was created to help L’Auto win its circulation battle with Le Vélo.",
+        "Yes, because it focuses on the training methods of early professional cyclists.",
+        "No, because it is mainly a profile of the winner, Maurice Garin.",
+        "No, because it does not explain why the race was first organized."
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "The essay explains that the race began as a newspaper’s scheme to defeat a rival, which matches that purpose."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "eng-d-pozole",
+  "title": "Until It Smells Right",
+  "genre": "narrative",
+  "length": "short",
+  "paragraphs": [
+    "My father never wrote down his recipe for pozole. He cooked it every New Year’s Day in a dented enamel pot, ⟦U 1|measuring nothing tasting everything,⟧ and whenever I asked how much oregano to add, he would shrug and say, “Until it smells right.” The year I turned twenty, a new job took him across the country, and on the first New Year’s without him, I decided to make the pozole myself. I invited four friends, bought twice the pork I needed, and assumed that years of watching him would be enough.",
+    "⟦U 2|Similarly,⟧ the attempt went badly. The hominy was chalky, the broth was thin and watery, and ⟦U 3|I had somehow burned the chiles⟧. Standing over the stove at nine o’clock at night, I called my father in a panic. For nearly an hour he talked me through ⟦U 4|it, though he⟧ could not see the pot and kept insisting, to my mounting frustration, that I simply lean over it and breathe. I added garlic, then salt, then a fistful of oregano rubbed between my palms the way I had watched him do a hundred times. ⟦U 5|Eventually, I turned down the heat and let the pot simmer.⟧"
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "measuring nothing, tasting, everything,", "measuring nothing, tasting everything,", "measuring, nothing tasting everything,"],
+     "answer": 2, "category": "CSE",
+     "explanation": "A comma is needed between the two parallel participial phrases “measuring nothing” and “tasting everything.”"},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "Predictably,", "For instance,", "Meanwhile,"],
+     "answer": 1, "category": "POW",
+     "explanation": "Since the narrator had no written recipe, it was predictable that the first attempt would fail."},
+    {"stem": "Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?",
+     "choices": ["NO CHANGE", "burning the chiles had happened", "the chiles, which I had burned", "the chiles were scorched"],
+     "answer": 3, "category": "KLA",
+     "explanation": "“The chiles were scorched” matches the pattern “the hominy was…, the broth was….”"},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "it; though he", "it. Though he", "it though, he"],
+     "answer": 0, "category": "CSE",
+     "explanation": "A comma correctly separates the main clause from the dependent clause beginning with “though.”"},
+    {"stem": "Given that all the choices are accurate, which one best concludes the essay by connecting the narrator’s success to the father’s advice?",
+     "choices": ["Eventually, I turned down the heat and let the pot simmer.",
+                 "Near midnight, the kitchen finally smelled the way it always had, and I understood that he had given me the only measurement that mattered.",
+                 "Pozole is a traditional Mexican stew made with hominy and chiles.",
+                 "My roommates said they would have been happy with pizza anyway."],
+     "answer": 1, "category": "POW",
+     "explanation": "This choice shows the pozole succeeding by smell, echoing the father’s advice “Until it smells right.”"}
+  ]
+}

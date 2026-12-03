@@ -1,0 +1,102 @@
+{
+  "id": "sci-a-lichen-partners",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "intro": "This passage, “Three’s Company,” was written for this practice test.",
+  "paragraphs": [
+    "Lichens are easy to overlook: orange crusts on a gravestone, gray-green tufts dangling from a fir branch, pale rosettes spreading slowly across a boulder whose surface they gradually crumble into soil. Yet for a century and a half these modest growths have stood at the center of an argument about what an individual organism actually is. The dispute flared in the nineteenth century, seemed settled for roughly a hundred years, and was reopened in 2016 by a discovery made in the forests of Montana.",
+    "For much of the nineteenth century, botanists classified lichens as a distinctive group of plants, naming hundreds of species and describing their structures in loving detail. In 1867 the Swiss botanist Simon Schwendener proposed a startling alternative based on thin slices examined under the microscope. A lichen, he argued, is not a single organism at all but a fungus that has captured colonies of algae, simple organisms capable of photosynthesis, and holds them within a tangle of fungal threads. He described the arrangement in harsh terms, casting the fungus as a master and the algae as captives forced to labor on its behalf.",
+    "Many leading lichen specialists were outraged. The Finnish lichenologist William Nylander, among the most influential, rejected the idea scornfully, and others insisted that two unrelated organisms could never produce the consistent, recognizable forms by which lichen species were identified. Their resistance was not simply stubbornness, because the proposal threatened the very foundation of their discipline. If lichens were merely fungi with algae inside, then lichenology was no longer a separate science but a minor branch of the study of fungi.",
+    "The evidence nonetheless accumulated as researchers showed that the algae inside lichens could be isolated and grown on their own. In 1877 the German botanist Albert Bernhard Frank, looking for a neutral word that implied neither master nor servant, introduced a term for organisms living together that soon gave rise to “symbiosis.” By the early twentieth century the dual hypothesis had become textbook orthodoxy, and the relationship was usually described as a fair trade. The fungus supplies shelter, anchorage, and a structure that captures water and minerals, while the photosynthetic partner, which may be a green alga or a cyanobacterium, supplies sugars made from sunlight.",
+    "That two-part picture held until Toby Spribille, a lichenologist then at the University of Montana, began puzzling over two lichens that hang as hairlike tufts from trees in the northern Rockies. One is yellowish because it produces vulpinic acid, a bitter and toxic compound, while the other lacks the chemical entirely. Yet genetic studies had found that the two shared the same fungus and the same alga. Searching the active genes of both lichens, Spribille and his colleagues detected a third organism, a yeast only distantly related to the main lichen fungus, and it was far more abundant in the yellow lichen than in the plain one.",
+    "The yeast had escaped notice for a simple reason. Its cells are embedded in the cortex, the tough outer skin of the lichen, where they are hard to distinguish from the surrounding fungal threads, and the standard genetic tests used to identify the main fungus were not designed to detect it. Once the researchers knew what to look for, they found related yeasts in lichens collected on six continents. The third partner, in other words, was not a local oddity but a widespread and probably ancient member of the partnership.",
+    "The finding did not overturn Schwendener so much as extend him, but it revived the deepest question of his era. The yeast’s exact role remains uncertain, although its abundance in the yellow lichen raises the possibility that it helps produce vulpinic acid. Researchers are also cataloging the bacteria that live within many lichens, and some biologists now argue that a lichen is better understood as a small ecosystem with a recognizable shape than as a single organism. That view would have baffled the botanists of the 1860s, who were still struggling to accept that a lichen had more than one member."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the 2016 discovery of yeasts in lichen cortexes relate to Schwendener’s dual hypothesis?",
+      "choices": [
+        "The discovery confirms the hypothesis.",
+        "The discovery suggests the hypothesis is accurate.",
+        "The discovery supports the hypothesis in some ways but not others.",
+        "The discovery does not support the hypothesis."
+      ],
+      "fixed": true,
+      "answer": 2
+    },
+    {
+      "stem": "Which of the following statements best summarizes the response of lichen specialists to Schwendener’s proposal as it is presented in the third paragraph?",
+      "choices": [
+        "Many rejected it, partly to protect lichenology’s standing.",
+        "Most accepted it because it explained rock weathering.",
+        "They welcomed it but said the algae were in control.",
+        "They rejected it, having already found a third partner."
+      ]
+    },
+    {
+      "stem": "The main purpose of the sixth paragraph is to:",
+      "choices": [
+        "explain why the yeast went unnoticed and how common it is.",
+        "describe the chemical that colors one Montana lichen.",
+        "explain how the word symbiosis came into use.",
+        "argue that lichens should again be classed as plants."
+      ]
+    },
+    {
+      "stem": "According to the passage, Albert Bernhard Frank introduced a new term for organisms living together because he wanted a word that:",
+      "choices": [
+        "implied neither a master nor a servant.",
+        "named the yeast found in lichen cortexes.",
+        "would distinguish lichens from fungi.",
+        "repeated Schwendener’s original description of lichens."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 5 that genetic studies had found the two Montana lichens shared the same fungus and the same alga mainly serves to:",
+      "choices": [
+        "establish the puzzle that led to a third partner.",
+        "prove that the two lichens are one species.",
+        "show that Schwendener’s hypothesis was mistaken.",
+        "explain how vulpinic acid is produced."
+      ]
+    },
+    {
+      "stem": "According to the passage, in the traditional account of a lichen the photosynthetic partner provides:",
+      "choices": [
+        "sugars made from sunlight.",
+        "shelter and anchorage.",
+        "a structure that captures water and minerals.",
+        "the tough outer skin called the cortex."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that related yeasts were found in lichens collected on six continents provides support for the claim that:",
+      "choices": [
+        "the third partner is widespread, not a local oddity.",
+        "the yeast produces vulpinic acid.",
+        "lichens are small ecosystems rather than plants.",
+        "standard genetic tests were built to find the yeast."
+      ]
+    },
+    {
+      "stem": "According to the passage, the yeast was more abundant in:",
+      "choices": [
+        "the yellow lichen that produces vulpinic acid.",
+        "the lichen that lacks vulpinic acid.",
+        "lichens that grow on gravestones and boulders.",
+        "the algae isolated by nineteenth-century researchers."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “the very foundation of their discipline” (paragraph 3) is most likely meant to be read:",
+      "choices": [
+        "literally; as damage to lichenologists’ buildings.",
+        "literally; as lichens crumbling the stone they grow on.",
+        "figuratively; as a threat to lichenology as a separate field.",
+        "figuratively; as a claim that lichenologists’ arguments were weak."
+      ],
+      "fixed": true,
+      "answer": 2
+    }
+  ]
+}

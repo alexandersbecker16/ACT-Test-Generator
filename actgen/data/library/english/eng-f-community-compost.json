@@ -1,0 +1,30 @@
+{
+  "id": "eng-f-community-compost",
+  "title": "A Lot Full of Scraps",
+  "genre": "argument",
+  "length": "short",
+  "paragraphs": [
+    "A surprising share of what my household throws away each week is food: coffee grounds, onion skins, the stale heel of a loaf that nobody wanted. Buried in a landfill, those scraps break down without oxygen and release methane, a gas that traps far more heat than carbon dioxide ⟦U 1|do⟧. Our town should open a community composting site, and it should begin with a single vacant lot this spring.",
+    "⟦U 2|A community site would be simple and inexpensive to run.⟧ Residents would carry their scraps there in covered pails, volunteers would turn the piles every week or two, and within a few months the waste would become dark, crumbly soil ⟦U 3|that is real good for⟧ vegetable gardens and flower beds. The finished compost could be given back to the same households that supplied it, along with the town’s parks and school gardens.",
+    "Skeptics worry about odors and rodents, and those concerns are reasonable. ⟦BOX 4⟧ A well-managed pile, however, ⟦U 5|smell⟧ like damp earth rather than garbage. Towns that have opened such sites typically rely on a few trained volunteers and a simple set of posted rules. Every pail of scraps that ends up there instead of in the landfill is a small, practical gift to both the soil and the air we share."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "doing", "does", "have"], "answer": 2, "category": "CSE",
+     "explanation": "The singular subject “carbon dioxide” requires the singular verb “does.”"},
+    {"stem": "Given that all the choices are accurate, which one best introduces the paragraph’s main idea?",
+     "choices": ["NO CHANGE", "Composting has been practiced by farmers for centuries.", "Some households already compost in their own backyards.", "Vacant lots are common in many towns."], "answer": 0, "category": "POW",
+     "explanation": "The paragraph describes how easily the site would operate, which the original sentence introduces."},
+    {"stem": "Which choice most effectively maintains the essay’s tone?",
+     "choices": ["NO CHANGE", "that is awesome for", "that is super great for", "that enriches"], "answer": 3, "category": "KLA",
+     "explanation": "“That enriches” matches the essay’s clear, serious tone, while the other choices are slangy."},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "Balancing kitchen scraps with dry material such as fallen leaves keeps a pile from turning sour, and enclosed bins keep animals out.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["No, because it introduces technical details that distract from the paragraph’s argument.", "Yes, because it explains how the concerns just mentioned can be addressed.", "Yes, because it shows that composting is more complicated than the writer first suggested.", "No, because it contradicts the claim that a managed pile smells like damp earth."], "answer": 1, "category": "POW",
+     "explanation": "The sentence answers the worries about odors and rodents and prepares for the claim that a well-managed pile smells like earth."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "are smelling", "smells", "have smelled"], "answer": 2, "category": "CSE",
+     "explanation": "The singular subject “pile” requires the singular verb “smells.”"}
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "eng-a-dorothea-lange",
+  "title": "The Photographer Who Came Close",
+  "genre": "profile",
+  "length": "long",
+  "paragraphs": [
+    "Dorothea Lange was born in 1895 in Hoboken, New Jersey, and at the age of seven she contracted polio, ⟦U 1|an illness that left her⟧ with a lifelong limp. She later described the disability as perhaps the most important thing that had ever happened to her, and some biographers have argued that it made her seem unthreatening to the strangers she photographed. By her mid-twenties she had settled in San Francisco, where she ran a successful portrait studio that served many of the city’s prosperous families.",
+    "⟦U 2|For that reason,⟧ the Great Depression drew her out of the studio and into the streets. In 1933 she photographed a line of unemployed men waiting for food at a San Francisco soup kitchen, and the resulting image, “White Angel Breadline,” ⟦U 3|have come to be regarded⟧ as a powerful record of the crisis. In 1935 she was hired by a federal agency that would later become the Farm Security Administration, and her assignment was to ⟦U 4|handle⟧ the lives of farm families uprooted by drought and economic collapse. ⟦BOX 5⟧",
+    "Her best-known photograph was made in March 1936 at a camp of pea pickers in Nipomo, California. There she met Florence Owens Thompson, a thirty-two-year-old mother ⟦U 6|who’s family⟧ was stranded after the local pea crop had failed. Lange made only a few exposures in perhaps ten minutes, and one of them, which shows Thompson gazing past the camera with one hand raised to her chin, ⟦U 7|became totally the most iconic pic of the whole Depression⟧. Within days, ⟦U 8|a San Francisco newspaper published her pictures, and⟧ the government rushed food to the camp.",
+    "Six years later the War Relocation Authority hired Lange to photograph the forced removal of Japanese Americans from the West Coast. Her images were so plainly sympathetic to the people being removed that the army impounded many of them, and most went unseen by the public for decades. ⟦U 9|Lange died in 1965.⟧"
+  ],
+  "questions": [
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "an illness, that left her",
+        "; an illness that left her",
+        ". An illness that left her"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "A single comma correctly joins the appositive phrase to the clause, and the restrictive clause “that left her” takes no comma."
+    },
+    {
+      "stem": "Which choice provides the most logical transition at this point in the essay?",
+      "choices": [
+        "NO CHANGE",
+        "In the early 1930s, however,",
+        "Similarly,",
+        "In other words,"
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "The Depression pulled Lange away from the comfortable studio work just described, so a time marker with a contrasting “however” fits."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "were coming to be regarded",
+        "has come to be regarded",
+        "are come to be regarded"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "The singular subject “image” requires the singular verb “has come.”"
+    },
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "photograph",
+        "approach",
+        "go over"
+      ],
+      "answer": 1,
+      "category": "KLA",
+      "explanation": "“Photograph” states exactly what Lange was hired to do; the other verbs are vague."
+    },
+    {
+      "stem": "At this point, the writer is considering adding the following accurate sentence:",
+      "quote": "Lange’s first husband, the painter Maynard Dixon, was best known for his landscapes of the American West.",
+      "stem_after": "Should the writer make this addition here?",
+      "choices": [
+        "Yes, because it explains how Lange first became interested in rural subjects.",
+        "Yes, because it identifies an artist who shaped Lange’s documentary style.",
+        "No, because it repeats information already given in the paragraph.",
+        "No, because it shifts attention to a detail about Lange’s personal life that is unrelated to her documentary work."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The paragraph traces Lange’s move into documentary photography, and a detail about her husband’s paintings distracts from that focus."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "whos family",
+        "who’s families",
+        "whose family"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The possessive pronoun “whose” is needed; “who’s” is a contraction of “who is.”"
+    },
+    {
+      "stem": "Which choice most effectively maintains the essay’s tone?",
+      "choices": [
+        "NO CHANGE",
+        "became, like, super famous",
+        "became one of the most widely reproduced images of the Depression",
+        "blew up into a massive deal"
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "Only this choice matches the essay’s formal, informative tone."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "a San Francisco newspaper published her pictures; and",
+        "a San Francisco newspaper, published her pictures, and",
+        "a San Francisco newspaper published her pictures and,"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "A comma followed by the conjunction “and” correctly joins the two independent clauses."
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best concludes the essay by emphasizing the lasting significance of Lange’s work?",
+      "choices": [
+        "NO CHANGE",
+        "Later in her career, Lange also photographed in Asia and Egypt.",
+        "Lange had married the economist Paul Taylor in 1935.",
+        "Today those photographs, like the rest of her work, stand as evidence that a camera can show a nation what it would rather not see."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "This choice is the only one that comments on the enduring importance of Lange’s photographs."
+    },
+    {
+      "stem": "Suppose the writer’s primary purpose had been to explain the technical methods a photographer uses to develop and print photographs. Would this essay accomplish that purpose?",
+      "whole": true,
+      "choices": [
+        "Yes, because it describes how Lange photographed Florence Owens Thompson in only a few exposures.",
+        "Yes, because it explains how Lange’s studio work prepared her for documentary photography.",
+        "No, because it focuses on the people Lange photographed and the impact of her images rather than on darkroom methods.",
+        "No, because it focuses mainly on Lange’s childhood illness."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The essay is a profile of Lange’s career and subjects and says nothing about developing or printing techniques."
+    }
+  ],
+  "topic": "dorothea lange"
+}

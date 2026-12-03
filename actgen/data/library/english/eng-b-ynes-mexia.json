@@ -1,0 +1,33 @@
+{
+  "id": "eng-b-ynes-mexia",
+  "title": "A Late Start in the Field",
+  "genre": "profile",
+  "length": "short",
+  "paragraphs": [
+    "Ynes Mexía did not take her first botany course until she was past fifty. Born in Washington, D.C., in 1870, ⟦U 1|much of her early adulthood was spent⟧ in Mexico before she settled in San Francisco, where she began attending classes at the University of California, Berkeley. Within a few years, she had discovered an unlikely calling: collecting plants in places that few scientists had ever explored. Her first major collecting trip, to western Mexico in 1925, convinced her that she had found her life’s work.",
+    "Mexía’s expeditions took her to the mountains of western Mexico, the slopes near Alaska’s Mount McKinley, ⟦U 2|and to the Amazon she traveled⟧. She often worked with only a guide or two, sleeping in rough camps, riding horseback over steep trails, and pressing specimens at the end of long, exhausting days. ⟦U 3|Because of these hardships,⟧ she was remarkably productive. Over roughly thirteen years of fieldwork, she gathered well over a hundred thousand ⟦U 4|specimens, among them⟧ hundreds of species that were new to science.",
+    "Mexía died in 1938, but her work did not end with her. Several plants now bear her name, and the specimens she shipped home still fill herbarium cabinets that researchers consult when they study the plants of the Americas."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "she spent much of her early adulthood", "much of her early adulthood being spent", "her early adulthood, for the most part, was spent"], "answer": 1, "category": "CSE",
+     "explanation": "The introductory phrase describes Mexía, so “she” must follow it to avoid a dangling modifier."},
+    {"stem": "Which choice best maintains the stylistic pattern of descriptions established earlier in the sentence?",
+     "choices": ["NO CHANGE", "and traveling along the Amazon", "and the vast basin of the Amazon", "while the Amazon was also visited"], "answer": 2, "category": "KLA",
+     "explanation": "Like the other items in the list, “the vast basin of the Amazon” is a noun phrase naming a place."},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "Similarly,", "For this reason,", "Despite these hardships,"], "answer": 3, "category": "POW",
+     "explanation": "Mexía’s productivity came in spite of, not because of, the difficult conditions just described."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "specimens; among them", "specimens. Among them", "specimens among them,"], "answer": 0, "category": "CSE",
+     "explanation": "A comma correctly sets off the phrase “among them hundreds of species,” which is not an independent clause."},
+    {"stem": "Suppose the writer’s primary purpose had been to explain how botanists classify newly discovered plant species. Would this essay accomplish that purpose?",
+     "whole": true,
+     "choices": ["Yes, because it mentions the hundreds of new species Mexía collected.",
+                 "No, because it focuses on Mexía’s late start and her expeditions rather than on how species are classified.",
+                 "Yes, because it describes how specimens are stored in herbarium cabinets.",
+                 "No, because it argues that Mexía’s specimens are no longer useful to researchers."],
+     "answer": 1, "category": "POW",
+     "explanation": "The essay profiles Mexía’s life and fieldwork and never explains the process of classification."}
+  ]
+}

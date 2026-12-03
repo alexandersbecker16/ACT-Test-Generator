@@ -1,0 +1,135 @@
+{
+  "id": "eng-l-street-trees",
+  "title": "Shade Is a Public Utility",
+  "genre": "argument",
+  "topic": "urban tree planting",
+  "length": "long",
+  "paragraphs": [
+    "⟦U 1|On the hottest afternoons of summer, the⟧ difference between a block lined with trees and a block of bare pavement can be felt through the soles of one’s shoes. Asphalt and concrete absorb sunlight all day and release it as heat long after dark, which is one reason the centers of cities tend to stay warmer than the countryside around them. ⟦U 2|Our city has many streets of different lengths.⟧",
+    "Trees cool a neighborhood by shading pavement from the sun and ⟦U 3|they release⟧ water vapor through their leaves, a process that draws heat from the surrounding air. The environmental benefits, moreover, extend considerably beyond temperature. Roots absorb rainwater that would otherwise rush into overburdened storm drains, and ⟦U 4|shaded sidewalks are way more chill for walking⟧. A row of mature trees can transform a street that people merely pass through into one where they are willing to linger.",
+    "The objection most frequently raised by skeptical officials is financial. A young tree, along with the labor needed to plant it and water it through ⟦U 5|its first summers, are⟧ not free. ⟦U 6|Moreover⟧, a tree is one of the few public investments that grows more valuable with age: a sidewalk begins to crumble the day it is poured, while a maple ⟦U 7|keeps getting bigger⟧ for decades. Neighborhoods with the fewest trees are also frequently among the ⟦U 8|most poorest⟧ in a city, so a planting program would deliver its greatest benefits to the residents who have the fewest other ways to escape the heat.",
+    "The genuine cost of an ambitious planting program is measured less in municipal dollars than in institutional patience. A tree planted this spring will not shade anyone this summer, ⟦U 9|and it may need a decade or more to cast a broad shadow⟧. ⟦U 10|Trees come in many species, each with its own needs.⟧"
+  ],
+  "questions": [
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "On the hottest afternoons of summer the",
+        "On the hottest afternoons, of summer the",
+        "On the hottest afternoons of summer; the"
+      ],
+      "answer": 0,
+      "category": "CSE",
+      "explanation": "A comma correctly separates the long introductory prepositional phrase from the main clause."
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best states the claim the rest of the essay supports?",
+      "choices": [
+        "NO CHANGE",
+        "Some of these streets were paved more than a century ago.",
+        "Many residents spend their summer evenings indoors.",
+        "Our city should commit to planting a tree on every residential street that lacks one."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "The essay argues for planting street trees, so this choice states the thesis the following paragraphs defend."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "to release",
+        "releasing",
+        "by the release of"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "“Releasing” parallels “shading” as the second object of the preposition “by.”"
+    },
+    {
+      "stem": "Which choice most effectively maintains the essay’s tone?",
+      "choices": [
+        "NO CHANGE",
+        "shaded sidewalks invite residents to walk rather than drive",
+        "shaded sidewalks are super nice, honestly",
+        "shaded sidewalks totally rock for walkers"
+      ],
+      "answer": 1,
+      "category": "KLA",
+      "explanation": "This choice matches the essay’s formal, reasoned tone; the others are too casual."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "it’s first summers, is",
+        "its first summers are",
+        "its first summers, is"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The singular subject “A young tree” takes the singular verb “is”; the phrase beginning “along with” does not make the subject plural."
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "For example",
+        "Yet",
+        "Similarly"
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The sentence answers the objection about cost, so a contrasting transition is needed."
+    },
+    {
+      "stem": "The writer is considering revising the underlined portion to “spreads a wider canopy of shade”. Should the writer make this revision?",
+      "choices": [
+        "Yes, because the revision connects the tree’s growth to the cooling benefit the essay emphasizes.",
+        "Yes, because the original wording contains a grammatical error.",
+        "No, because the revision introduces an unrelated detail about sidewalks.",
+        "No, because the original wording more clearly explains why trees are valuable."
+      ],
+      "answer": 0,
+      "category": "KLA",
+      "explanation": "The revision is more precise and ties the tree’s growth to shade, the benefit at the heart of the argument."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "poorest",
+        "more poor",
+        "poorer"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The superlative “poorest” is formed with “-est” alone; “most poorest” is a double superlative."
+    },
+    {
+      "stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+      "choices": [
+        "an indication of how long it takes for the benefits of planting to appear.",
+        "a comparison between young trees and new sidewalks.",
+        "evidence that some species grow faster than others.",
+        "a detail explaining why trees should be planted in spring."
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "The phrase shows that trees take many years to mature, which sets up the essay’s call for urgency."
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best concludes the essay by reinforcing its call to action?",
+      "choices": [
+        "NO CHANGE",
+        "Maples and oaks are both common choices for city streets.",
+        "That delay is not an argument for waiting; it is the strongest possible argument for starting this year.",
+        "Some cities hire professional arborists to care for their trees."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "This choice turns the slow growth of trees into a reason to act now, reinforcing the essay’s argument."
+    }
+  ]
+}

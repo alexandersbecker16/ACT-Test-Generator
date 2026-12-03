@@ -1,0 +1,137 @@
+{
+  "id": "eng-l-circus",
+  "title": "The Sergeant Major’s Ring",
+  "genre": "history",
+  "topic": "the circus",
+  "length": "long",
+  "paragraphs": [
+    "In 1768, ⟦U 1|Philip Astley, a former cavalry sergeant major opened⟧ a riding school near Westminster Bridge in London. Astley earned a living by teaching horsemanship, but he also ⟦U 2|had began⟧ to perform for paying spectators, standing upright on the backs of galloping horses and leaping on and off them at full speed. He performed inside a circle, and the shape was no accident. ⟦U 3|Instead⟧, riding around a tight ring roughly forty-two feet across produced a force that helped a standing rider keep his balance. Spectators seated around the edge of that ring, moreover, could follow every daring movement from close range, an intimacy that no conventional stage could match.",
+    "Astley soon recognized that horses alone could not sustain an audience’s interest for an entire afternoon. Between the equestrian acts he introduced ⟦U 4|people who did other stuff⟧: acrobats, tightrope walkers, jugglers, and a clown whose clumsy antics parodied the riders’ skill. The combination proved irresistible, and ⟦U 5|him and his rivals⟧ were soon competing for the same crowds. In 1782 one of those rivals, Charles Hughes, opened an arena of his own and called it the Royal Circus, borrowing the Latin word for “circle.” ⟦BOX 6⟧",
+    "The new entertainment crossed the Atlantic in 1793, when John Bill Ricketts, a British trick rider, opened a ring in Philadelphia. President George Washington, himself an accomplished horseman, ⟦U 7|was among Ricketts spectators⟧. Because American towns were small and ⟦U 8|far apart⟧, however, performers could not depend on a single city for their audiences, and the circus gradually took to the road. By the 1820s, troupes had begun performing beneath canvas tents capable ⟦U 9|to be raised⟧ in one town and taken down the following morning, a practice that allowed the show to reach communities that had never seen anything like it."
+  ],
+  "questions": [
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "Philip Astley, a former cavalry sergeant major, opened",
+        "Philip Astley a former cavalry sergeant major, opened",
+        "Philip Astley, a former cavalry sergeant, major opened"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The nonessential appositive describing Astley must be set off by commas on both sides."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "began",
+        "begun",
+        "beginning"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The simple past “began” is correct; “had began” and “begun” misuse the verb’s forms, and “beginning” leaves the clause without a main verb."
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "However",
+        "In fact",
+        "Otherwise"
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The sentence explains and reinforces the claim that the circle was deliberate, so “In fact” is most logical."
+    },
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "folks with skills",
+        "some others",
+        "performers of other kinds"
+      ],
+      "answer": 3,
+      "category": "KLA",
+      "explanation": "“Performers of other kinds” precisely names the group that the colon’s list then specifies."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "his rivals and him",
+        "he and his rivals",
+        "him and he’s rivals"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "The pronoun is part of the sentence’s subject, so the subject form “he” is required."
+    },
+    {
+      "stem": "At this point, the writer is considering adding the following accurate sentence:",
+      "quote": "The name caught on, and it eventually came to describe the whole form of entertainment that Astley had pioneered.",
+      "stem_after": "Should the writer make this addition here?",
+      "choices": [
+        "Yes, because it explains how Hughes’s name for his arena came to identify the circus as a whole.",
+        "Yes, because it shows that Astley and Hughes eventually became business partners.",
+        "No, because it repeats information stated earlier in the paragraph.",
+        "No, because it distracts from the paragraph’s focus on the performers Astley hired."
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "The sentence connects Hughes’s choice of name to the word now used for the entire art form, completing the paragraph’s point."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "was among Ricketts’s spectators",
+        "was among Rickett’s spectators",
+        "was among Ricketts’s spectator’s"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The possessive of the singular name “Ricketts” is “Ricketts’s,” and the plural “spectators” takes no apostrophe."
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "far apart and widely separated",
+        "scattered at great distances far from one another",
+        "distant, spread far apart"
+      ],
+      "answer": 0,
+      "category": "KLA",
+      "explanation": "“Far apart” states the idea once; the other choices repeat it."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "for raising",
+        "in being raised",
+        "of being raised"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The idiom is “capable of,” followed by a gerund: “capable of being raised.”"
+    },
+    {
+      "stem": "Suppose the writer’s primary purpose had been to describe how a form of entertainment developed from one performer’s innovations. Would this essay accomplish that purpose?",
+      "whole": true,
+      "choices": [
+        "Yes, because it traces the circus from Astley’s riding ring in London to the traveling tent shows of the United States.",
+        "Yes, because it explains the physics of trick riding in detail.",
+        "No, because it focuses mainly on George Washington’s interest in horses.",
+        "No, because it describes the rivalry between Astley and Hughes rather than the development of the circus."
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "The essay follows the circus from Astley’s innovations through its spread to America and its travels under canvas."
+    }
+  ]
+}
