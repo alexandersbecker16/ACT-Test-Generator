@@ -1,0 +1,101 @@
+{
+  "id": "pair-c-rural-mail",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "topic": "rural mail delivery",
+  "intro": "Passage A is adapted from an article about the history of rural mail delivery in the United States. Passage B is adapted from an essay by a woman who delivers mail on a rural route. Both passages were written for this practice test.",
+  "paragraphs": [
+    "For most of the nineteenth century, an American who lived in a city could expect a letter carrier to bring the mail to the door, while an American who lived on a farm, as most Americans then did, could not. Farm families had to travel to the nearest post office, sometimes a journey of many miles over bad roads, and in busy seasons letters and newspapers might sit uncollected for a week or more. Rural reformers, including the national farmers’ organization known as the Grange, argued that this arrangement was plainly unjust, since farmers paid for the postal service as fully as anyone else.",
+    "The federal government finally tested an alternative in October 1896, when Postmaster General William L. Wilson authorized experimental routes around several small towns in his home state of West Virginia. Carriers on horseback or in buggies left mail in boxes along the roadside, and the experiment proved so popular that petitions for new routes soon arrived from across the country. Rural Free Delivery, as the service was called, became permanent in 1902, despite opposition from some small-town merchants who feared that farmers who no longer came to town for their mail would no longer come to town to shop.",
+    "Those merchants were not entirely mistaken. The new routes made it practical for farm families to receive daily newspapers and the thick catalogs issued by mail-order firms such as Montgomery Ward and Sears, Roebuck and Company. When Congress established parcel post service in 1913, allowing the Post Office to carry heavier packages, rural households could order clothing, tools, and even prefabricated houses without leaving home. The service had a further, less anticipated consequence, because the Post Office would not establish a route on roads that carriers could not travel, and communities eager for delivery began grading and improving their roads to qualify.",
+    "Historians have since described Rural Free Delivery as one of the most consequential reforms of its era, drawing millions of isolated households into the commercial and political life of the nation, since a farmer who received a daily newspaper could follow market prices and congressional debates as closely as any city dweller. It also created a new public figure in the countryside: the rural carrier, whose daily circuit made him or her one of the few people likely to notice when something on a remote farm had gone wrong.",
+    "My route is one hundred and twelve miles long and has four hundred and six mailboxes on it, and I drive it six days a week in a secondhand car with the steering wheel on the right so I can reach the boxes without leaving my seat. I start before eight, after sorting at the post office in town, and most days I finish a little after three. The work is mostly gravel, weather, and dogs, in proportions that change with the season but never in my favor, and on the worst days of March, when the thaw turns the back roads to something closer to pudding, I am lucky to finish before dark.",
+    "What the history books call isolation I can see from my car window every day, though it looks different now than it did a century ago. The farms along my route are larger and fewer, and many of the houses belong to people in their seventies and eighties whose children have moved to cities. Packages make up a far bigger share of my load than letters do, and I deliver medicine, feed supplements, and machine parts to people who might otherwise drive forty miles to get them.",
+    "I also notice things. I notice when Mr. Albrecht’s newspaper is still in his box at noon, which it never is, and I notice when the Hendersons’ porch light has been on all day. Last winter I found Ada Pruitt, who is ninety, on her kitchen floor after a fall, because her mail from the day before had not been collected and I went up to the house to ask why. Nobody trained me to do this, and it appears in no description of my duties; it simply came with the route, the way the gravel did.",
+    "I sometimes read that the countryside is emptying out and that rural mail is an expensive relic. Perhaps it is, on a spreadsheet in an office far from here, where no one has ever had to wait a week for a letter. But from where I sit, on the wrong side of the car, it looks like one of the last threads still connecting these houses to anyone at all."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, some small-town merchants opposed Rural Free Delivery because they feared that farmers would:",
+      "choices": [
+        "stop coming to town to shop.",
+        "refuse to pay for postal service.",
+        "demand better roads from local governments.",
+        "start their own mail-order businesses."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 3, the word *grading* most nearly means:",
+      "choices": [
+        "leveling.",
+        "scoring.",
+        "sorting by size.",
+        "ranking by quality."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures the effect of Rural Free Delivery on country roads?",
+      "choices": [
+        "Communities improved roads so they would qualify for delivery.",
+        "Carriers were required to pay for repairing their routes.",
+        "Parcel post trucks destroyed many unpaved roads.",
+        "Merchants paved roads to bring farmers into town."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as a difference between her route today and rural delivery in the past?",
+      "choices": [
+        "Packages now make up much of her load.",
+        "Farmers must travel to town for their mail.",
+        "Carriers now deliver mail on horseback.",
+        "Roads along her route are mostly paved."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the third paragraph of Passage B is that the author:",
+      "choices": [
+        "watches over the people on her route.",
+        "was formally trained to check on customers.",
+        "delivers newspapers before noon each day.",
+        "has fallen behind schedule on her route."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the author regards claims that rural mail is an expensive relic as:",
+      "choices": [
+        "missing its human value to isolated residents.",
+        "fully accurate about the service’s usefulness.",
+        "a good reason to shorten her route.",
+        "an argument made mainly by her neighbors."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "the daily work of one present-day carrier.",
+        "the political campaign for rural delivery.",
+        "the growth of mail-order businesses.",
+        "the founding of parcel post service in 1913."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A carrier who saves a customer after a fall",
+        "Mailboxes placed along country roads",
+        "Packages delivered to rural households",
+        "Carriers who notice problems on remote farms"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "rural mail links isolated households to the wider world.",
+        "rural mail delivery should be replaced by private companies.",
+        "carriers should be required to check on elderly customers.",
+        "mail-order catalogs harmed rural communities."
+      ]
+    }
+  ]
+}
