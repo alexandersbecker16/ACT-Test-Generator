@@ -1,0 +1,41 @@
+{
+  "id": "eng-j-lost-sketchbook",
+  "title": "The Corner Table",
+  "genre": "narrative",
+  "topic": "lost and found",
+  "length": "short",
+  "paragraphs": [
+    "On a gray afternoon in March, I found a sketchbook lying facedown on a bench outside the public library. ⟦PT A⟧ Its owner, ⟦U 1|whoever, it was,⟧ had filled nearly every page with meticulous ink drawings of our neighborhood: the laundromat with its flickering sign, the faded mural beside the pharmacy, the elderly men playing dominoes in the park. ⟦BOX 2⟧",
+    "There was no name inside the cover, but several drawings ⟦U 3|showed⟧ the same corner table at a café on Fulton Street, always with a half-finished cup of coffee resting beside a pen. ⟦PT B⟧ The next morning, a Saturday, I walked to the café with the sketchbook in my backpack. ⟦PT C⟧ Just after nine, a woman in a paint-spattered coat sat down at that exact table. When I handed her the book, she ⟦U 4|totally freaked out⟧ and then explained that it contained two years of preparation for her first gallery exhibition. ⟦PT D⟧",
+    "Months later, an invitation to that exhibition arrived in my mailbox, addressed in the same careful handwriting that had labeled the margins of every drawing. On the wall beside the entrance hung a new drawing I had never seen: a library bench, empty except for a small rectangular shadow where something had once been left behind."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "whoever it was,", "whoever it was", "whoever, it was"],
+     "answer": 1, "category": "CSE",
+     "explanation": "The nonessential clause “whoever it was” needs a comma on each side and no comma inside it."},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "The library also offers free evening classes in drawing and watercolor painting.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["Yes, because it suggests where the owner of the sketchbook learned to draw.",
+                 "Yes, because it adds descriptive detail about the setting.",
+                 "No, because it repeats information already given in the paragraph.",
+                 "No, because it shifts the focus away from the sketchbook and its drawings."],
+     "answer": 3, "category": "POW",
+     "explanation": "The paragraph describes the sketchbook’s contents, and a detail about library classes is an irrelevant digression."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "shows", "has showed", "was showing"],
+     "answer": 0, "category": "CSE",
+     "explanation": "The plural subject “drawings” needs a plural verb, and the past tense “showed” matches the narration."},
+    {"stem": "Which choice most effectively maintains the essay’s tone?",
+     "choices": ["NO CHANGE", "lost it big time", "gasped", "went bananas"],
+     "answer": 2, "category": "KLA",
+     "explanation": "“Gasped” suits the essay’s restrained, descriptive voice, while the other choices are slang."},
+    {"stem": "The writer wants to add the following sentence to the essay:",
+     "quote": "I ordered a hot chocolate I could not really afford and watched the corner table for nearly an hour.",
+     "stem_after": "The sentence would most logically be placed at:",
+     "choices": ["Point A in Paragraph 1.", "Point B in Paragraph 2.", "Point C in Paragraph 2.", "Point D in Paragraph 2."],
+     "answer": 2, "category": "POW",
+     "explanation": "At Point C the narrator has just arrived at the café, and waiting there logically precedes the woman’s arrival “just after nine.”"}
+  ]
+}

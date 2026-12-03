@@ -10,25 +10,65 @@
     "Researchers now study the proteins that protect tardigrade cells during drying, ⟦U 5|hoping that similar molecules might one day help preserve medicines without refrigeration⟧. The tiny animal that Goeze watched lumbering under his lens may yet teach us something useful about endurance."
   ],
   "questions": [
-    {"stem": "Which choice is clearest and most precise in context?",
-     "choices": ["NO CHANGE", "being", "lumbering", "going about"],
-     "answer": 2, "category": "KLA",
-     "explanation": "“Lumbering” precisely describes the slow, heavy way the creature moved."},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "thrive", "thriving", "has thrived"],
-     "answer": 1, "category": "CSE",
-     "explanation": "The plural subject “they” requires the plural verb “thrive.”"},
-    {"stem": "Which transition word or phrase is most logical in context?",
-     "choices": ["NO CHANGE", "Nevertheless,", "On the other hand,", "Similarly,"],
-     "answer": 0, "category": "POW",
-     "explanation": "“In this condition” correctly links the effects that follow to the tun state just described."},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "is", "being", "were"],
-     "answer": 3, "category": "CSE",
-     "explanation": "The subject “Some of the tardigrades” is plural, so the verb must be “were.”"},
-    {"stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
-     "choices": ["evidence that tardigrades have already been used to make medicines.", "an explanation of a practical reason scientists study tardigrades.", "a description of how tardigrades dry out.", "a comparison between tardigrades and other animals."],
-     "answer": 1, "category": "POW",
-     "explanation": "The phrase explains the potential medical benefit that motivates the research."}
+    {
+      "stem": "Which choice is clearest and most precise in context?",
+      "choices": [
+        "NO CHANGE",
+        "being",
+        "lumbering",
+        "going about"
+      ],
+      "answer": 2,
+      "category": "KLA",
+      "explanation": "“Lumbering” precisely describes the slow, heavy way the creature moved."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "thrive",
+        "thriving",
+        "has thrived"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "The plural subject “they” requires the plural verb “thrive.”"
+    },
+    {
+      "stem": "Which transition word or phrase is most logical in context?",
+      "choices": [
+        "NO CHANGE",
+        "Nevertheless,",
+        "On the other hand,",
+        "Similarly,"
+      ],
+      "answer": 0,
+      "category": "POW",
+      "explanation": "“In this condition” correctly links the effects that follow to the tun state just described."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "is",
+        "being",
+        "were"
+      ],
+      "answer": 3,
+      "category": "CSE",
+      "explanation": "The subject “Some of the tardigrades” is plural, so the verb must be “were.”"
+    },
+    {
+      "stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+      "choices": [
+        "evidence that tardigrades have already been used to make medicines.",
+        "an explanation of a practical reason scientists study tardigrades.",
+        "a description of how tardigrades dry out.",
+        "a comparison between tardigrades and other animals."
+      ],
+      "answer": 1,
+      "category": "POW",
+      "explanation": "The phrase explains the potential medical benefit that motivates the research."
+    }
   ]
 }

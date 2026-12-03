@@ -1,0 +1,102 @@
+{
+  "id": "sci-c-dna-structure",
+  "kind": "informational_natural_science",
+  "label": "INFORMATIONAL",
+  "topic": "structure of dna",
+  "intro": "This passage was written for this practice test. It reconsiders how the double-helix structure of DNA was discovered and who deserves credit for it.",
+  "paragraphs": [
+    "The familiar account of how the structure of DNA was discovered has the shape of a detective story with two heroes. In early 1953, at the University of Cambridge, the young American biologist James Watson and the English physicist Francis Crick built a tall model of metal plates and wire showing two chains of DNA twisted around each other. Their one-page paper, published in the journal Nature that April, became one of the most celebrated scientific papers of the twentieth century.",
+    "For decades the story gave far less attention to the scientist whose measurements made the model possible. Rosalind Franklin, a British chemist trained in X-ray crystallography, arrived at King’s College London in 1951 to study the molecule. The technique she used involved directing a beam of X-rays through fibers of DNA and recording the pattern of spots and smudges that the scattered rays left on photographic film. Colleagues knew her as a meticulous experimenter who distrusted any speculation that outran the evidence, a trait that shaped how she approached the problem.",
+    "Interpreting such patterns demanded both laboratory skill and formidable mathematics, and Franklin possessed both in abundance. She discovered that DNA exists in two forms, depending on how much water surrounds it, and that confusing the two forms had muddled earlier efforts. She also concluded from her data that the molecule’s sugar and phosphate backbone must lie on the outside, with the bases tucked within.",
+    "In May 1952 Franklin and her doctoral student Raymond Gosling recorded an exceptionally clear image of the wetter form, later labeled Photograph 51. Its bold X-shaped cross of spots was a characteristic signature of a helix, and the spacing of the spots carried information about the dimensions of the molecule. Franklin, however, preferred to complete her careful analysis of the drier form before committing herself to a model.",
+    "Relations at King’s were strained, particularly between Franklin and her colleague Maurice Wilkins, who had been studying DNA before she arrived. In January 1953 Wilkins showed Photograph 51 to Watson without Franklin’s knowledge, and Watson later wrote that his mouth fell open and his pulse began to race the instant he saw it. Around the same time, Crick gained access to a research report summarizing Franklin’s measurements, which had been circulated to a committee rather than published. Her figures helped Crick recognize that the two chains of the helix must run in opposite directions.",
+    "Watson and Crick combined those insights with a further clue, the observation by the biochemist Erwin Chargaff that DNA contains equal amounts of adenine and thymine and equal amounts of guanine and cytosine. Fitting the bases together in matching pairs, they produced a structure that explained at once how genetic information could be copied. Franklin and Gosling’s own paper appeared in the same issue of Nature, presented as supporting evidence for the model rather than as its foundation.",
+    "Franklin moved to another laboratory and did important research on the structure of viruses before dying of ovarian cancer in 1958, at the age of thirty-seven. Four years later Watson, Crick, and Wilkins received the Nobel Prize in Physiology or Medicine, a prize that is not awarded to anyone after death. Watson’s best-selling 1968 memoir then portrayed Franklin dismissively, and later biographers spent years correcting the record.",
+    "Historians continue to debate what that corrected record should say. Some describe Franklin as a victim whose data were taken without consent, while a 2023 reexamination of her letters and notes argued that she should be seen instead as an equal contributor to a competitive but collaborative race. Either way, the scientific record makes plain that the double helix was not a flash of inspiration from two men alone. It was a structure built on a foundation of painstaking measurement, and much of that foundation was hers."
+  ],
+  "questions": [
+    {
+      "stem": "In the context of the passage, how does the 2023 reexamination of Franklin’s letters and notes relate to the view that Franklin was simply a victim whose data were taken?",
+      "choices": [
+        "The reexamination confirms the view.",
+        "The reexamination suggests the view is accurate.",
+        "The reexamination supports the view in some ways but not others.",
+        "The reexamination does not support the view."
+      ],
+      "fixed": true,
+      "answer": 3
+    },
+    {
+      "stem": "Which of the following statements best summarizes Franklin’s findings as they are presented in the third paragraph?",
+      "choices": [
+        "DNA has two forms, with the backbone on the outside.",
+        "DNA consists of two chains running in the same direction.",
+        "DNA contains equal amounts of adenine and guanine.",
+        "DNA forms a single chain with bases on the outside."
+      ]
+    },
+    {
+      "stem": "The main purpose of the fifth paragraph is to:",
+      "choices": [
+        "explain how Franklin’s data reached Watson and Crick.",
+        "describe Franklin’s later research on viruses.",
+        "explain how X-ray crystallography works.",
+        "describe the reaction to Watson’s 1968 memoir."
+      ]
+    },
+    {
+      "stem": "According to the passage, Photograph 51 was recorded by:",
+      "choices": [
+        "Rosalind Franklin and Raymond Gosling.",
+        "James Watson and Francis Crick.",
+        "Maurice Wilkins and Erwin Chargaff.",
+        "Francis Crick and Maurice Wilkins."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the statement in paragraph 6 that Franklin and Gosling’s paper was presented as supporting evidence mainly serves to:",
+      "choices": [
+        "show how Franklin’s central role was understated.",
+        "prove that Franklin opposed the double-helix model.",
+        "explain how Chargaff’s rule was discovered.",
+        "show that Franklin received the Nobel Prize."
+      ]
+    },
+    {
+      "stem": "According to the passage, Chargaff observed that DNA contains equal amounts of:",
+      "choices": [
+        "adenine and thymine, and guanine and cytosine.",
+        "adenine and guanine, and thymine and cytosine.",
+        "sugar and phosphate in each chain.",
+        "the wetter and the drier forms."
+      ]
+    },
+    {
+      "stem": "In the context of the passage, the detail that Franklin’s figures helped Crick see that the two chains run in opposite directions provides support for the claim that:",
+      "choices": [
+        "Franklin’s measurements made the model possible.",
+        "Franklin built the first metal model of DNA.",
+        "Wilkins discovered the two forms of DNA.",
+        "Watson’s memoir described Franklin accurately."
+      ]
+    },
+    {
+      "stem": "According to the passage, Franklin preferred to delay committing to a model until she had:",
+      "choices": [
+        "completed her analysis of the drier form.",
+        "taken a clearer photograph of the wetter form.",
+        "consulted with Watson and Crick in Cambridge.",
+        "published her report to the committee."
+      ]
+    },
+    {
+      "stem": "Based on the passage, the phrase “the shape of a detective story” (paragraph 1) is most likely meant to be read:",
+      "choices": [
+        "figuratively; the usual account resembles a tale of two clever sleuths.",
+        "figuratively; it implies Franklin investigated a crime at King’s.",
+        "literally; it refers to a mystery novel written by Watson.",
+        "literally; it describes the twisted shape of the DNA model."
+      ]
+    }
+  ]
+}

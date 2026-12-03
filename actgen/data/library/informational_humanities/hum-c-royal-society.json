@@ -1,0 +1,72 @@
+{
+  "id": "hum-c-royal-society",
+  "kind": "informational_humanities",
+  "label": "INFORMATIONAL",
+  "topic": "royal society",
+  "intro": "This passage, adapted from a book about the history of scientific institutions, was written for this practice test.",
+  "paragraphs": [
+    "Scientific institutions usually advertise their discoveries, but the Royal Society of London is perhaps best summarized by a refusal. Its motto, Nullius in verba, adapted from a line of the Roman poet Horace, is commonly translated as “take nobody’s word for it,” and it announced that claims about nature would no longer be accepted simply because an ancient authority or a learned person had made them. The founding of the Society can be understood as an attempt to build habits, rules, and publications that would turn that refusal into a working method. Each of its early innovations, from weekly demonstrations to a printed journal, can be read as one more way of checking a claim instead of trusting it.",
+    "The Society’s formal beginning came on November 28, 1660, when a group of twelve men gathered at Gresham College in London after a lecture by the young astronomer Christopher Wren. They resolved to found a college for the promotion of what they called physico-mathematical experimental learning, and they agreed to meet weekly to witness experiments and discuss them. Many of them had already been meeting informally for years, some in London and others in Oxford, where the clergyman John Wilkins had gathered a circle of experimenters during the turbulent decade of civil war and its aftermath. The chemist Robert Boyle, who belonged to these earlier circles, became one of the new body’s most influential members.",
+    "When I first visited the Society’s building and saw portraits of these founders lined up in their wigs and dark coats, I confess that they struck me as the least rebellious people imaginable. It took me some time to recognize that their radicalism lay not in their appearance but in a procedural decision, namely that nothing would count as knowledge until it had been shown to a room of skeptical witnesses. I now think of that decision whenever I hear a confident claim repeated without evidence, and I wish the founders’ patience were more contagious than it has proved to be.",
+    "Royal approval followed quickly. King Charles II, who had returned to the throne in 1660 and took a genuine interest in experimental curiosities, granted the group a charter in 1662, and a second charter the following year gave it the name by which it is still known. The charters offered prestige rather than money, however, and the Society depended for decades on the subscriptions of its members, many of whom were wealthy gentlemen more interested in conversation than in experiment. Membership was open to anyone the fellows chose to elect, and in its first decades that included courtiers and merchants as well as working investigators.",
+    "The practical work of experiment fell largely to Robert Hooke, who was appointed curator of experiments in 1662 and was expected to demonstrate several new trials at each weekly meeting. The arrangement treated members somewhat like witnesses at a trial, since the purpose of a demonstration was not only to produce a result but to have it observed and attested by respectable people who could later vouch for what they had seen. Hooke’s own book Micrographia, published in 1665 with the Society’s approval, displayed the results of this culture of observation in its detailed engravings of insects and plant tissue seen through a microscope.",
+    "In the same year the Society’s secretary, Henry Oldenburg, began publishing Philosophical Transactions, a periodical that reported experiments, observations, and letters from correspondents across Europe. The journal, which is still published today, allowed a claim to be dated, attributed, and examined by readers who had never attended a meeting, and it gradually lent credit to findings that would otherwise have circulated only as rumor. By turning private correspondence into public record, Oldenburg helped create the expectation that scientific results should be published where others could test them.",
+    "None of this made the early Society a model of rigor in every respect. Its meetings included some trivial and credulous reports alongside genuine advances, and its finances were often precarious. Some fellows rarely attended, and others paid their dues late or not at all. Yet the institution endured, and its later members included Isaac Newton, who served as its president from 1703 until his death in 1727. Its most durable achievement was not any single discovery but the principle in its motto, the expectation that knowledge must be demonstrated, recorded, and exposed to the doubts of others before it can be trusted."
+  ],
+  "questions": [
+    {"stem": "The main purpose of the passage is to:", "choices": [
+      "explain how the Royal Society put its skeptical motto into practice.",
+      "argue that the Royal Society produced little real science.",
+      "describe Isaac Newton’s achievements as the Society’s president.",
+      "compare the scientific societies of London and Oxford."
+    ]},
+    {"stem": "The main point of the second paragraph is that:", "choices": [
+      "the Society formally began after a gathering in 1660.",
+      "Wren founded the Society alone after his lecture.",
+      "the Society began meeting only after receiving a charter.",
+      "Wilkins’s Oxford circle refused to join the Society."
+    ]},
+    {"stem": "It can reasonably be inferred from the passage that the Society’s early charters:", "choices": [
+      "did little to solve its financial problems.",
+      "paid Hooke’s salary as curator of experiments.",
+      "required members to perform their own experiments.",
+      "were granted before the 1660 meeting."
+    ]},
+    {"stem": "The information in paragraph 6 primarily functions to:", "choices": [
+      "show how a journal made findings public and open to testing.",
+      "describe the engravings in Hooke’s Micrographia.",
+      "explain why the king took interest in experiments.",
+      "list the members who attended the 1660 meeting."
+    ]},
+    {"stem": "The third paragraph differs from the rest of the passage in that it:", "choices": [
+      "presents the author’s personal response to the founders.",
+      "explains the origin of the Society’s Latin motto.",
+      "gives the dates of the Society’s royal charters.",
+      "describes the duties of the curator of experiments."
+    ]},
+    {"stem": "According to the passage, Robert Hooke was expected to:", "choices": [
+      "demonstrate several new experiments at each weekly meeting.",
+      "edit the Society’s journal of correspondence.",
+      "collect subscriptions from the Society’s wealthy members.",
+      "translate the motto from the poetry of Horace."
+    ]},
+    {"stem": "In the passage, the author compares members watching demonstrations to:", "choices": [
+      "witnesses at a trial.",
+      "students at a lecture.",
+      "subscribers to a journal.",
+      "gentlemen in conversation."
+    ]},
+    {"stem": "The author most likely mentions the trivial and credulous reports at early meetings in order to:", "choices": [
+      "acknowledge that the Society was imperfect in practice.",
+      "show that Hooke’s demonstrations often failed.",
+      "explain why Newton became the Society’s president.",
+      "argue that the motto was never taken seriously."
+    ]},
+    {"stem": "As it is used in paragraph 6, the word *credit* most nearly means:", "choices": [
+      "believability.",
+      "borrowed money.",
+      "public praise.",
+      "course completion."
+    ]}
+  ]
+}

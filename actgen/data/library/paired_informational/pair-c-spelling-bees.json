@@ -1,0 +1,101 @@
+{
+  "id": "pair-c-spelling-bees",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "topic": "spelling bees",
+  "intro": "Passage A is adapted from an article about the history of spelling competitions in the United States. Passage B is adapted from an essay by a man recalling a school contest. Both passages were written for this practice test.",
+  "paragraphs": [
+    "The American enthusiasm for spelling contests owes a good deal to a single textbook. In 1783 Noah Webster, then a young schoolteacher in Connecticut, published the first part of a grammar that came to be known as the blue-backed speller, and over the following century it sold tens of millions of copies, becoming for many families the only book other than the Bible in the house. Webster believed that a standardized American spelling would help bind together a new and scattered nation, and his speller taught generations of children to treat the correct arrangement of letters as a matter of discipline and even of character.",
+    "Classroom drills soon became public entertainments. In rural communities of the nineteenth century, a spelling match could fill a schoolhouse on a winter evening, with adults as well as children standing in rows and sitting down one by one as they missed their words. The contests came to be called bees, a term Americans also applied to quilting, husking, and other gatherings at which neighbors combined work with sociability, and the name has outlasted most of the occasions that once shared it. Such evenings rewarded a particular kind of memory rather than any deep understanding of language, and critics of the contests complained, then as now, that they confused the ability to reproduce a word with the ability to use it well.",
+    "The national competition that now dominates the tradition began in 1925, when the Louisville Courier-Journal and several other newspapers sent the winners of their local contests to Washington, D.C. Nine children took part, and the champion, an eleven-year-old named Frank Neuhauser, won by correctly spelling “gladiolus.” The Scripps-Howard newspaper chain became the event’s sponsor in 1941, and in later decades the bee grew into a televised spectacle involving hundreds of finalists from across the country and several other nations.",
+    "In recent years, the competition has become so demanding that its organizers have struggled to produce a single winner. In 2019, after the remaining contestants had spelled their way through round after round of exceptionally obscure words, the bee declared eight co-champions, and organizers later introduced a timed tiebreaker to prevent another such outcome. Two years later, Zaila Avant-garde of Louisiana became the first African American champion, an achievement widely celebrated as evidence of how far the contest’s reach had extended since its small beginnings.",
+    "The word was “occurrence,” and I knew it. That is the part of the story that still embarrasses me, more than forty years later, because I had spelled it correctly on every practice list my mother made for me at the kitchen table that winter. I was eleven, the last boy standing in the district spelling bee, and the only other contestant left on the stage of the junior high auditorium was a girl named Teresa Lund, who had beaten me in everything from arithmetic to kickball since the second grade. She was wearing a green dress. I was wearing my older cousin’s tie, which was too long.",
+    "I remember the hot lights and the smell of floor wax, and the pronouncer, a retired principal with a voice like a church organ, reading the word, using it in a sentence, and waiting. I remember looking past him at my father in the fourth row, who had taken an afternoon off from the lumberyard and was sitting with his hat on his knees. I began confidently, pronouncing each letter slowly and clearly the way my mother had taught me, and somewhere between the second c and the second r, I lost count, and I put in one r where two belonged. The bell rang once, softly, and I walked back to my folding chair in a silence that seemed to last for several minutes.",
+    "Teresa spelled “occurrence” correctly and then “rhythm,” and that was the end of it, although the applause for her went on longer than I thought strictly necessary. On the drive home my father said almost nothing until we turned into our street, when he told me that he had never in his life been brave enough to stand up in front of that many people, and that he could not have spelled the word either.",
+    "I have lost a great many things since then that mattered more than a spelling bee. But I have rarely forgotten anything as completely as I remember that walk back to the chair, and I have never once, in all the years since, misspelled that word. I check it anyway. Some habits are a kind of apology."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, Noah Webster believed that a standardized American spelling would:",
+      "choices": [
+        "help unite a new and scattered nation.",
+        "make his speller cheaper to print.",
+        "replace the Bible in American homes.",
+        "encourage adults to compete in public contests."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 1, the word *bind* most nearly means:",
+      "choices": [
+        "unite.",
+        "tie up with rope.",
+        "obligate by contract.",
+        "fasten pages together."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures how spelling contests got the name “bees”?",
+      "choices": [
+        "The term named gatherings that mixed work with socializing.",
+        "The first national champion chose the name in 1925.",
+        "Webster used the word throughout his blue-backed speller.",
+        "Newspapers invented the name to sell more copies."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as a reason his mistake still embarrasses him?",
+      "choices": [
+        "He had spelled the word correctly in practice.",
+        "His opponent had never beaten him before.",
+        "The pronouncer used the word in a confusing sentence.",
+        "His father had left the auditorium early."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the second paragraph of Passage B is that:",
+      "choices": [
+        "the author lost his place while spelling the word.",
+        "the pronouncer mispronounced the final word.",
+        "the author’s father worked at a lumberyard.",
+        "the auditorium was too hot for the contestants."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the father’s remarks on the drive home were meant to:",
+      "choices": [
+        "comfort his son and praise his courage.",
+        "criticize the judges of the contest.",
+        "urge his son to practice harder next year.",
+        "explain why Teresa had deserved to win."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "one contestant’s memory of a single defeat.",
+        "the origins of the national spelling bee.",
+        "the influence of Webster’s spelling book.",
+        "recent changes to the rules of competition."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "A parent who consoles a losing speller",
+        "Contestants who are eleven years old",
+        "Spellers eliminated after missing a word",
+        "A champion who spells a final word correctly"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "spelling bees can carry meaning beyond spelling.",
+        "spelling contests have grown far too difficult.",
+        "rural spelling matches were better than national ones.",
+        "children should not compete in public contests."
+      ]
+    }
+  ]
+}

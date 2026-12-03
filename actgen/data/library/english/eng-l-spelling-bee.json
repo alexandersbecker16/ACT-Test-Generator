@@ -5,25 +5,70 @@
   "topic": "spelling bees",
   "length": "short",
   "paragraphs": [
-    "Long before it became a televised competition, the spelling bee was a fixture of the American schoolhouse. In the nineteenth century, pupils who learned to read from Noah Webster’s enormously popular speller ⟦U 1|often competes⟧ against one another at the front of the classroom, and entire communities sometimes gathered in the evenings to watch. The word “bee” had long been used for a gathering devoted to a shared task, such as a husking bee or a quilting bee, and a spelling match ⟦U 2|fit neatly into that tradition⟧.",
+    "Long before it became a televised competition, the spelling bee was a fixture of the American schoolhouse. In the nineteenth century, pupils who learned to read from Noah Webster’s enormously popular speller ⟦U 1|often competes⟧ against one another at the front of the classroom, and neighbors who had little formal schooling of their own sometimes gathered in the evenings to watch the contests. The word “bee” had long been used for a gathering devoted to a shared task, such as a husking bee or a quilting bee, and a spelling match ⟦U 2|fit neatly into that tradition⟧.",
     "The contest became national in 1925, when the Louisville Courier-Journal invited newspapers across the country to send their local champions to Washington, D.C. The winner, an eleven-year-old from Louisville named Frank ⟦U 3|Neuhauser clinched⟧ the title by correctly spelling “gladiolus,” ⟦U 4|the name of a tall garden flower⟧. The E. W. Scripps Company later assumed sponsorship of the event, which has grown to include spellers from many countries.",
-    "⟦U 5|The competition is usually held in late spring.⟧"
+    "Over the following decades, the words grew steadily more obscure, drawn from medicine, botany, and dozens of foreign languages, and the composure of young finalists facing an enormous audience became part of the spectacle. ⟦U 5|The competition is usually held in late spring.⟧"
   ],
   "questions": [
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "often competing", "often competed", "had often compete"], "answer": 2, "category": "CSE",
-     "explanation": "The plural subject “pupils” and the past-tense setting call for “competed.”"},
-    {"stem": "Which choice is least redundant in context?",
-     "choices": ["NO CHANGE", "fit neatly into that same tradition of similar gatherings", "fit neatly and suitably into that tradition", "fit neatly into that tradition, which it matched"], "answer": 0, "category": "KLA",
-     "explanation": "The original phrasing states the idea once; the other choices repeat it."},
-    {"stem": "Which choice makes the sentence most grammatically acceptable?",
-     "choices": ["NO CHANGE", "Neuhauser, clinched", "Neuhauser; clinched", "Neuhauser: clinched"], "answer": 1, "category": "CSE",
-     "explanation": "A comma must close the nonessential appositive that begins after “The winner.”"},
-    {"stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
-     "choices": ["evidence that the contest was difficult for adults.", "an explanation of why Neuhauser entered the contest.", "a brief explanation of what the winning word means.", "a detail showing that the contest was held outdoors."], "answer": 2, "category": "POW",
-     "explanation": "The phrase identifies “gladiolus” as the name of a flower, explaining the winning word."},
-    {"stem": "Given that all the choices are accurate, which one best concludes the essay by linking the modern contest to its schoolhouse origins?",
-     "choices": ["NO CHANGE", "Many spellers study word lists for months before the contest.", "Newspapers still report the winning word each year.", "Today’s finalists compete under television lights, but each still does what nineteenth-century pupils did at the front of a classroom: hears a word and spells it, one letter at a time."], "answer": 3, "category": "POW",
-     "explanation": "This choice connects the televised contest to the classroom matches described at the start of the essay."}
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "often competing",
+        "often competed",
+        "had often compete"
+      ],
+      "answer": 2,
+      "category": "CSE",
+      "explanation": "The plural subject “pupils” and the past-tense setting call for “competed.”"
+    },
+    {
+      "stem": "Which choice is least redundant in context?",
+      "choices": [
+        "NO CHANGE",
+        "fit neatly into that same tradition of similar gatherings",
+        "fit neatly and suitably into that tradition",
+        "fit neatly into that tradition, which it matched"
+      ],
+      "answer": 0,
+      "category": "KLA",
+      "explanation": "The original phrasing states the idea once; the other choices repeat it."
+    },
+    {
+      "stem": "Which choice makes the sentence most grammatically acceptable?",
+      "choices": [
+        "NO CHANGE",
+        "Neuhauser, clinched",
+        "Neuhauser; clinched",
+        "Neuhauser: clinched"
+      ],
+      "answer": 1,
+      "category": "CSE",
+      "explanation": "A comma must close the nonessential appositive that begins after “The winner.”"
+    },
+    {
+      "stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+      "choices": [
+        "evidence that the contest was difficult for adults.",
+        "an explanation of why Neuhauser entered the contest.",
+        "a brief explanation of what the winning word means.",
+        "a detail showing that the contest was held outdoors."
+      ],
+      "answer": 2,
+      "category": "POW",
+      "explanation": "The phrase identifies “gladiolus” as the name of a flower, explaining the winning word."
+    },
+    {
+      "stem": "Given that all the choices are accurate, which one best concludes the essay by linking the modern contest to its schoolhouse origins?",
+      "choices": [
+        "NO CHANGE",
+        "Many spellers study word lists for months before the contest.",
+        "Newspapers still report the winning word each year.",
+        "Today’s finalists compete under television lights, but each still does what nineteenth-century pupils did at the front of a classroom: hears a word and spells it, one letter at a time."
+      ],
+      "answer": 3,
+      "category": "POW",
+      "explanation": "This choice connects the televised contest to the classroom matches described at the start of the essay."
+    }
   ]
 }

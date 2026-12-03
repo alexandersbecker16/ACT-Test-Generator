@@ -2,7 +2,7 @@
   "id": "hum-c-smallpox-vaccination",
   "kind": "informational_humanities",
   "label": "INFORMATIONAL",
-  "topic": "smallpox vaccination",
+  "topic": "vaccination",
   "intro": "This passage, adapted from a history of public health campaigns, was written for this practice test.",
   "paragraphs": [
     "In October 1977, a hospital cook named Ali Maow Maalin developed a fever and then a rash in the Somali port town of Merca. The illness was smallpox, and he recovered from it, but the true significance of his case was understood only gradually, as months passed without another natural infection being reported anywhere in the world. He turned out to be the last person known to have caught the disease in the ordinary way, and his recovery marked the end of an illness that had killed hundreds of millions of people in the twentieth century alone.",
@@ -14,59 +14,86 @@
     "Two features of the smallpox story help explain why it remains the only human disease ever eradicated. The virus infected only people, so it had no animal reservoir in which to hide, and its distinctive rash made cases relatively easy to recognize even for workers with little medical training. In 1980 the World Health Assembly formally declared the world free of smallpox, closing a chapter that had opened with a milkmaid’s hand and ended with a cook in a coastal town."
   ],
   "questions": [
-    {"stem": "The main purpose of the passage is to:", "choices": [
-      "trace the long history of efforts that ended smallpox.",
-      "argue that variolation was safer than Jenner’s vaccine.",
-      "describe the medical career of D. A. Henderson.",
-      "explain why vaccines are hard to preserve at sea."
-    ]},
-    {"stem": "The main point of the second paragraph is that:", "choices": [
-      "eradication relied on finding cases and vaccinating those nearby.",
-      "the eradication program vaccinated nearly every person on earth.",
-      "Henderson invented the vaccine used in the 1967 program.",
-      "the campaign failed until it reached the town of Merca."
-    ]},
-    {"stem": "It can reasonably be inferred from the passage that Maalin’s importance was not recognized right away because:", "choices": [
-      "no one could know he was last until later.",
-      "doctors in Merca misidentified his illness at first.",
-      "his recovery made his case seem unimportant.",
-      "the program kept its records secret until 1980."
-    ]},
-    {"stem": "The information in paragraph 5 primarily functions to:", "choices": [
-      "show that deliberate inoculation existed before Jenner’s work.",
-      "explain how the bifurcated needle delivered the vaccine.",
-      "describe how cowpox protected milkmaids from smallpox.",
-      "argue that Montagu deserves credit for eradication."
-    ]},
-    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
-      "conveys the author’s mixed personal feelings about an episode.",
-      "provides the only account of a vaccination procedure.",
-      "describes events that took place in the twentieth century.",
-      "explains the origin of the word vaccine."
-    ]},
-    {"stem": "According to the passage, the Balmis expedition kept the vaccine alive during the voyage by:", "choices": [
-      "passing cowpox from one boy’s arm to another’s.",
-      "storing dried material in sealed glass containers.",
-      "carrying infected cows aboard the ship.",
-      "scratching smallpox material into sailors’ skin."
-    ]},
-    {"stem": "In the passage, the author compares the bifurcated needle to:", "choices": [
-      "a tiny tuning fork.",
-      "a protective ring around an outbreak.",
-      "a milkmaid’s blistered hand.",
-      "an elaborate medical procedure."
-    ]},
-    {"stem": "The author most likely mentions that smallpox infected only people in order to:", "choices": [
-      "help explain why the disease could be eradicated.",
-      "show why cowpox was more dangerous than smallpox.",
-      "explain why villages lacked electricity and supplies.",
-      "contrast smallpox with the mild illness of milkmaids."
-    ]},
-    {"stem": "As it is used in paragraph 4, the word *exposed* most nearly means:", "choices": [
-      "subjected to contact with.",
-      "revealed as dishonest.",
-      "left without shelter from.",
-      "displayed for viewing."
-    ]}
+    {
+      "stem": "The main purpose of the passage is to:",
+      "choices": [
+        "trace the long history of efforts that ended smallpox.",
+        "argue that variolation was safer than Jenner’s vaccine.",
+        "describe the medical career of D. A. Henderson.",
+        "explain why vaccines are hard to preserve at sea."
+      ]
+    },
+    {
+      "stem": "The main point of the second paragraph is that:",
+      "choices": [
+        "eradication relied on finding cases and vaccinating those nearby.",
+        "the eradication program vaccinated nearly every person on earth.",
+        "Henderson invented the vaccine used in the 1967 program.",
+        "the campaign failed until it reached the town of Merca."
+      ]
+    },
+    {
+      "stem": "It can reasonably be inferred from the passage that Maalin’s importance was not recognized right away because:",
+      "choices": [
+        "no one could know he was last until later.",
+        "doctors in Merca misidentified his illness at first.",
+        "his recovery made his case seem unimportant.",
+        "the program kept its records secret until 1980."
+      ]
+    },
+    {
+      "stem": "The information in paragraph 5 primarily functions to:",
+      "choices": [
+        "show that deliberate inoculation existed before Jenner’s work.",
+        "explain how the bifurcated needle delivered the vaccine.",
+        "describe how cowpox protected milkmaids from smallpox.",
+        "argue that Montagu deserves credit for eradication."
+      ]
+    },
+    {
+      "stem": "The sixth paragraph differs from the rest of the passage in that it:",
+      "choices": [
+        "conveys the author’s mixed personal feelings about an episode.",
+        "provides the only account of a vaccination procedure.",
+        "describes events that took place in the twentieth century.",
+        "explains the origin of the word vaccine."
+      ]
+    },
+    {
+      "stem": "According to the passage, the Balmis expedition kept the vaccine alive during the voyage by:",
+      "choices": [
+        "passing cowpox from one boy’s arm to another’s.",
+        "storing dried material in sealed glass containers.",
+        "carrying infected cows aboard the ship.",
+        "scratching smallpox material into sailors’ skin."
+      ]
+    },
+    {
+      "stem": "In the passage, the author compares the bifurcated needle to:",
+      "choices": [
+        "a tiny tuning fork.",
+        "a protective ring around an outbreak.",
+        "a milkmaid’s blistered hand.",
+        "an elaborate medical procedure."
+      ]
+    },
+    {
+      "stem": "The author most likely mentions that smallpox infected only people in order to:",
+      "choices": [
+        "help explain why the disease could be eradicated.",
+        "show why cowpox was more dangerous than smallpox.",
+        "explain why villages lacked electricity and supplies.",
+        "contrast smallpox with the mild illness of milkmaids."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *exposed* most nearly means:",
+      "choices": [
+        "subjected to contact with.",
+        "revealed as dishonest.",
+        "left without shelter from.",
+        "displayed for viewing."
+      ]
+    }
   ]
 }

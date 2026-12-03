@@ -70,8 +70,8 @@ def _write_state(st: dict) -> None:
         pass
 
 
-def choose(kind: str, rng, track: bool) -> dict | None:
-    items = load(kind)
+def choose(kind: str, rng, track: bool, avoid_topics=()) -> dict | None:
+    items = [it for it in load(kind) if not it.get("topic") or it.get("topic") not in set(avoid_topics)] or load(kind)
     if not items:
         return None
     if not track:

@@ -1,0 +1,101 @@
+{
+  "id": "pair-c-county-fairs",
+  "kind": "paired_informational",
+  "label": "INFORMATIONAL",
+  "topic": "county fairs",
+  "intro": "Passage A is adapted from an article about the history of agricultural fairs in the United States. Passage B is adapted from an essay by a woman who raised livestock as a girl. Both passages were written for this practice test.",
+  "paragraphs": [
+    "The American agricultural fair was invented, in its modern form, as an instrument of improvement. In 1807 Elkanah Watson, a merchant who had retired to a farm near Pittsfield, Massachusetts, displayed a pair of merino sheep on the town square, hoping that his neighbors would admire the fine wool and begin raising the breed themselves, since its fleece was considerably finer than that of the sheep then common in New England. The exhibition drew enough attention that Watson and other local farmers organized the Berkshire Agricultural Society a few years later and began holding an annual show, with cash prizes for the best livestock, crops, and household manufactures.",
+    "Watson’s idea spread rapidly, carried by the conviction that farmers learned more from seeing a superior animal than from reading about one. Agricultural societies formed in county after county, and by the middle of the nineteenth century, many states had begun sponsoring fairs of their own. The Iowa State Fair, first held in 1854, became one of the largest, and its celebrated sculpture of a cow carved from butter, introduced in 1911, remains a favorite exhibit more than a century later.",
+    "In the early twentieth century, the fair acquired a new set of participants. Agricultural educators, convinced that farm children would adopt new methods more readily than their parents, organized clubs in which young people raised corn, tomatoes, or livestock under the guidance of county agents. One such club, founded by the school superintendent A. B. Graham in Clark County, Ohio, in 1902, is often cited among the forerunners of 4-H. After Congress established the Cooperative Extension Service in 1914, these clubs spread throughout the country, and the fair became the place where their members presented a year’s work to judges and the public.",
+    "Over time, the educational purpose of the fair has had to share space with amusement. Carnival rides, grandstand concerts, and fried food now draw far larger crowds than the livestock barns, and many fairgoers have never lived on a farm or even met a person who works on one, a reflection of the long decline in the share of Americans engaged in agriculture. Organizers nonetheless continue to describe the fair’s central mission as agricultural, and the judging of animals and produce remains, at least officially, the reason the gates open each summer.",
+    "I have read the histories, and I know that the fair was meant to teach farmers to raise better sheep and heavier cattle, but I do not think that is what it taught me, and I am not sure it is what the fair is really for. I raised a steer for 4-H every year from the time I was ten until I left for college, and I won exactly one ribbon, a yellow one for third place, in a class with four entries. Whatever improvement the fair was supposed to produce in the county’s cattle, my animals did not contribute much to it.",
+    "What the fair produced instead was a week in which the entire county came to the same place at the same time. Families who lived thirty miles apart and saw each other only at funerals sat on hay bales together outside the cattle barn. The man who owned the feed store judged the pie contest, and the woman who taught me algebra ran the ring toss to raise money for the volunteer fire department. Nobody who passed through the barns that week was seriously studying livestock, whatever the program said; they were looking for one another, catching up on births and harvests and quarrels that had accumulated since the previous August.",
+    "There was also, every year, the sale, which no history of the fair I have read describes in any detail. At the end of fair week, 4-H members led their animals through an auction ring, and local businesses bid on them, usually paying far more than market price as a way of supporting the club. I learned there, at twelve, what it costs to care for something for a year and then let it go, and I learned that the grown-ups bidding knew exactly what it cost me, because many of them had stood in that ring themselves.",
+    "The histories call the fair an agricultural institution, and on paper it is one. But the lessons I took home from it had little to do with farming, and I suspect most of the people on those hay bales would say the same if anyone thought to ask them, which, as far as I can tell from the histories, no one ever has."
+  ],
+  "pair_split": 4,
+  "questions": [
+    {
+      "stem": "According to Passage A, Elkanah Watson displayed merino sheep in 1807 because he hoped that:",
+      "choices": [
+        "his neighbors would begin raising the breed.",
+        "the state would sponsor an annual fair.",
+        "children would form clubs to raise livestock.",
+        "buyers would pay high prices at auction."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 4, the word *share* most nearly means:",
+      "choices": [
+        "divide.",
+        "tell.",
+        "own stock in.",
+        "give away."
+      ]
+    },
+    {
+      "stem": "Based on Passage A, which statement best captures how youth clubs became part of the fair?",
+      "choices": [
+        "Educators organized farm children to learn and show new methods.",
+        "Carnival owners invited children to compete for prizes.",
+        "Watson required young people to exhibit their parents’ sheep.",
+        "State fairs replaced adult contests with children’s contests."
+      ]
+    },
+    {
+      "stem": "Which of the following details does the author of Passage B highlight as evidence that her animals did little to improve the county’s cattle?",
+      "choices": [
+        "She won only one third-place ribbon.",
+        "Her steer sold below market price.",
+        "The feed store owner judged her animal.",
+        "Her family lived thirty miles from the fair."
+      ]
+    },
+    {
+      "stem": "In the context of Passage B, the main point of the second paragraph of Passage B is that the fair:",
+      "choices": [
+        "brought scattered members of the county together.",
+        "raised most of the fire department’s budget.",
+        "attracted serious students of livestock breeding.",
+        "was run entirely by schoolteachers."
+      ]
+    },
+    {
+      "stem": "Based on Passage B, it can reasonably be inferred that the adults bidding at the auction:",
+      "choices": [
+        "understood the author’s grief from experience.",
+        "wanted to buy the best cattle cheaply.",
+        "disapproved of children raising livestock.",
+        "were mostly strangers from outside the county."
+      ]
+    },
+    {
+      "stem": "Compared to Passage A, Passage B focuses more on:",
+      "choices": [
+        "the social and emotional side of the fair.",
+        "the fair’s origins in agricultural reform.",
+        "the founding of the Cooperative Extension Service.",
+        "the history of the Iowa State Fair."
+      ]
+    },
+    {
+      "stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+      "choices": [
+        "An auction in which youth members sell their animals",
+        "Young people raising livestock through clubs",
+        "Judges evaluating animals and produce",
+        "Fairgoers drawn by things other than livestock"
+      ]
+    },
+    {
+      "stem": "The authors of both passages would most likely agree that:",
+      "choices": [
+        "the fair has come to mean more than farming.",
+        "the fair no longer has any agricultural purpose.",
+        "4-H clubs should stop holding livestock auctions.",
+        "carnival rides have ruined the county fair."
+      ]
+    }
+  ]
+}

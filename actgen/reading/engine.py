@@ -348,7 +348,7 @@ def build_section(rng, source: str = "library", track: bool = False, model: str 
                 if item:
                     p = library.to_passage(item, pos, rng)
         if p is None and source != "procedural" and not (source == "auto" and track and library.remaining(kind) == 0):
-            item = library.choose(kind, rng, track)
+            item = library.choose(kind, rng, track, [q.meta.get("topic") for q in passages])
             if item:
                 p = library.to_passage(item, pos, rng)
         if p is None:
