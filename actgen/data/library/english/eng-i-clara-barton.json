@@ -1,0 +1,38 @@
+{
+  "id": "eng-i-clara-barton",
+  "title": "Relief Without Borders",
+  "genre": "profile",
+  "topic": "clara barton",
+  "length": "short",
+  "paragraphs": [
+    "When the Civil War began in 1861, Clara Barton was working as a clerk in the United States Patent Office, one of the first women to hold such a post in the federal government. Dismayed by the shortage of supplies for wounded soldiers, she began gathering bandages, food, and medicine and carrying them to the front herself. At the Battle of ⟦U 1|Antietam in 1862 she⟧ tended wounded men so near the fighting that a bullet passed through her sleeve and killed the soldier she was helping. One ⟦U 2|grateful and thankful⟧ surgeon later called her the “angel of the battlefield.”",
+    "After the war, Barton directed an office that helped thousands of anxious families learn the fate of soldiers listed as missing. Exhausted by years of relentless work, she then traveled to Europe to recover her ⟦U 3|health; there, she⟧ learned of the International Committee of the Red Cross and saw its volunteers aid the wounded during the Franco-Prussian War. ⟦BOX 4⟧ Returning home, she lobbied reluctant officials for years before founding the American Red Cross in 1881, and the following year the United States ratified the Geneva Convention. ⟦U 5|Barton died in 1912 at her home in Glen Echo, Maryland.⟧"
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "Antietam in 1862, she", "Antietam, in 1862 she", "Antietam, in 1862, she,"], "answer": 1, "category": "CSE",
+     "explanation": "A comma is needed after the introductory phrase “At the Battle of Antietam in 1862,” and no comma belongs after the subject."},
+    {"stem": "Which choice is least redundant in context?",
+     "choices": ["NO CHANGE", "thankful and appreciative", "grateful", "grateful, thankful,"], "answer": 2, "category": "KLA",
+     "explanation": "“Grateful” and “thankful” mean the same thing, so only one is needed."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "health, there, she", "health there she", "health, there she"], "answer": 0, "category": "CSE",
+     "explanation": "A semicolon correctly separates the two independent clauses; the other choices create comma splices or a run-on."},
+    {"stem": "At this point, the writer is considering adding the following accurate sentence:",
+     "quote": "Watching trained volunteers bring aid to soldiers on both sides convinced her that the United States needed a similar organization.",
+     "stem_after": "Should the writer make this addition here?",
+     "choices": ["Yes, because it explains why Barton chose to stay in Europe permanently.",
+                 "Yes, because it explains Barton’s motivation and leads into her campaign to found the American Red Cross.",
+                 "No, because it repeats information stated in the previous sentence.",
+                 "No, because it distracts from the paragraph’s focus on Barton’s work in Europe."],
+     "answer": 1, "category": "POW",
+     "explanation": "The sentence links what Barton saw in Europe to her decision to found the American Red Cross."},
+    {"stem": "Given that all the choices are accurate, which one best concludes the essay by emphasizing the lasting impact of Barton’s work?",
+     "choices": ["Barton died in 1912 at her home in Glen Echo, Maryland.",
+                 "The Franco-Prussian War ended in 1871.",
+                 "Barton had worked as a schoolteacher before moving to Washington.",
+                 "She led the organization until 1904, broadening its mission to include relief after floods, fires, and other peacetime disasters, a role it still fills today."],
+     "answer": 3, "category": "POW",
+     "explanation": "Only this choice shows how Barton’s organization continues to serve the public."}
+  ]
+}

@@ -40,6 +40,14 @@ KLA = {"redundancy": ("Which choice is least redundant in context?",
        "tone": ("Which choice most effectively maintains the essay’s tone?",
                 "three versions in a clearly too-casual or slangy tone")}
 
+TRANSITIONS = {"contrast": ["However", "Nevertheless", "Even so", "Still"],
+               "cause": ["As a result", "Therefore", "Consequently", "For this reason"],
+               "addition": ["Moreover", "In addition", "Furthermore", "Also"],
+               "example": ["For example", "For instance"],
+               "time": ["Later", "Eventually", "Afterward", "Soon"]}
+COMPATIBLE = {("addition", "example"), ("example", "addition"), ("time", "addition"), ("addition", "time"),
+              ("cause", "time"), ("time", "cause")}       # pairs too close to serve as clearly wrong answers
+
 PLAN = {"long": dict(n=4, words=70), "short": dict(n=3, words=62)}
 
 
@@ -132,23 +140,20 @@ def write_passage(length: str, mix: tuple, rng, call, log=print) -> dict | None:
                 got = dict(kind=kind, span=span, right=span, wrong=vers)
             elif kind == "transition":
                 prev = sents[pi][si - 1]
-                d = st.json(f"Previous sentence: {prev}\nNext sentence: {sent}\n\nGive the most logical transition "
-                            "word or phrase to begin the next sentence, and three transitions that would be "
-                            "illogical there (e.g. contrast where there is no contrast). Reply with JSON only: "
-                            "{\"best\": \"However\", \"illogical\": [\"...\", \"...\", \"...\"]}")
-                if not d or not d.get("best") or len(d.get("illogical", [])) < 3:
+                d = st.json(f"Sentence 1: {prev}\nSentence 2: {sent}\n\nHow does sentence 2 relate to sentence 1? "
+                            "Choose exactly one: contrast, cause, addition, example, time. "
+                            "Reply with JSON only: {\"relation\": \"...\"}")
+                rel = str((d or {}).get("relation", "")).strip().lower()
+                if rel not in TRANSITIONS:
                     continue
-                best = str(d["best"]).strip().rstrip(",")
-                bad = [str(x).strip().rstrip(",") for x in d["illogical"][:3]]
-                if len({best.lower(), *[b.lower() for b in bad]}) < 4:
-                    continue
-                first = sent[0].lower() + sent[1:] if not sent.startswith(("I ", "I'")) and not re.match(
-                    r"[A-Z][a-z]+ [A-Z]", sent) else sent
-                new_sent = f"{best}, {first}"
+                best = rng.choice(TRANSITIONS[rel])
+                pool = [w for r in TRANSITIONS if r != rel and (rel, r) not in COMPATIBLE for w in TRANSITIONS[r]]
+                bad = rng.sample(pool, 3)
+                first = sent if re.match(r"(I\b|[A-Z][a-z]+ [A-Z]|[A-Z]{2})", sent) else sent[0].lower() + sent[1:]
                 if not _blind(st, f"Previous sentence: {prev}", "Which sentence follows most logically?",
                               [f"{t}, {first}" for t in [best] + bad], 0):
                     continue
-                sents[pi][si] = new_sent
+                sents[pi][si] = f"{best}, {first}"
                 got = dict(kind=kind, span=best + ",", right=best + ",", wrong=[b + "," for b in bad])
             elif kind == "goal":
                 d = st.json(f"{ctx}\n\nThe last sentence of this paragraph is: {sent}\nWrite three other sentences "

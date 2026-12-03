@@ -2,7 +2,7 @@
   "id": "hum-c-census",
   "kind": "informational_humanities",
   "label": "INFORMATIONAL",
-  "topic": "census taking",
+  "topic": "census",
   "intro": "This passage, adapted from an article on the history of government record keeping, was written for this practice test.",
   "paragraphs": [
     "The framers of the United States Constitution did not ask the new government to count its people out of curiosity. Article I required an enumeration every ten years because seats in the House of Representatives, along with certain taxes, were to be divided among the states according to population. Counting was therefore woven into the machinery of representation from the start, and every census since has carried a political weight that ordinary statistics rarely bear. A miscount is never merely an error of arithmetic, because it can shift power from one state to another for an entire decade.",
@@ -14,59 +14,86 @@
     "Such glimpses are possible only after a long delay, since individual census records are kept confidential for seventy-two years before they are opened to the public. Researchers hoping to study the 1890 count in detail have been disappointed for a different reason, because most of its original schedules were destroyed after a fire in a government building in Washington in 1921. The census that first proved the power of mechanical counting thus survives largely through its totals, while the names it recorded have mostly been lost, an outcome that reminds us how fragile even official memory can be."
   ],
   "questions": [
-    {"stem": "The main purpose of the passage is to:", "choices": [
-      "explain the census’s purpose and how counting methods changed.",
-      "argue that the census should no longer determine representation.",
-      "describe the founding of International Business Machines.",
-      "explain how genealogists trace their family histories."
-    ]},
-    {"stem": "The main point of the third paragraph is that:", "choices": [
-      "hand tallying of the 1880 census took nearly a decade.",
-      "the 1880 census asked fewer questions than earlier ones.",
-      "Hollerith’s machines first counted the 1880 population.",
-      "the 1890 census began before the 1880 count ended."
-    ]},
-    {"stem": "It can reasonably be inferred from the passage that undercounting in a census matters because it:", "choices": [
-      "can reduce a group’s share of representation.",
-      "prevents records from being released after seventy-two years.",
-      "forces clerks to tally results entirely by hand.",
-      "causes original schedules to be destroyed."
-    ]},
-    {"stem": "The information in paragraph 4 primarily functions to:", "choices": [
-      "explain how Hollerith’s tabulating machines recorded and counted answers.",
-      "describe how marshals traveled to collect census information.",
-      "show why the 1890 schedules were lost in a fire.",
-      "explain why the Constitution required a census."
-    ]},
-    {"stem": "The sixth paragraph differs from the rest of the passage in that it:", "choices": [
-      "describes the author’s personal search of a census record.",
-      "explains how the census is used to divide House seats.",
-      "presents statistics from the 1790 census.",
-      "describes a machine used to process census data."
-    ]},
-    {"stem": "According to the passage, most of the original 1890 census schedules were:", "choices": [
-      "destroyed after a fire in 1921.",
-      "kept secret for seventy-two years.",
-      "sold to Hollerith’s tabulating company.",
-      "misspelled by careless enumerators."
-    ]},
-    {"stem": "In the passage, the author compares Hollerith’s punched card to:", "choices": [
-      "a ticket describing a citizen rather than a journey.",
-      "a sheet of hand-drawn tally marks.",
-      "a counting dial advanced by electricity.",
-      "a handwritten record of a household."
-    ]},
-    {"stem": "The author most likely mentions that Jefferson and Washington suspected the 1790 total was too low in order to:", "choices": [
-      "show that concerns about undercounting are very old.",
-      "prove that the first census was carefully conducted.",
-      "explain why marshals traveled on horseback.",
-      "criticize Jefferson’s supervision of the census."
-    ]},
-    {"stem": "As it is used in paragraph 6, the word *returns* most nearly means:", "choices": [
-      "official reports.",
-      "profits on investments.",
-      "trips back home.",
-      "replies in a game."
-    ]}
+    {
+      "stem": "The main purpose of the passage is to:",
+      "choices": [
+        "explain the census’s purpose and how counting methods changed.",
+        "argue that the census should no longer determine representation.",
+        "describe the founding of International Business Machines.",
+        "explain how genealogists trace their family histories."
+      ]
+    },
+    {
+      "stem": "The main point of the third paragraph is that:",
+      "choices": [
+        "hand tallying of the 1880 census took nearly a decade.",
+        "the 1880 census asked fewer questions than earlier ones.",
+        "Hollerith’s machines first counted the 1880 population.",
+        "the 1890 census began before the 1880 count ended."
+      ]
+    },
+    {
+      "stem": "It can reasonably be inferred from the passage that undercounting in a census matters because it:",
+      "choices": [
+        "can reduce a group’s share of representation.",
+        "prevents records from being released after seventy-two years.",
+        "forces clerks to tally results entirely by hand.",
+        "causes original schedules to be destroyed."
+      ]
+    },
+    {
+      "stem": "The information in paragraph 4 primarily functions to:",
+      "choices": [
+        "explain how Hollerith’s tabulating machines recorded and counted answers.",
+        "describe how marshals traveled to collect census information.",
+        "show why the 1890 schedules were lost in a fire.",
+        "explain why the Constitution required a census."
+      ]
+    },
+    {
+      "stem": "The sixth paragraph differs from the rest of the passage in that it:",
+      "choices": [
+        "describes the author’s personal search of a census record.",
+        "explains how the census is used to divide House seats.",
+        "presents statistics from the 1790 census.",
+        "describes a machine used to process census data."
+      ]
+    },
+    {
+      "stem": "According to the passage, most of the original 1890 census schedules were:",
+      "choices": [
+        "destroyed after a fire in 1921.",
+        "kept secret for seventy-two years.",
+        "sold to Hollerith’s tabulating company.",
+        "misspelled by careless enumerators."
+      ]
+    },
+    {
+      "stem": "In the passage, the author compares Hollerith’s punched card to:",
+      "choices": [
+        "a ticket describing a citizen rather than a journey.",
+        "a sheet of hand-drawn tally marks.",
+        "a counting dial advanced by electricity.",
+        "a handwritten record of a household."
+      ]
+    },
+    {
+      "stem": "The author most likely mentions that Jefferson and Washington suspected the 1790 total was too low in order to:",
+      "choices": [
+        "show that concerns about undercounting are very old.",
+        "prove that the first census was carefully conducted.",
+        "explain why marshals traveled on horseback.",
+        "criticize Jefferson’s supervision of the census."
+      ]
+    },
+    {
+      "stem": "As it is used in paragraph 6, the word *returns* most nearly means:",
+      "choices": [
+        "official reports.",
+        "profits on investments.",
+        "trips back home.",
+        "replies in a game."
+      ]
+    }
   ]
 }

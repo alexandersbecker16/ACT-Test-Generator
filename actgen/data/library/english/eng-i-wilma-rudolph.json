@@ -1,0 +1,33 @@
+{
+  "id": "eng-i-wilma-rudolph",
+  "title": "The Gazelle from Clarksville",
+  "genre": "profile",
+  "topic": "wilma rudolph",
+  "length": "short",
+  "paragraphs": [
+    "Wilma Rudolph, the twentieth of twenty-two children in a Tennessee family, contracted polio as a young child, and doctors doubted that she would ever walk normally. For years she wore a metal brace on her left leg. Her mother regularly took her by bus to a hospital in Nashville, some fifty miles away, for treatment⟦U 1|; while⟧ her brothers and sisters took turns massaging the weakened leg at home. By the age of twelve, Rudolph had discarded the brace, and ⟦U 2|soon afterward⟧ she was starring on her high school basketball team.",
+    "Recruited by Ed Temple, the coach of the celebrated women’s track program at Tennessee State University, Rudolph won a bronze medal in a relay at the 1956 Olympic Games when she was only sixteen. Four years later, in Rome, she won the 100-meter and 200-meter dashes and anchored the victorious relay team, becoming the first American woman to win three gold medals in track and field at a single ⟦U 3|Olympics, her⟧ long, fluid stride ⟦U 4|got⟧ her the nickname “the Black Gazelle” in the European press.",
+    "When Clarksville, ⟦U 5|the segregated town where she had grown up,⟧ planned a celebration to welcome her home, Rudolph refused to attend unless it was open to Black and white residents alike. The parade and banquet that followed are remembered as the first integrated events in the town’s history, and her triumph on the track became a victory beyond it as well."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", ", while", "; and, while", ". While"], "answer": 1, "category": "CSE",
+     "explanation": "The dependent clause beginning with “while” must be joined to the main clause with a comma; a semicolon or period would leave it as a fragment."},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "in contrast", "for example", "nevertheless"], "answer": 0, "category": "POW",
+     "explanation": "“Soon afterward” correctly signals the next step in the sequence of Rudolph’s recovery."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "Olympics her", "Olympics, and her,", "Olympics; her"], "answer": 3, "category": "CSE",
+     "explanation": "A semicolon correctly joins the two independent clauses, avoiding the comma splice in the original."},
+    {"stem": "Which choice is clearest and most precise in context?",
+     "choices": ["NO CHANGE", "did", "earned", "had"], "answer": 2, "category": "KLA",
+     "explanation": "“Earned” precisely conveys that her stride won her the nickname."},
+    {"stem": "If the writer were to delete the underlined portion (adjusting the punctuation as needed), the paragraph would primarily lose:",
+     "choices": ["an explanation of why Rudolph moved away from Clarksville.",
+                 "a description of the celebration held in Rudolph’s honor.",
+                 "evidence that Rudolph had trained in Clarksville as a teenager.",
+                 "a detail that underscores the significance of Rudolph’s demand."],
+     "answer": 3, "category": "POW",
+     "explanation": "Knowing that the town was segregated shows why Rudolph’s insistence on an integrated celebration mattered."}
+  ]
+}

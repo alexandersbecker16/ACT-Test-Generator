@@ -1,0 +1,34 @@
+{
+  "id": "eng-i-jim-thorpe",
+  "title": "The Medals Returned",
+  "genre": "profile",
+  "topic": "jim thorpe",
+  "length": "short",
+  "paragraphs": [
+    "Jim Thorpe, a member of the Sac and Fox Nation, was born in 1887 in what is now Oklahoma. At the Carlisle Indian Industrial School in Pennsylvania, he played football under the renowned coach Glenn “Pop” Warner and ⟦U 1|competing⟧ in nearly every track-and-field event the school offered, displaying a versatility that astonished teammates and opponents alike.",
+    "At the 1912 Olympic Games in Stockholm, Thorpe won both the pentathlon and the decathlon, and Sweden’s King Gustav V reportedly told him that he was the greatest athlete in the world. ⟦U 2|Therefore,⟧ his triumph proved short-lived. In 1913, officials learned that he had ⟦U 3|been paid modest sums⟧ for playing minor-league baseball during two summers, and because the Olympics were then restricted to amateurs, he was stripped of ⟦U 4|his’ medals⟧ and his records were struck from the official results.",
+    "Thorpe went on to play major-league baseball and professional football, and in 1920 he became the first president of the organization that would later be renamed the National Football League. The campaign to restore his Olympic standing outlived him by decades. In 1982, nearly thirty years after his death, the International Olympic Committee reinstated him as a co-champion, and in 2022 it finally recognized him as the sole winner of both events."
+  ],
+  "questions": [
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "competes", "competed", "having competed"], "answer": 2, "category": "CSE",
+     "explanation": "The past-tense “competed” is parallel with “played,” the other verb joined by “and.”"},
+    {"stem": "Which transition word or phrase is most logical in context?",
+     "choices": ["NO CHANGE", "However,", "Likewise,", "As a result,"], "answer": 1, "category": "POW",
+     "explanation": "“However” signals the contrast between Thorpe’s glorious victory and its brief duration."},
+    {"stem": "Which choice most effectively maintains the essay’s tone?",
+     "choices": ["NO CHANGE", "raked in some quick cash", "scored a little dough", "pocketed a few bucks"], "answer": 0, "category": "KLA",
+     "explanation": "“Been paid modest sums” keeps the essay’s formal tone; the other choices are slang."},
+    {"stem": "Which choice makes the sentence most grammatically acceptable?",
+     "choices": ["NO CHANGE", "his medal’s", "he’s medals", "his medals"], "answer": 3, "category": "CSE",
+     "explanation": "The possessive pronoun “his” never takes an apostrophe, and the plural “medals” needs none either."},
+    {"stem": "Suppose the writer’s primary purpose had been to describe the history of the Olympic decathlon. Would this essay accomplish that purpose?",
+     "whole": true,
+     "choices": ["Yes, because it describes Thorpe’s victory in the 1912 decathlon.",
+                 "No, because it focuses on one athlete’s career and the long dispute over his medals.",
+                 "Yes, because it explains how the rules for amateur athletes changed over time.",
+                 "No, because it is mainly about the founding of professional football."],
+     "answer": 1, "category": "POW",
+     "explanation": "The essay profiles Thorpe rather than tracing the history of the decathlon as an event."}
+  ]
+}
