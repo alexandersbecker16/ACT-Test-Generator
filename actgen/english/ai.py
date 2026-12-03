@@ -55,12 +55,12 @@ CONNECTIVE = (r"^(However|Still|Yet|But|Thus|Therefore|Moreover|Furthermore|In a
 PLAN = {"long": dict(n=4, words=72), "short": dict(n=3, words=62)}   # aim mid-range; the model lands within ~15%
 
 
-def _essay(st, length, rng):
+def _essay(st, length, rng, avoid_topics=()):
     cfg = PLAN[length]
     LS.PLAN["eng_" + length] = dict(n=cfg["n"], words=cfg["words"], brief=(
         "a polished essay for the ACT English test: clear, mature, magazine-style prose with varied, fairly long "
         "sentences and precise vocabulary. Use only facts you are sure of (or make it a personal narrative)"))
-    body = LS.write_text(st, "eng_" + length, rng.choice(TOPICS), min_words=170 if length == "short" else 245,
+    body = LS.write_text(st, "eng_" + length, rng.choice([t for t in TOPICS if t not in set(avoid_topics)] or TOPICS), min_words=170 if length == "short" else 245,
                          max_words=295 if length == "short" else 395)
     return body
 
@@ -90,8 +90,27 @@ def _span_item(st, sent, kind, rng):
                 continue                       # a version spills past the span and would duplicate a word
             if kind == "redundancy" and not all(len(v.split()) >= len(span.split()) + 2 for v in vers):
                 continue                       # redundant versions must actually be wordier
+            if kind == "grammar" and not all(_near(span, v) for v in vers):
+                continue                       # an error version changes a word or two, not the wording
             return span, vers
     return None
+
+
+def _near(a: str, b: str) -> bool:
+    wa, wb = a.lower().split(), b.lower().split()
+    return abs(len(wa) - len(wb)) <= 2 and len(set(wa) ^ set(wb)) <= 3
+
+
+def _more_correct(st, right: str, wrong: str) -> bool:
+    """Small models call nearly any sentence grammatical, but they can say which of two is correct.
+    Ask in both orders so a habit of answering "A" cannot pass a bad item."""
+    for x, y, want in ((right, wrong, "A"), (wrong, right, "B")):
+        d = st.json(f"A. {x}\nB. {y}\n\nOne of these sentences contains a grammar or usage error (word form, "
+                    "agreement, article, tense, pronoun, punctuation). Which sentence is correct? "
+                    "Reply with JSON only: {\"answer\": \"A\"}")
+        if str((d or {}).get("answer", "")).strip()[:1].upper() != want:
+            return False
+    return True
 
 
 def _blind(st, context: str, question: str, options: list[str], right: int) -> bool:
@@ -144,11 +163,11 @@ def _slots(mix):
     return ["grammar"] * cse + kla_kinds + pow_kinds
 
 
-def write_passage(length: str, mix: tuple, rng, call, log=print) -> dict | None:
+def write_passage(length: str, mix: tuple, rng, call, log=print, avoid_topics=()) -> dict | None:
     st = LS.Step(call, log)
     st.extra = {"narration": "first"}
     log(f"  writing a {length} English essay...")
-    body = _essay(st, length, rng)
+    body = _essay(st, length, rng, avoid_topics)
     if not body:
         return None
     paras = body["paragraphs"]
@@ -180,6 +199,8 @@ def write_passage(length: str, mix: tuple, rng, call, log=print) -> dict | None:
                 opts = [sent.replace(span, v, 1) for v in vers]
                 question = ("Which version of the sentence is most grammatically correct?" if kind == "grammar"
                             else KLA[kind][0])
+                if kind == "grammar" and not all(_more_correct(st, sent, o) for o in opts):
+                    continue                   # every wrong version must contain a real error
                 if not _blind(st, ctx, question, [sent] + opts, 0):
                     continue
                 got = dict(kind=kind, span=span, right=span, wrong=vers)
@@ -247,8 +268,9 @@ def write_passage(length: str, mix: tuple, rng, call, log=print) -> dict | None:
                 does, nope = _third_person(does), _third_person(nope)
                 if not does or not nope:
                     continue
-                if focus[:1].isupper() and focus.split()[0].lower() in ("the", "a", "an", "how", "why", "what"):
-                    focus = focus[0].lower() + focus[1:]
+                first_word = focus.split()[0]
+                if first_word[:1].isupper() and not re.search(r"[a-z,;] " + re.escape(first_word) + r"\b", paras[pi]):
+                    focus = focus[0].lower() + focus[1:]   # keep capitals only for names the paragraph capitalizes
                 if relevant:
                     right = f"Yes, because it {does}."
                     wrong = [f"Yes, because it {nope}.", f"No, because it strays from the paragraph's focus on {focus}.",
@@ -268,7 +290,10 @@ def write_passage(length: str, mix: tuple, rng, call, log=print) -> dict | None:
         if not got:
             log(f"    could not make a {kind} question")
             return None
-    return _assemble(body["title"], length, sents, items, rng)
+    out = _assemble(body["title"], length, sents, items, rng)
+    if out:
+        out["topic"] = body.get("topic")
+    return out
 
 
 STEMS = {"grammar": ("Which choice makes the sentence most grammatically acceptable?", "CSE"),

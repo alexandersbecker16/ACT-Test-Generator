@@ -46,7 +46,7 @@ def pregenerate(n: int, model: str, url: str) -> None:
                 print(f"[test {t}/{n}] English {length} passage ({key})", flush=True)
                 item = None
                 for _ in range(4):
-                    item = eng_ai.write_passage(length, mix, rng, call)
+                    item = eng_ai.write_passage(length, mix, rng, call, avoid_topics=ai_pool.topics("english"))
                     if item:
                         break
                 if item:

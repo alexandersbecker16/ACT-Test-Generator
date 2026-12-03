@@ -168,5 +168,20 @@ class TrimTests(unittest.TestCase):
         self.assertLessEqual(len(textstats.words(" ".join(out["paragraphs"]))), 200)
 
 
+class AIGuardTests(unittest.TestCase):
+    def test_grammar_versions_must_be_near_copies(self):
+        from actgen.english import ai
+        self.assertTrue(ai._near("a summer fair in 2018", "an summer fair in 2018"))
+        self.assertFalse(ai._near("a silent preserver", "a quiet protector of everything here"))
+
+    def test_pool_skips_repeated_topics(self):
+        from actgen import ai_pool
+        ai_pool.put("t_key", {"id": "x1", "topic": "city parks"})
+        ai_pool.put("t_key", {"id": "x2", "topic": "glaciers"})
+        self.assertEqual(ai_pool.take("t_key", avoid_topics={"city parks"})["id"], "x2")
+        self.assertIn("city parks", ai_pool.topics("t_"))
+        self.assertEqual(ai_pool.take("t_key")["id"], "x1")
+
+
 if __name__ == "__main__":
     unittest.main()

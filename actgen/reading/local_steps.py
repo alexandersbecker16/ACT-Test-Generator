@@ -122,6 +122,9 @@ def write_text(st: Step, pos, seed_topic: str, min_words: int = 500, max_words: 
                 f"rephrase sentences from earlier paragraphs. Do not use headings, titles or lists. Make sure every "
                 f"number and fact agrees with the earlier paragraphs. Reply with the paragraph text only.")
             t = _clean_para(t)
+            title = str(plan.get("title", "")).strip().rstrip(".")
+            if title and t.lower().startswith(title.lower()):
+                t = t[len(title):].lstrip(" .:—-")          # the model sometimes repeats the title as a heading
             if len(textstats.words(t)) >= 25 and _overlap(t, paras) < 0.15:
                 break
             st.log(f"    paragraph {k}: repeated earlier text or too short; rewriting")
@@ -140,7 +143,7 @@ def write_text(st: Step, pos, seed_topic: str, min_words: int = 500, max_words: 
     if not min_words <= total <= max_words:
         st.log(f"    {total} words in all; outside {min_words}-{max_words}, starting over")
         return None
-    return {"title": plan.get("title", "Untitled"), "paragraphs": paras}
+    return {"title": plan.get("title", "Untitled"), "paragraphs": paras, "topic": seed_topic}
 
 
 def _numbered(paras, lo=1, hi=None):
@@ -399,7 +402,7 @@ def write_passage(pos: int, rng, call, log=print, topic: str = "") -> dict | Non
         return None
     item = {"id": f"local-{rng.randrange(10**9)}", "kind": KINDS[pos], "label": LABELS.get(KINDS[pos], "INFORMATIONAL"),
             "intro": f"This passage, “{body['title']},” was written for this practice test.",
-            "paragraphs": body["paragraphs"], "questions": qs}
+            "paragraphs": body["paragraphs"], "questions": qs, "topic": topic or None}
     if pos == 2:
         item["pair_split"] = 4
     errs = validate(item, pos)

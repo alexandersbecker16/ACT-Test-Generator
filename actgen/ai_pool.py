@@ -35,18 +35,32 @@ def put(key: str, item: dict) -> None:
     (_dir(key) / f"{item['id']}.json").write_text(json.dumps(item, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def take(key: str, avoid=()) -> dict | None:
+def take(key: str, avoid=(), avoid_topics=()) -> dict | None:
+    """Remove and return one finished passage, skipping ids in ``avoid`` and subjects in ``avoid_topics``."""
     for f in sorted(_dir(key).glob("*.json")):
         try:
             item = json.loads(f.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             f.unlink(missing_ok=True)
             continue
-        if item.get("id") in set(avoid):
+        if item.get("id") in set(avoid) or (item.get("topic") and item["topic"] in set(avoid_topics)):
             continue
         f.unlink(missing_ok=True)
         return item
     return None
+
+
+def topics(prefix: str = "") -> set:
+    """Subjects of the passages waiting in the pool (keys starting with ``prefix``)."""
+    out = set()
+    for f in POOL.glob(f"{prefix}*/*.json") if POOL.exists() else []:
+        try:
+            t = json.loads(f.read_text(encoding="utf-8")).get("topic")
+        except (OSError, ValueError):
+            continue
+        if t:
+            out.add(t)
+    return out
 
 
 def count(key: str) -> int:
