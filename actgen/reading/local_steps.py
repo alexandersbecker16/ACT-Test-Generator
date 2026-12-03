@@ -289,9 +289,7 @@ def write_questions(st: Step, pos: int, paras: list[str], rng) -> list[dict] | N
              None),
             ("Compared to Passage A, Passage B focuses more on:", "comparison",
              "Passage A is paragraphs 1-4 and Passage B is paragraphs 5-8.", None),
-            ("Which of the following elements of Passage B is NOT included in Passage A?", "comparison",
-             "Passage A is paragraphs 1-4 and Passage B is paragraphs 5-8. The correct choice is something in B but "
-             "not in A; the wrong choices are things that appear in both.", None),
+            ("NOTIN", "comparison", "", None),
             (None, "comparison", "Start the stem with \"The authors of both passages would most likely agree that\".",
              None),
         ]
@@ -337,6 +335,21 @@ def write_questions(st: Step, pos: int, paras: list[str], rng) -> list[dict] | N
                          "choices": [f"It confirms {y}.", f"It suggests that {y} is accurate.",
                                      f"It supports {y} in some ways but not others.", f"It does not support {y}."]}
                 if q:
+                    break
+        elif stem == "NOTIN":
+            # Passage B is by construction a first-person personal account and Passage A is not, so that is
+            # the correct answer; the model only names things both passages contain.
+            q = None
+            for _try in range(3):
+                d = st.json(f"Passage A:\n{_numbered(paras, 1, 4)}\n\nPassage B:\n{_numbered(paras, 5, n)}\n\n"
+                            "Name three specific ideas or details that appear in BOTH Passage A and Passage B, each "
+                            "as a short phrase of 4-10 words starting with \"A\" or \"An\" (for example \"A "
+                            "mention of the program's early history\"). Reply with JSON only: "
+                            "{\"shared\": [\"...\", \"...\", \"...\"]}")
+                shared = [str(x).strip().rstrip(".") for x in (d or {}).get("shared", [])][:3]
+                if len(shared) == 3 and len(set(shared)) == 3 and all(3 <= len(x.split()) <= 12 for x in shared):
+                    q = {"stem": "Which of the following elements of Passage B is NOT included in Passage A?",
+                         "choices": ["A first-person account of the author's own experience"] + shared}
                     break
         elif stem == "LIT":
             q = None

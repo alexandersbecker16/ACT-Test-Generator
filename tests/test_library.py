@@ -134,7 +134,9 @@ class LocalStepsTests(unittest.TestCase):
 
             def json(self, prompt, tries=3):
                 return {"answer": 1, "finding": "the first finding", "idea": "the main idea", "phrase": "x y",
-                        "paragraph": 2, "meaning": "m", "literal_misreadings": ["a", "b"], "wrong_figurative": "w"}
+                        "paragraph": 2, "meaning": "m", "literal_misreadings": ["a", "b"], "wrong_figurative": "w",
+                        "shared": ["A mention of the early history", "A reference to local volunteers",
+                                   "A description of the main building"]}
 
             def log(self, *a):
                 pass

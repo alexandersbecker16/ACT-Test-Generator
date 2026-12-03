@@ -44,10 +44,15 @@ def pregenerate(n: int, model: str, url: str) -> None:
             key = ai_pool.english_key(length, mix)
             while ai_pool.count(key) < t * eng_need[key]:
                 print(f"[test {t}/{n}] English {length} passage ({key})", flush=True)
-                item = eng_ai.write_passage(length, mix, rng, call)
+                item = None
+                for _ in range(4):
+                    item = eng_ai.write_passage(length, mix, rng, call)
+                    if item:
+                        break
                 if item:
                     ai_pool.put(key, item)
                 else:
+                    print("  could not finish this passage; moving on", flush=True)
                     break
     print(ai_pool.summary())
 

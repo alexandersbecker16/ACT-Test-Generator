@@ -48,7 +48,7 @@ TRANSITIONS = {"contrast": ["However", "Nevertheless", "Even so", "Still"],
 COMPATIBLE = {("addition", "example"), ("example", "addition"), ("time", "addition"), ("addition", "time"),
               ("cause", "time"), ("time", "cause")}       # pairs too close to serve as clearly wrong answers
 
-PLAN = {"long": dict(n=4, words=70), "short": dict(n=3, words=62)}
+PLAN = {"long": dict(n=4, words=52), "short": dict(n=3, words=45)}   # the model overshoots ~40%
 
 
 def _essay(st, length, rng):
@@ -56,8 +56,8 @@ def _essay(st, length, rng):
     LS.PLAN["eng_" + length] = dict(n=cfg["n"], words=cfg["words"], brief=(
         "a polished essay for the ACT English test: clear, mature, magazine-style prose with varied, fairly long "
         "sentences and precise vocabulary. Use only facts you are sure of (or make it a personal narrative)"))
-    body = LS.write_text(st, "eng_" + length, rng.choice(TOPICS), min_words=180 if length == "short" else 250,
-                         max_words=290 if length == "short" else 390)
+    body = LS.write_text(st, "eng_" + length, rng.choice(TOPICS), min_words=170 if length == "short" else 245,
+                         max_words=295 if length == "short" else 395)
     return body
 
 
