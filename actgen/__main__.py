@@ -29,18 +29,25 @@ def pregenerate(n: int, model: str, url: str) -> None:
         return
     rng = random.Random()
     call = lambda msgs, as_json: local_model._call(url, model, msgs, 1800, as_json)
+    # fill every passage type up to n; a rerun after an interruption only writes what is missing
+    from collections import Counter
+    eng_need = Counter(ai_pool.english_key(length, mix) for length, mix in SLOT_MIX)
     for t in range(1, n + 1):
         for pos, kind in enumerate(library.KINDS):
+            if ai_pool.count(kind) >= t:
+                continue
             print(f"[test {t}/{n}] Reading passage {pos + 1}/4 ({kind})", flush=True)
             item = local_model.write_passage(pos, rng, model=model, url=url)
             if item:
                 ai_pool.put(kind, item)
-        for k, (length, mix) in enumerate(SLOT_MIX):
-            print(f"[test {t}/{n}] English passage {k + 1}/6 ({length})", flush=True)
-            for _ in range(2):
+        for (length, mix) in dict.fromkeys(SLOT_MIX):
+            key = ai_pool.english_key(length, mix)
+            while ai_pool.count(key) < t * eng_need[key]:
+                print(f"[test {t}/{n}] English {length} passage ({key})", flush=True)
                 item = eng_ai.write_passage(length, mix, rng, call)
                 if item:
-                    ai_pool.put(ai_pool.english_key(length, mix), item)
+                    ai_pool.put(key, item)
+                else:
                     break
     print(ai_pool.summary())
 
