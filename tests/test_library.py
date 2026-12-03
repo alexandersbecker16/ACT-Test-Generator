@@ -92,9 +92,6 @@ class LocalModelTests(unittest.TestCase):
         self.assertEqual(len(sec.all_questions()), 36)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class EnglishLibraryTests(unittest.TestCase):
     def test_every_english_passage_is_valid(self):
@@ -150,3 +147,26 @@ class LocalStepsTests(unittest.TestCase):
                 for q, want in zip(qs, L.STYLE[pos]):
                     if "style" in q:
                         self.assertEqual(q["style"], want, (pos, q))
+
+
+class TrimTests(unittest.TestCase):
+    def test_overlong_text_is_trimmed_not_rejected(self):
+        from actgen.reading import local_steps as LS
+        para = " ".join(f"Sentence number {i} says something about the river and its long history." for i in range(12))
+        replies = iter(['{"title": "River", "plans": ["a", "b"]}', para, para.replace("river", "bridge")
+                        .replace("history", "builders").replace("says something", "tells")])
+
+        class St:
+            extra = {}
+            def json(self, prompt): return json.loads(next(replies))
+            def text(self, prompt): return next(replies)
+            def log(self, msg): pass
+        LS.PLAN["test"] = dict(n=2, words=60, brief="a test")
+        out = LS.write_text(St(), "test", "rivers", min_words=100, max_words=200)
+        self.assertIsNotNone(out)
+        from actgen.analysis import textstats
+        self.assertLessEqual(len(textstats.words(" ".join(out["paragraphs"]))), 200)
+
+
+if __name__ == "__main__":
+    unittest.main()
