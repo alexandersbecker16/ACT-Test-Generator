@@ -181,6 +181,10 @@ class AIGuardTests(unittest.TestCase):
         self.assertEqual(ai_pool.take("t_key", avoid_topics={"city parks"})["id"], "x2")
         self.assertIn("city parks", ai_pool.topics("t_"))
         self.assertEqual(ai_pool.take("t_key")["id"], "x1")
+        ai_pool.restore()                                  # an interrupted run gives its passages back
+        self.assertEqual(ai_pool.count("t_key"), 2)
+        ai_pool.take("t_key"); ai_pool.commit()            # a finished run removes them for good
+        self.assertEqual(ai_pool.count("t_key"), 1)
 
 
 if __name__ == "__main__":

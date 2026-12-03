@@ -31,6 +31,7 @@ def pregenerate(n: int, model: str, url: str) -> None:
     call = lambda msgs, as_json: local_model._call(url, model, msgs, 1800, as_json)
     # fill every passage type up to n; a rerun after an interruption only writes what is missing
     from collections import Counter
+    ai_pool.restore()
     eng_need = Counter(ai_pool.english_key(length, mix) for length, mix in SLOT_MIX)
     for t in range(1, n + 1):
         for pos, kind in enumerate(library.KINDS):
@@ -128,6 +129,8 @@ def main(argv=None) -> None:
         if not ai_setup.ensure(model, url):
             print("The open-weight model is not available; using library passages instead.")
             source = "library"
+    from . import ai_pool
+    ai_pool.restore()                    # passages held by an interrupted earlier run go back in the pool
     test = generate(args.seed, tuple(args.sections.split(",")), reading_source=source,
                     model=args.model, url=args.ollama_url)
     out = Path(args.out)
@@ -155,6 +158,7 @@ def main(argv=None) -> None:
                 subprocess.run([exe, "--quiet", "--enable-local-file-access", str(out / f"{name}.html"),
                                 str(out / f"{name}.pdf")], check=False)
                 written.append(f"{name}.pdf")
+    ai_pool.commit()                     # only now are the AI passages this test used removed from the pool
     print(f"seed {test.seed}: wrote " + ", ".join(str(out / w) for w in written))
 
 

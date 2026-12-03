@@ -8,7 +8,9 @@ validation, and AI tests take passages from the pool first.  This means:
 * ``python -m actgen --pregenerate-ai 3`` can fill the pool ahead of time (for
   example overnight), after which ``--passages ai`` builds a test instantly.
 
-Each pooled passage is used once and then deleted.
+Each pooled passage is used once.  A passage taken for a test is held aside
+(renamed ``*.taken``) and deleted only by :func:`commit`, after the test has
+been written; if the run is interrupted first, :func:`restore` puts it back.
 """
 from __future__ import annotations
 
@@ -45,9 +47,21 @@ def take(key: str, avoid=(), avoid_topics=()) -> dict | None:
             continue
         if item.get("id") in set(avoid) or (item.get("topic") and item["topic"] in set(avoid_topics)):
             continue
-        f.unlink(missing_ok=True)
+        f.rename(f.with_suffix(".taken"))
         return item
     return None
+
+
+def commit() -> None:
+    """The test was written: delete the passages it used."""
+    for f in POOL.glob("*/*.taken") if POOL.exists() else []:
+        f.unlink(missing_ok=True)
+
+
+def restore() -> None:
+    """Return passages held by an interrupted run to the pool."""
+    for f in POOL.glob("*/*.taken") if POOL.exists() else []:
+        f.rename(f.with_suffix(".json"))
 
 
 def topics(prefix: str = "") -> set:

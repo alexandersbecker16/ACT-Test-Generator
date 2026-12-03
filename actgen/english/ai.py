@@ -65,8 +65,52 @@ def _essay(st, length, rng, avoid_topics=()):
     return body
 
 
+# Errors made by code: each wrong version is wrong whatever the context, so no model check is needed.
+AGREE = {"is": "are", "are": "is", "was": "were", "were": "was", "has": "have", "have": "has", "does": "do"}
+NONFINITE = {"is": ["be", "being", "been"], "are": ["be", "being", "been"], "was": ["be", "being", "been"],
+             "were": ["be", "being", "been"], "has": ["having", "to have", "be having"],
+             "have": ["having", "to have", "be having"], "does": ["doing", "to do", "be doing"]}
+POSSESSIVE = {"its": ["it's", "its'", "their"], "their": ["there", "they're", "its"]}
+SINGULAR, PLURAL = {"it", "he", "she", "this", "that"}, {"they", "we", "these", "those"}
+
+
+def _rule_grammar(sent: str, rng):
+    """(span, faulty_versions) made by replacing one word with forms that are wrong in any context, or None.
+    A main verb becomes a non-finite form (be / being / to have); its/their become the usual confusions; the
+    agreement swap (is -> are) is used only after a pronoun whose number is certain."""
+    words = sent.split()
+    spots = [i for i, w in enumerate(words) if i > 0 and w.lower() in {**NONFINITE, **POSSESSIVE}]
+    if not spots:
+        return None
+    i = rng.choice(spots)
+    lo, hi = max(0, i - rng.randint(1, 2)), min(len(words), i + rng.randint(2, 3))
+    if any(re.search(r"[.,;:!?”\"]$", w) for w in words[lo:hi - 1]):
+        return None                                 # keep the span inside one clause
+    w, prev = words[i].lower(), words[i - 1].lower()
+    if w in POSSESSIVE:
+        subs = POSSESSIVE[w]
+    else:
+        subs = list(NONFINITE[w])
+        if (prev in SINGULAR and w in ("is", "was", "has", "does")) or (prev in PLURAL and w in ("are", "were", "have")):
+            subs = [AGREE[w]] + rng.sample(subs, 2)
+    vers = [" ".join(words[lo:i] + [v] + words[i + 1:hi]) for v in subs]
+    span = " ".join(words[lo:hi])
+    return (span, vers) if len(set(vers)) == 3 and span not in vers else None
+
+
+def _spelling_only(span: str, v: str) -> bool:
+    """True when a version differs only in the spelling of a name (the ACT does not test spelling)."""
+    a, b = span.split(), v.split()
+    diff = [(x, y) for x, y in zip(a, b) if x != y]
+    return len(a) == len(b) and len(diff) == 1 and diff[0][0][:1].isupper() and diff[0][1][:1].isupper()
+
+
 def _span_item(st, sent, kind, rng):
     """Return (span, faulty_versions) for a sentence, or None."""
+    if kind == "grammar" and rng.random() < 0.6:
+        r = _rule_grammar(sent, rng)
+        if r:
+            return r + (True,)
     if kind == "grammar":
         err = rng.choice(GRAMMAR_ERRORS)
         want = f"three different INCORRECT versions of that span, each containing an error in {err}"
@@ -90,9 +134,9 @@ def _span_item(st, sent, kind, rng):
                 continue                       # a version spills past the span and would duplicate a word
             if kind == "redundancy" and not all(len(v.split()) >= len(span.split()) + 2 for v in vers):
                 continue                       # redundant versions must actually be wordier
-            if kind == "grammar" and not all(_near(span, v) for v in vers):
+            if kind == "grammar" and not all(_near(span, v) and not _spelling_only(span, v) for v in vers):
                 continue                       # an error version changes a word or two, not the wording
-            return span, vers
+            return span, vers, False
     return None
 
 
@@ -195,13 +239,15 @@ def write_passage(length: str, mix: tuple, rng, call, log=print, avoid_topics=()
                 r = _span_item(st, sent, kind, rng)
                 if not r:
                     continue
-                span, vers = r
+                span, vers, by_rule = r
                 opts = [sent.replace(span, v, 1) for v in vers]
                 question = ("Which version of the sentence is most grammatically correct?" if kind == "grammar"
                             else KLA[kind][0])
-                if kind == "grammar" and not all(_more_correct(st, sent, o) for o in opts):
+                if by_rule:
+                    pass                       # code-made errors are wrong in any context; no model check needed
+                elif kind == "grammar" and not all(_more_correct(st, sent, o) for o in opts):
                     continue                   # every wrong version must contain a real error
-                if not _blind(st, ctx, question, [sent] + opts, 0):
+                if not by_rule and not _blind(st, ctx, question, [sent] + opts, 0):
                     continue
                 got = dict(kind=kind, span=span, right=span, wrong=vers)
             elif kind == "transition":
