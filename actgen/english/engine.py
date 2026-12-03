@@ -487,25 +487,31 @@ def build_section(rng, source: str = "library", track: bool = False, avoid_topic
             from ..reading import local_model
             u, m = url or local_model.DEFAULT_URL, model or local_model.DEFAULT_MODEL
             call = lambda msgs, as_json: local_model._call(u, m, msgs, 1800, as_json)
-            if local_model.available(u):
+            from .. import ai_pool, ai_setup
+            ready = local_model.available(u) or ai_setup.ensure(m, u, install=False)
+            if True:
                 written = []
                 for k, (length, mix) in enumerate(SLOT_MIX):
-                    log(f"English passage {k + 1} of 6 (AI)...")
-                    item = None
-                    for _ in range(2):
-                        try:
-                            item = ai.write_passage(length, mix, rng, call, log=log)
-                        except (OSError, ValueError, KeyError) as e:
-                            log(f"  model error: {e}")
-                        if item:
-                            break
+                    key = ai_pool.english_key(length, mix)
+                    item = ai_pool.take(key)
+                    if item:
+                        log(f"English passage {k + 1} of 6: using a finished AI passage from the pool")
+                    elif ready:
+                        log(f"English passage {k + 1} of 6 (AI)...")
+                        for _ in range(2):
+                            try:
+                                item = ai.write_passage(length, mix, rng, call, log=log)
+                            except (OSError, ValueError, KeyError) as e:
+                                log(f"  model error: {e}")
+                            if item:
+                                ai_pool.put(key, item)
+                                item = ai_pool.take(key) or item
+                                break
                     if not item and chosen:
                         log("  using a library passage for this slot instead")
                         item = chosen[k]
                     written.append(item)
                 chosen = written if all(written) else chosen
-            else:
-                log("local model not reachable; using library passages")
         if chosen:
             passages, number = [], 1
             for item in chosen:

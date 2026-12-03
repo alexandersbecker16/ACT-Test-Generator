@@ -196,6 +196,8 @@ def ensure(model: str = DEFAULT_MODEL, url: str = DEFAULT_URL, install: bool = T
     """Make the local model ready; return True when it can be used."""
     if server_up(url) and (not find_ollama() or has_model(find_ollama(), model)):
         return True
+    if url.rstrip("/") != DEFAULT_URL:
+        return False                     # a custom server address is the user's to run; never start one there
     exe = find_ollama()
     if not exe:
         if not install:

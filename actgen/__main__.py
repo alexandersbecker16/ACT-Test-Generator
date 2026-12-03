@@ -17,6 +17,34 @@ from .generator import generate
 from .render import html, markdown
 
 
+def pregenerate(n: int, model: str, url: str) -> None:
+    """Write n tests' worth of AI passages into the pool (each saved as soon as it is finished)."""
+    import random
+    from . import ai_pool, ai_setup
+    from .english import ai as eng_ai
+    from .english.engine import SLOT_MIX
+    from .reading import library, local_model
+    if not ai_setup.ensure(model, url):
+        print("The open-weight model is not available.")
+        return
+    rng = random.Random()
+    call = lambda msgs, as_json: local_model._call(url, model, msgs, 1800, as_json)
+    for t in range(1, n + 1):
+        for pos, kind in enumerate(library.KINDS):
+            print(f"[test {t}/{n}] Reading passage {pos + 1}/4 ({kind})", flush=True)
+            item = local_model.write_passage(pos, rng, model=model, url=url)
+            if item:
+                ai_pool.put(kind, item)
+        for k, (length, mix) in enumerate(SLOT_MIX):
+            print(f"[test {t}/{n}] English passage {k + 1}/6 ({length})", flush=True)
+            for _ in range(2):
+                item = eng_ai.write_passage(length, mix, rng, call)
+                if item:
+                    ai_pool.put(ai_pool.english_key(length, mix), item)
+                    break
+    print(ai_pool.summary())
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(prog="actgen", description="Generate a full ACT practice test (no API or usage tokens needed).")
     ap.add_argument("--seed", type=int, default=None, help="seed for a reproducible form")
@@ -33,6 +61,9 @@ def main(argv=None) -> None:
     ap.add_argument("--setup-ai", action="store_true",
                     help="download and start the open-weight model (stored in ./models, not in git)")
     ap.add_argument("--ai-status", action="store_true", help="show whether the open-weight model is ready")
+    ap.add_argument("--pregenerate-ai", type=int, metavar="N", default=0,
+                    help="have the open-weight model write N tests' worth of English and Reading passages now "
+                         "(saved in ./models/ai_pool; later --passages ai runs use them instantly)")
     ap.add_argument("--model", default=None, help="open-weight model to use with --passages ai/mixed (default qwen2.5:7b)")
     ap.add_argument("--ollama-url", default=None, help="Ollama server URL (default http://localhost:11434)")
     ap.add_argument("--library-status", action="store_true", help="show how many unused library passages remain")
@@ -43,9 +74,15 @@ def main(argv=None) -> None:
 
     from . import ai_setup
     if args.setup_ai or args.ai_status:
+        from . import ai_pool
         if args.setup_ai:
             ai_setup.ensure(args.model or ai_setup.DEFAULT_MODEL, args.ollama_url or ai_setup.DEFAULT_URL)
         print(ai_setup.status(args.model or ai_setup.DEFAULT_MODEL, args.ollama_url or ai_setup.DEFAULT_URL))
+        print(ai_pool.summary())
+        return
+
+    if args.pregenerate_ai:
+        pregenerate(args.pregenerate_ai, args.model or ai_setup.DEFAULT_MODEL, args.ollama_url or ai_setup.DEFAULT_URL)
         return
 
     if args.library_status or args.reset_library:

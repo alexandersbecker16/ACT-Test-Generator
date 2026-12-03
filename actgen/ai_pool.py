@@ -1,0 +1,60 @@
+"""A pool of finished AI-written passages, kept in ``<project>/models/ai_pool/`` (not in git).
+
+Every passage the local model finishes is saved here the moment it passes
+validation, and AI tests take passages from the pool first.  This means:
+
+* an interrupted run (computer restarted, window closed) loses at most the
+  passage that was being written;
+* ``python -m actgen --pregenerate-ai 3`` can fill the pool ahead of time (for
+  example overnight), after which ``--passages ai`` builds a test instantly.
+
+Each pooled passage is used once and then deleted.
+"""
+from __future__ import annotations
+
+import json
+import os
+from pathlib import Path
+
+from .ai_setup import PROJECT_DIR
+
+POOL = Path(os.environ.get("ACTGEN_AI_POOL", PROJECT_DIR / "models" / "ai_pool"))
+
+
+def _dir(key: str) -> Path:
+    d = POOL / key
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
+def english_key(length: str, mix) -> str:
+    return f"english_{length}_{'-'.join(str(x) for x in mix)}"
+
+
+def put(key: str, item: dict) -> None:
+    (_dir(key) / f"{item['id']}.json").write_text(json.dumps(item, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def take(key: str, avoid=()) -> dict | None:
+    for f in sorted(_dir(key).glob("*.json")):
+        try:
+            item = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            f.unlink(missing_ok=True)
+            continue
+        if item.get("id") in set(avoid):
+            continue
+        f.unlink(missing_ok=True)
+        return item
+    return None
+
+
+def count(key: str) -> int:
+    return len(list(_dir(key).glob("*.json"))) if (POOL / key).exists() else 0
+
+
+def summary() -> str:
+    if not POOL.exists():
+        return "AI passage pool: empty"
+    rows = [f"  {d.name:36} {count(d.name)}" for d in sorted(POOL.iterdir()) if d.is_dir()]
+    return "AI passage pool (ready to use):\n" + ("\n".join(rows) if rows else "  empty")

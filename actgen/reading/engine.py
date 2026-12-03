@@ -340,13 +340,25 @@ def build_section(rng, source: str = "library", track: bool = False, model: str 
             if local_ok is None:
                 local_ok = local_model.available(url or local_model.DEFAULT_URL)
                 if not local_ok:
+                    from .. import ai_setup
+                    local_ok = ai_setup.ensure(model or local_model.DEFAULT_MODEL, url or local_model.DEFAULT_URL,
+                                               install=False)
+                if not local_ok:
                     log("local model not reachable (is Ollama running?); using the passage library instead")
-            if local_ok:
+            from .. import ai_pool
+            item = ai_pool.take(kind)
+            if item:
+                log(f"Passage {'I II III IV'.split()[pos]}: using a finished AI passage from the pool")
+            elif local_ok:
                 log(f"asking the local model for Passage {'I II III IV'.split()[pos]}...")
                 item = local_model.write_passage(pos, rng, model=model or local_model.DEFAULT_MODEL,
                                                  url=url or local_model.DEFAULT_URL, log=log)
                 if item:
-                    p = library.to_passage(item, pos, rng)
+                    ai_pool.put(kind, item)            # saved at once, so an interruption does not lose it
+                    item = ai_pool.take(kind) or item
+            if item:
+                p = library.to_passage(item, pos, rng)
+                p.meta["source"] = "ai"
         if p is None and source != "procedural" and not (source == "auto" and track and library.remaining(kind) == 0):
             item = library.choose(kind, rng, track, [q.meta.get("topic") for q in passages])
             if item:
